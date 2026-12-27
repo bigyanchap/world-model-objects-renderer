@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World Model Objects Renderer — Forge Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;color:#17202a}
+header{height:52px;background:#fff;border-bottom:1px solid #d9dee6;display:flex;align-items:center;gap:14px;padding:0 16px}
+.logo{width:30px;height:30px;border:2px solid #2563eb;border-radius:7px;display:grid;place-items:center;color:#2563eb;font-weight:800}
+header b{font-size:16px}header span{color:#64748b;font-size:13px}.sp{flex:1}
+button{border:1px solid #cbd5e1;background:#fff;border-radius:8px;padding:8px 12px;cursor:pointer;font-weight:600}
+button:hover{border-color:#2563eb;color:#2563eb}button:disabled{opacity:.45;cursor:not-allowed}
+button.primary{background:#2563eb;color:#fff;border-color:#2563eb}button.locked{background:#dcfce7;border-color:#16a34a;color:#166534}
+main{display:grid;grid-template-columns:330px 1fr 270px;height:calc(100vh - 52px)}
+aside{background:#fff;border-right:1px solid #d9dee6;overflow:auto;padding:14px}
+aside.right{border-right:0;border-left:1px solid #d9dee6}
+.step{border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin-bottom:12px;position:relative}
+.browseBtn{position:absolute;top:10px;right:10px;padding:6px 10px;font-size:12px;border-radius:999px}
+#browseDialog{border:1px solid #94a3b8;border-radius:14px;padding:0;width:min(880px,95vw);height:min(780px,93vh);box-shadow:0 24px 70px rgba(0,0,0,.35);overflow:hidden}
+#browseDialog::backdrop{background:rgba(15,23,42,.45);backdrop-filter:blur(2px)}
+#browseCard{background:#fff;width:100%;height:100%;display:flex;flex-direction:column;overflow:hidden}
+#browseHead{padding:16px 18px 10px;border-bottom:1px solid #e2e8f0}
+#browseHead h2{margin:0 0 4px;font-size:19px}#browseHead p{margin:0;color:#64748b;font-size:13px}
+#browseTools{display:flex;gap:9px;padding:12px 18px;border-bottom:1px solid #e2e8f0}
+#browseTools input{flex:1}#browseList{overflow:auto;padding:8px 18px 18px}
+.browseGroup{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#2563eb;margin:16px 0 7px}
+.browseGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.browseItem{border:1px solid #e2e8f0;border-radius:10px;padding:10px 11px;cursor:pointer;background:#fff;text-align:left;font-weight:600}
+.browseItem:hover{border-color:#2563eb;background:#eff6ff}.browseItem.sel{border-color:#16a34a;background:#f0fdf4}
+.browseItem small{display:block;color:#64748b;font-weight:500;margin-top:3px;line-height:1.4}
+#browseFoot{padding:12px 18px;border-top:1px solid #e2e8f0;display:flex;gap:9px;align-items:center}
+#browseFoot span{flex:1;color:#475569;font-size:13px}
+.step.disabled{opacity:.45;pointer-events:none}.step h3{margin:0 0 4px;font-size:14px}.step p{margin:0 0 10px;color:#64748b;font-size:12px;line-height:1.45}
+.num{display:inline-grid;place-items:center;width:21px;height:21px;border-radius:50%;background:#2563eb;color:#fff;font-size:12px;margin-right:6px}
+.ac{position:relative}input[type=text]{width:100%;padding:10px 11px;border:1px solid #cbd5e1;border-radius:9px;font-size:14px;outline:none}
+input[type=text]:focus{border-color:#2563eb;box-shadow:0 0 0 3px #dbeafe}
+.menu{position:absolute;z-index:30;left:0;right:0;top:44px;background:#fff;border:1px solid #cbd5e1;border-radius:10px;box-shadow:0 14px 35px rgba(15,23,42,.16);max-height:260px;overflow:auto;display:none}
+.menu div{padding:9px 11px;cursor:pointer;font-size:13px}.menu div:hover,.menu div.active{background:#eff6ff}
+.menu small{color:#64748b;float:right}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0}
+.chip{background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;border-radius:999px;padding:5px 9px;font-size:12px;cursor:pointer}
+.row{display:flex;gap:8px;align-items:center;margin-top:9px}.row button{flex:1}
+.swatches{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0}
+.sw{width:30px;height:30px;border-radius:8px;border:2px solid #fff;box-shadow:0 0 0 1px #cbd5e1;cursor:pointer}
+.sw.sel{box-shadow:0 0 0 3px #2563eb}
+.grounds{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ground{border:1px solid #cbd5e1;border-radius:10px;padding:7px;cursor:pointer;font-size:12px;font-weight:650;background:#fff}
+.ground i{display:block;height:28px;border-radius:6px;margin-bottom:5px;border:1px solid rgba(0,0,0,.12)}
+.ground.sel{border-color:#2563eb;box-shadow:0 0 0 2px #dbeafe}
+#stage{position:relative;background:#fff;overflow:hidden}
+#canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+#canvas:active{cursor:grabbing}
+#actionBox{position:absolute;z-index:20;width:230px;display:none;background:#fff;border:1px solid #93c5fd;border-radius:11px;box-shadow:0 12px 30px rgba(15,23,42,.18);padding:8px}
+#actionBox label{font-size:11px;font-weight:750;color:#2563eb;text-transform:uppercase;letter-spacing:.05em}
+#actionMenu{max-height:190px;overflow:auto;margin-top:5px}
+#actionMenu div{padding:7px 8px;border-radius:7px;cursor:pointer;font-size:13px}#actionMenu div:hover{background:#eff6ff}
+.hint{position:absolute;left:14px;top:12px;background:rgba(255,255,255,.92);border:1px solid #e2e8f0;border-radius:10px;padding:9px 11px;font-size:12px;color:#475569;z-index:5}
+.kv{font-size:13px;line-height:1.75}.kv b{float:right}.muted{color:#64748b;font-size:12px;line-height:1.55}
+#log{font-size:12px;line-height:1.6;color:#334155;max-height:42vh;overflow:auto}
+@media(max-width:1000px){main{grid-template-columns:300px 1fr}aside.right{display:none}}
+</style></head><body>
+<header><div class="logo">W</div><b>World Model Objects Renderer</b><span>Forge Studio · CAD canvas · gravity 9.81 m/s²</span><div class="sp"></div>
+<button id="clearBtn">Clear canvas</button><button id="resetBtn">Reset locks</button></header>
+<main>
+<aside>
+ <section class="step" id="stepMaterials"><button class="browseBtn" id="browseMaterials">Browse ▾</button><h3><span class="num">1</span>Select materials</h3>
+ <p>Type to search 241 materials. Click a suggestion to add it. Lock when done.</p>
+ <div class="ac"><input id="matInput" type="text" placeholder="Type material… e.g. glass, oak, honey" autocomplete="off"><div class="menu" id="matMenu"></div></div>
+ <div class="chips" id="matChips"></div>
+ <div class="row"><button id="lockMaterials" class="primary">Lock materials</button></div></section>
+
+ <section class="step disabled" id="stepObjects"><button class="browseBtn" id="browseObjects">Browse ▾</button><h3><span class="num">2</span>Select objects</h3>
+ <p>Objects using your locked materials come first. Type to find any of 506 objects.</p>
+ <div class="ac"><input id="objInput" type="text" placeholder="Type object… e.g. paper cup, flask" autocomplete="off"><div class="menu" id="objMenu"></div></div>
+ <div class="chips" id="objChips"></div>
+ <div id="colorArea"><p style="margin-top:10px"><b style="color:#17202a">Object color</b><br><span id="colorNote">Select an object. Color choices appear when the object can have multiple colors.</span></p>
+ <div class="swatches" id="colorSwatches"></div></div>
+ <div class="row"><button id="lockObjects" class="primary">Lock objects</button></div></section>
+
+ <section class="step disabled" id="stepGround"><h3><span class="num">3</span>Choose ground</h3>
+ <p>Pick the ground type, then exact color. The canvas ground uses exactly that color.</p>
+ <div class="grounds" id="grounds"></div>
+ <div class="row"><label class="muted">Exact ground color</label><input type="color" id="groundColor" value="#3f9e4d" style="width:54px;height:36px;border:0;background:none"></div>
+ <div class="row"><button id="lockGround" class="primary">Lock ground</button></div></section>
+
+ <section class="step disabled" id="stepForge"><h3><span class="num">4</span>Forge</h3>
+ <p>Forge the locked objects onto the white canvas. Gravity pulls them to the ground.</p>
+ <div class="row"><button id="forgeBtn" class="primary">⚒ Forge objects</button></div></section>
+</aside>
+
+<section id="stage">
+ <div class="hint">Drag objects with the mouse. Click one, then type an action at its top right: topple, rotate, push, pull, put on ground, drop on ground.</div>
+ <canvas id="canvas"></canvas>
+ <div id="actionBox"><label id="actionLabel">Action</label>
+ <input id="actionInput" type="text" placeholder="Type action…" autocomplete="off">
+ <div id="actionMenu"></div></div>
+</section>
+
+<aside class="right"><h3 style="margin-top:0">Inspector</h3><div class="kv" id="inspector">No object selected.</div>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:16px 0"><h3>World log</h3><div id="log"></div>
+<hr style="border:0;border-top:1px solid #e2e8f0;margin:16px 0">
+<p class="muted">Behaviour is realistic and mostly irreversible. Glass dropped hard shatters into fragments and never reassembles. Paper crushes. Balls bounce. Honey spreads slowly.</p></aside>
+</main>
+<dialog id="browseDialog" aria-labelledby="browseTitle"><div id="browseCard">
+<div id="browseHead"><h2 id="browseTitle">Browse</h2><p id="browseSub"></p></div>
+<div id="browseTools"><input id="browseSearch" type="text" placeholder="Filter…"><button id="browseClose">Cancel</button></div>
+<div id="browseList"></div>
+<div id="browseFoot"><span id="browseCount"></span><button id="browseDone" class="primary">OK</button></div>
+</div></dialog>
+<script>
+const DATA=__DATA__;
+const $=id=>document.getElementById(id);
+const state={materials:[],matLocked:false,objects:[],objLocked:false,ground:null,groundColor:'#3f9e4d',groundLocked:false,selectedColor:null,currentObject:null};
+const grounds=[
+ {id:'grass',name:'Grass ground',color:'#3f9e4d',friction:.72,restitution:.18,hardness:.25},
+ {id:'marble',name:'Marble ground',color:'#e8e6df',friction:.28,restitution:.42,hardness:1},
+ {id:'carpet',name:'Carpet ground',color:'#7a4a8c',friction:.92,restitution:.08,hardness:.12},
+ {id:'concrete',name:'Concrete ground',color:'#9aa0a6',friction:.78,restitution:.3,hardness:.95},
+ {id:'wood',name:'Wood ground',color:'#b07a45',friction:.55,restitution:.35,hardness:.55},
+ {id:'sand',name:'Sand ground',color:'#e3c878',friction:.95,restitution:.04,hardness:.08},
+ {id:'rock',name:'Rock ground',color:'#6b7280',friction:.82,restitution:.38,hardness:1},
+ {id:'tile',name:'Tile ground',color:'#d7e3ea',friction:.35,restitution:.45,hardness:.9}];
+const palette=['#ffffff','#2563eb','#dc2626','#16a34a','#f59e0b','#7c3aed','#ec4899','#111827','#b07a45','#94a3b8'];
+function log(msg){const d=document.createElement('div');d.textContent='• '+msg;$('log').prepend(d)}
+function autocomplete(input,menu,items,render,onPick){
+ function show(){const q=input.value.trim().toLowerCase();
+  let list=items(q).slice(0,30);menu.innerHTML='';
+  list.forEach(it=>{const d=document.createElement('div');d.innerHTML=render(it);
+   d.onmousedown=e=>{e.preventDefault();onPick(it);input.value='';menu.style.display='none'};menu.appendChild(d)});
+  menu.style.display=list.length?'block':'none'}
+ input.addEventListener('input',show);input.addEventListener('focus',show);
+ input.addEventListener('blur',()=>setTimeout(()=>menu.style.display='none',150));
+ input.addEventListener('keydown',e=>{if(e.key==='Enter'){const first=menu.firstChild;if(first)first.dispatchEvent(new MouseEvent('mousedown'))}});
+}
+function search(list,q,extra){if(!q)return list;
+ return list.map(x=>({x,s:(x.name.toLowerCase().startsWith(q)?0:x.name.toLowerCase().includes(q)?1:2)+(extra?extra(x):0)}))
+ .filter(o=>o.s<2||o.x.name.toLowerCase().includes(q)).sort((a,b)=>a.s-b.s||a.x.name.localeCompare(b.x.name)).map(o=>o.x)}
+autocomplete($('matInput'),$('matMenu'),q=>search(DATA.materials,q),
+ m=>`${m.name}<small>${m.kind} · ${m.category}</small>`,m=>{
+  if(!state.materials.find(x=>x.id===m.id))state.materials.push(m);renderChips();log('Material added: '+m.name)});
+function renderChips(){
+ $('matChips').innerHTML=state.materials.map(m=>`<span class="chip" title="Click to remove" onclick="removeMaterial('${m.id}')">${m.name} ×</span>`).join('');
+ $('objChips').innerHTML=state.objects.map((o,i)=>`<span class="chip" title="Click to remove" onclick="removeObject(${i})">${o.name}${o.color?' ●':''} ×</span>`).join('');
+}
+window.removeMaterial=id=>{if(state.matLocked)return;state.materials=state.materials.filter(m=>m.id!==id);renderChips()};
+window.removeObject=i=>{if(state.objLocked)return;state.objects.splice(i,1);renderChips()};
+$('lockMaterials').onclick=()=>{if(!state.materials.length)return alert('Select at least one material first.');
+ state.matLocked=true;$('lockMaterials').textContent='🔒 Materials locked';$('lockMaterials').classList.add('locked');
+ $('stepObjects').classList.remove('disabled');$('objInput').focus();log('Materials locked: '+state.materials.map(m=>m.name).join(', '))};
+function objectMatches(o){return o.materials.some(id=>state.materials.some(m=>m.id===id))}
+autocomplete($('objInput'),$('objMenu'),
+ q=>search(DATA.objects,q,o=>objectMatches(o)?-1:0),
+ o=>`${o.name}<small>${objectMatches(o)?'uses locked material · ':''}${o.category}</small>`,o=>{
+  state.currentObject=o;state.selectedColor=o.colorable?palette[1]:null;renderColors();
+  state.objects.push({...o,color:state.selectedColor});renderChips();log('Object added: '+o.name)});
+function renderColors(){const o=state.currentObject;const box=$('colorSwatches');box.innerHTML='';
+ if(!o){return}
+ if(!o.colorable){$('colorNote').textContent=o.name+' has its natural color only.';return}
+ $('colorNote').textContent='Choose a color for '+o.name+'.';
+ palette.forEach(c=>{const d=document.createElement('div');d.className='sw'+(state.selectedColor===c?' sel':'');d.style.background=c;d.title=c;
+  d.onclick=()=>{state.selectedColor=c;renderColors();
+   const last=[...state.objects].reverse().find(x=>x.id===o.id);if(last)last.color=c;renderChips()};box.appendChild(d)})}
+$('lockObjects').onclick=()=>{if(!state.objects.length)return alert('Select at least one object first.');
+ state.objLocked=true;$('lockObjects').textContent='🔒 Objects locked';$('lockObjects').classList.add('locked');
+ $('stepGround').classList.remove('disabled');log('Objects locked: '+state.objects.map(o=>o.name).join(', '))};
+function renderGrounds(){$('grounds').innerHTML=grounds.map(g=>
+ `<button class="ground ${state.ground&&state.ground.id===g.id?'sel':''}" onclick="pickGround('${g.id}')"><i style="background:${state.ground&&state.ground.id===g.id?state.groundColor:g.color}"></i>${g.name}</button>`).join('')}
+window.pickGround=id=>{if(state.groundLocked)return;state.ground=grounds.find(g=>g.id===id);
+ state.groundColor=state.ground.color;$('groundColor').value=state.groundColor;renderGrounds();draw()};
+$('groundColor').oninput=e=>{state.groundColor=e.target.value;renderGrounds();draw()};
+$('lockGround').onclick=()=>{if(!state.ground)return alert('Choose a ground first.');
+ state.groundLocked=true;$('lockGround').textContent='🔒 Ground locked';$('lockGround').classList.add('locked');
+ $('stepForge').classList.remove('disabled');log('Ground locked: '+state.ground.name+' '+state.groundColor);draw()};
+$('resetBtn').onclick=()=>location.reload();
+$('clearBtn').onclick=()=>{entities=[];selected=null;$('actionBox').style.display='none';log('Canvas cleared')};
+
+/* Physics canvas */
+const canvas=$('canvas'),ctx=canvas.getContext('2d');let W=0,H=0,entities=[],selected=null,drag=null;
+function resize(){const r=$('stage').getBoundingClientRect();W=canvas.width=r.width*devicePixelRatio;H=canvas.height=r.height*devicePixelRatio;draw()}
+addEventListener('resize',resize);
+const groundH=()=>Math.max(64*devicePixelRatio,H*0.14), groundY=()=>H-groundH();
+function sizeFor(o){const d=Math.max(...o.dims);const s=Math.min(190,Math.max(42,58+Math.sqrt(d)*105))*devicePixelRatio;
+ const ratio=Math.min(1.5,Math.max(.35,o.dims[2]/Math.max(o.dims[0],.01)));
+ return{w:s,h:Math.max(30*devicePixelRatio,s*ratio*.72)}}
+$('forgeBtn').onclick=()=>{const g=state.ground||grounds[0];
+ state.objects.forEach((o,i)=>{const s=sizeFor(o);
+  entities.push({o,x:(W/(state.objects.length+1))*(i+1),y:110*devicePixelRatio+i*18*devicePixelRatio,
+   w:s.w,h:s.h,vx:0,vy:0,angle:0,va:0,color:o.color||o.naturalColor,state:'intact',rest:restitution(o,g),fragments:[]})});
+ log('Forged '+state.objects.length+' object(s) on '+g.name);};
+function restitution(o,g){let r={elastic_bounce:.72,plastic_deform:.22,ductile_dent:.3,crush:.05,tear:.08,brittle_shatter:.12,brittle_crack:.15,split:.18,bruise_squash:.06,spill:.02,none_rigid:.28}[o.failure]||.2;
+ return r*(0.45+g.restitution)}
+function step(dt){const g=state.ground||grounds[0];const gravity=9.81*95*devicePixelRatio;
+ for(const e of entities){if(drag&&drag.e===e)continue;
+  e.vy+=gravity*dt;e.x+=e.vx*dt;e.y+=e.vy*dt;e.angle+=e.va*dt;
+  const floor=groundY()-e.h/2;
+  if(e.y>=floor){const impact=e.vy;e.y=floor;
+   if(impact>120*devicePixelRatio)onImpact(e,impact,g);
+   e.vy=impact>70*devicePixelRatio?-impact*e.rest:0;
+   e.vx*=Math.pow(1-g.friction,dt*4);e.va*=Math.pow(.25,dt);
+   if(Math.abs(e.vy)<8*devicePixelRatio)e.vy=0;
+   if(e.o.failure==='spill')e.w=Math.min(e.w*1.004,260*devicePixelRatio)}
+  if(e.x<e.w/2){e.x=e.w/2;e.vx*=-.45}if(e.x>W-e.w/2){e.x=W-e.w/2;e.vx*=-.45}
+  for(const f of e.fragments){f.vy+=gravity*dt;f.x+=f.vx*dt;f.y+=f.vy*dt;f.a+=f.va*dt;
+   const ff=groundY()-6*devicePixelRatio;if(f.y>ff){f.y=ff;f.vy*=-.25;f.vx*=.7;f.va*=.5}}}}
+function onImpact(e,impact,g){const hard=g.hardness;const speed=impact/devicePixelRatio;
+ if(e.state!=='intact')return;
+ if(e.o.failure==='brittle_shatter'&&speed>260&&hard>.45){e.state='shattered';
+  for(let i=0;i<22;i++)e.fragments.push({x:e.x,y:e.y,vx:(Math.random()-.5)*420*devicePixelRatio,vy:-Math.random()*260*devicePixelRatio,a:Math.random()*6,va:(Math.random()-.5)*9,s:(5+Math.random()*13)*devicePixelRatio});
+  log(e.o.name+' shattered on '+g.name+'. Irreversible.')}
+ else if(e.o.failure==='crush'&&speed>220){e.state='crushed';e.h*=.55;log(e.o.name+' crushed. It does not spring back.')}
+ else if(e.o.failure==='bruise_squash'&&speed>240){e.state='bruised';e.h*=.78;log(e.o.name+' bruised and squashed.')}
+ else if(e.o.failure==='brittle_crack'&&speed>330&&hard>.5){e.state='cracked';log(e.o.name+' cracked.')}
+ else if(e.o.failure==='spill'){e.state='spread';log(e.o.name+' spread slowly on the ground.')}}
+function draw(){if(!W)return;ctx.clearRect(0,0,W,H);ctx.fillStyle='#ffffff';ctx.fillRect(0,0,W,H);
+ ctx.strokeStyle='#eef2f7';ctx.lineWidth=1;const grid=28*devicePixelRatio;
+ for(let x=0;x<W;x+=grid){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,groundY());ctx.stroke()}
+ for(let y=0;y<groundY();y+=grid){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+ const g=state.ground||grounds[3];ctx.fillStyle=state.groundColor;ctx.fillRect(0,groundY(),W,groundH());
+ ctx.save();ctx.beginPath();ctx.rect(0,groundY(),W,groundH());ctx.clip();
+ ctx.strokeStyle='rgba(255,255,255,.35)';ctx.fillStyle='rgba(0,0,0,.14)';
+ if(g.id==='grass'){for(let x=0;x<W;x+=9*devicePixelRatio){ctx.beginPath();ctx.moveTo(x,groundY()+groundH());ctx.lineTo(x+4*devicePixelRatio,groundY()+12*devicePixelRatio);ctx.stroke()}}
+ else if(g.id==='wood'){for(let y=groundY()+16*devicePixelRatio;y<H;y+=24*devicePixelRatio){ctx.beginPath();ctx.moveTo(0,y);ctx.bezierCurveTo(W*.3,y+5*devicePixelRatio,W*.6,y-5*devicePixelRatio,W,y);ctx.stroke()}}
+ else if(g.id==='marble'){for(let i=0;i<14;i++){ctx.beginPath();ctx.moveTo((i*173)%W,groundY());ctx.bezierCurveTo((i*173+80)%W,groundY()+30*devicePixelRatio,(i*173+30)%W,H,(i*173+130)%W,H);ctx.stroke()}}
+ else{for(let i=0;i<260;i++){ctx.fillRect((i*97)%W,groundY()+((i*57)%groundH()),3*devicePixelRatio,3*devicePixelRatio)}}
+ ctx.restore();ctx.strokeStyle='rgba(0,0,0,.25)';ctx.beginPath();ctx.moveTo(0,groundY());ctx.lineTo(W,groundY());ctx.stroke();
+ ctx.fillStyle='rgba(255,255,255,.92)';ctx.font=`600 ${12*devicePixelRatio}px Inter,system-ui`;
+ ctx.fillText(g.name+'  '+state.groundColor+'  ·  friction '+g.friction+'  ·  hardness '+g.hardness,14*devicePixelRatio,groundY()+22*devicePixelRatio);
+ for(const e of entities)drawEntity(e);
+ positionActionBox()}
+function rr(x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r)}
+function drawEntity(e){ctx.save();ctx.translate(e.x,e.y);ctx.rotate(e.angle);
+ const w=e.w,h=e.h,c=e.color;
+ ctx.fillStyle='rgba(15,23,42,.14)';ctx.beginPath();ctx.ellipse(0,h/2+7*devicePixelRatio,w*.42,7*devicePixelRatio,0,0,7);ctx.fill();
+ if(e.state==='shattered'){ctx.restore();
+  for(const f of e.fragments){ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.a);ctx.fillStyle='rgba(186,230,253,.9)';ctx.strokeStyle='#0369a1';
+   ctx.beginPath();ctx.moveTo(-f.s,0);ctx.lineTo(f.s,-f.s*.5);ctx.lineTo(f.s*.4,f.s*.7);ctx.closePath();ctx.fill();ctx.stroke();ctx.restore()}
+  label(e,'shattered');return}
+ ctx.fillStyle=c;ctx.strokeStyle='#334155';ctx.lineWidth=1.6*devicePixelRatio;
+ const n=e.o.name.toLowerCase();
+ if(n.includes('table')&&!n.includes('lamp')){ctx.fillRect(-w/2,-h/2,w,h*.14);ctx.strokeRect(-w/2,-h/2,w,h*.14);
+  [-w/2+8,-w/6,w/6,w/2-16].forEach(x=>{ctx.fillRect(x*devicePixelRatio,-h/2+h*.14,8*devicePixelRatio,h*.86);ctx.strokeRect(x*devicePixelRatio,-h/2+h*.14,8*devicePixelRatio,h*.86)})}
+ else if(n.includes('chair')){ctx.fillRect(-w/2,-h/2,w*.16,h*.62);ctx.strokeRect(-w/2,-h/2,w*.16,h*.62);
+  ctx.fillRect(-w/2,-h*.02,w,h*.13);ctx.strokeRect(-w/2,-h*.02,w,h*.13);
+  ctx.fillRect(-w/2,h*.1,8*devicePixelRatio,h*.4);ctx.fillRect(w/2-8*devicePixelRatio,h*.1,8*devicePixelRatio,h*.4)}
+ else if(n.includes('flask')){ctx.beginPath();ctx.moveTo(-w*.13,-h/2);ctx.lineTo(w*.13,-h/2);ctx.lineTo(w*.16,-h*.12);ctx.lineTo(w/2,h/2);ctx.lineTo(-w/2,h/2);ctx.lineTo(-w*.16,-h*.12);ctx.closePath();
+  ctx.fillStyle='rgba(186,230,253,.55)';ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.moveTo(-w*.34,h*.18);ctx.lineTo(w*.34,h*.18);ctx.lineTo(w/2,h/2);ctx.lineTo(-w/2,h/2);ctx.closePath();ctx.fillStyle='rgba(59,130,246,.35)';ctx.fill()}
+ else if(n.includes('knife')){ctx.beginPath();ctx.moveTo(-w/2,0);ctx.lineTo(w*.18,-h*.28);ctx.lineTo(w*.34,0);ctx.lineTo(w*.18,h*.28);ctx.closePath();
+  ctx.fillStyle='#dbe4ee';ctx.fill();ctx.stroke();rr(w*.3,-h*.2,w*.22,h*.4,5*devicePixelRatio);ctx.fillStyle='#475569';ctx.fill();ctx.stroke()}
+ else if(n==='honey'){ctx.beginPath();ctx.ellipse(0,h*.22,w/2,h*.3,0,0,7);ctx.fillStyle='#d97706';ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.ellipse(-w*.12,0,w*.2,h*.28,0,0,7);ctx.fillStyle='#f59e0b';ctx.fill()}
+ else if(e.o.shape==='sphere'||n.includes('ball')){ctx.beginPath();ctx.arc(0,0,Math.min(w,h)/2,0,7);ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.arc(0,0,Math.min(w,h)/2,-.6,1.2);ctx.stroke()}
+ else if(e.o.shape==='container'||n.includes('cup')||n.includes('mug')||n.includes('bottle')||n.includes('jar')){ctx.beginPath();
+  ctx.moveTo(-w/2,-h/2);ctx.lineTo(w/2,-h/2);ctx.lineTo(w*.38,h/2);ctx.lineTo(-w*.38,h/2);ctx.closePath();ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.ellipse(0,-h/2,w/2,7*devicePixelRatio,0,0,7);ctx.fillStyle='rgba(255,255,255,.65)';ctx.fill();ctx.stroke();
+  if(n.includes('mug')){ctx.beginPath();ctx.arc(w/2+8*devicePixelRatio,0,h*.24,-1.2,1.2);ctx.stroke()}}
+ else if(e.o.shape==='cylinder'){rr(-w/2,-h/2,w,h,8*devicePixelRatio);ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.ellipse(0,-h/2,w/2,8*devicePixelRatio,0,0,7);ctx.fillStyle='rgba(255,255,255,.55)';ctx.fill();ctx.stroke()}
+ else if(e.o.shape==='sheet'){ctx.beginPath();ctx.moveTo(-w/2,h/3);ctx.bezierCurveTo(-w/4,-h/2,w/4,h/2,w/2,-h/3);ctx.lineTo(w/2,h/2);ctx.lineTo(-w/2,h/2);ctx.closePath();ctx.fill();ctx.stroke()}
+ else{rr(-w/2,-h/2,w,h,7*devicePixelRatio);ctx.fill();ctx.stroke();
+  ctx.strokeStyle='rgba(255,255,255,.55)';ctx.beginPath();ctx.moveTo(-w/2,-h/2);ctx.lineTo(-w/2+12*devicePixelRatio,-h/2-10*devicePixelRatio);ctx.lineTo(w/2+12*devicePixelRatio,-h/2-10*devicePixelRatio);ctx.lineTo(w/2,-h/2);ctx.stroke()}
+ if(e.state==='cracked'){ctx.strokeStyle='#111827';ctx.beginPath();ctx.moveTo(-w*.3,-h/2);ctx.lineTo(-w*.05,0);ctx.lineTo(w*.25,h/2);ctx.stroke()}
+ ctx.restore();label(e,e.state!=='intact'?e.state:'');
+ if(selected===e){ctx.save();ctx.strokeStyle='#2563eb';ctx.setLineDash([6*devicePixelRatio,5*devicePixelRatio]);ctx.lineWidth=2*devicePixelRatio;
+  ctx.strokeRect(e.x-e.w/2-8*devicePixelRatio,e.y-e.h/2-8*devicePixelRatio,e.w+16*devicePixelRatio,e.h+16*devicePixelRatio);ctx.restore()}}
+function label(e,extra){ctx.fillStyle='#334155';ctx.font=`600 ${11*devicePixelRatio}px Inter,system-ui`;ctx.textAlign='center';
+ ctx.fillText(e.o.name+(extra?' · '+extra:''),e.x,e.y+e.h/2+24*devicePixelRatio);ctx.textAlign='left'}
+let last=performance.now();function loop(now){const dt=Math.min(.033,(now-last)/1000);last=now;step(dt);draw();requestAnimationFrame(loop)}
+function pos(ev){const r=canvas.getBoundingClientRect();return{x:(ev.clientX-r.left)*devicePixelRatio,y:(ev.clientY-r.top)*devicePixelRatio}}
+canvas.addEventListener('pointerdown',ev=>{const p=pos(ev);
+ const e=[...entities].reverse().find(e=>Math.abs(p.x-e.x)<=e.w/2+10&&Math.abs(p.y-e.y)<=e.h/2+10);
+ selected=e||null;inspect();
+ if(e){drag={e,dx:p.x-e.x,dy:p.y-e.y,lastX:p.x,lastY:p.y,lastT:performance.now()};e.vx=e.vy=e.va=0;canvas.setPointerCapture(ev.pointerId)}
+ $('actionBox').style.display=e?'block':'none';if(e){$('actionLabel').textContent='Action · '+e.o.name;$('actionInput').value='';renderActions('')}});
+canvas.addEventListener('pointermove',ev=>{if(!drag)return;const p=pos(ev);const now=performance.now();const dt=Math.max(1,now-drag.lastT)/1000;
+ drag.e.x=p.x-drag.dx;drag.e.y=p.y-drag.dy;drag.e.vx=(p.x-drag.lastX)/dt;drag.e.vy=(p.y-drag.lastY)/dt;
+ drag.lastX=p.x;drag.lastY=p.y;drag.lastT=now;positionActionBox()});
+canvas.addEventListener('pointerup',()=>{if(drag)log(drag.e.o.name+' released. Gravity takes it.');drag=null});
+function inspect(){if(!selected){$('inspector').textContent='No object selected.';return}const o=selected.o;
+ $('inspector').innerHTML=`<b style="float:none">${o.name}</b><br>Category <b>${o.category}</b><br>Mass <b>${o.mass} kg</b><br>
+ Dimensions <b>${o.dims.join(' × ')} m</b><br>Failure <b>${o.failure}</b><br>State <b>${selected.state}</b><br>
+ Materials <b>${o.materialNames.join(', ')}</b>`}
+const actions=['topple','rotate','push','pull','put on ground','drop on ground','lift','spin','shake','reset object'];
+function renderActions(q){$('actionMenu').innerHTML=actions.filter(a=>a.includes(q.toLowerCase()))
+ .map(a=>`<div onclick="doAction('${a}')">${a}</div>`).join('')}
+$('actionInput').addEventListener('input',e=>renderActions(e.target.value));
+$('actionInput').addEventListener('keydown',e=>{if(e.key==='Enter'){const a=actions.find(x=>x.startsWith(e.target.value.toLowerCase()));if(a)doAction(a)}});
+window.doAction=a=>{if(!selected)return;const e=selected;const u=devicePixelRatio;
+ if(a==='topple'){e.va=3.2;e.vx=180*u}
+ if(a==='rotate'){e.angle+=Math.PI/4}
+ if(a==='push'){e.vx=360*u;e.vy=-80*u}
+ if(a==='pull'){e.vx=-360*u;e.vy=-80*u}
+ if(a==='put on ground'){e.y=groundY()-e.h/2;e.vx=e.vy=e.va=0;e.angle=Math.round(e.angle/(Math.PI/2))*(Math.PI/2)}
+ if(a==='drop on ground'){e.y=Math.max(70*u,groundY()-430*u);e.vy=0}
+ if(a==='lift'){e.vy=-520*u}
+ if(a==='spin'){e.va=7}
+ if(a==='shake'){e.vx=(Math.random()-.5)*500*u;e.vy=-260*u;e.va=(Math.random()-.5)*6}
+ if(a==='reset object'){e.state='intact';e.fragments=[];const s=sizeFor(e.o);e.w=s.w;e.h=s.h;e.angle=0;e.y=110*u;e.vx=e.vy=e.va=0}
+ log(a+' → '+e.o.name);inspect()};
+function positionActionBox(){if(!selected||$('actionBox').style.display==='none')return;
+ const r=$('stage').getBoundingClientRect();
+ let x=(selected.x+selected.w/2)/devicePixelRatio+14,y=(selected.y-selected.h/2)/devicePixelRatio-8;
+ x=Math.min(x,r.width-244);y=Math.max(8,Math.min(y,r.height-230));
+ $('actionBox').style.left=x+'px';$('actionBox').style.top=y+'px'}
+
+/* Browse chooser */
+let browseType='materials';let browseSnapshot=null;
+function groupBy(list,key){const m={};for(const x of list)(m[x[key]]=m[x[key]]||[]).push(x);return m}
+function openBrowse(type){browseType=type;
+ browseSnapshot={materials:[...state.materials],objects:state.objects.map(o=>({...o}))};
+ const dlg=$('browseDialog');if(!dlg.open)dlg.showModal();
+ $('browseTitle').textContent=type==='materials'?'Choose materials':'Choose objects';
+ $('browseSub').textContent=type==='materials'
+  ?'All 241 materials, grouped by category. Click to add or remove.'
+  :'All 506 objects, grouped by category. Objects using your locked materials are marked. Click to add.';
+ $('browseSearch').value='';renderBrowse();setTimeout(()=>$('browseSearch').focus(),30)}
+function closeBrowse(cancel){const dlg=$('browseDialog');
+ if(cancel&&browseSnapshot){state.materials=browseSnapshot.materials;state.objects=browseSnapshot.objects}
+ browseSnapshot=null;if(dlg.open)dlg.close();renderChips()}
+function renderBrowse(){const q=$('browseSearch').value.trim().toLowerCase();const list=$('browseList');list.innerHTML='';
+ if(browseType==='materials'){
+  const items=DATA.materials.filter(m=>!q||m.name.toLowerCase().includes(q)||m.category.includes(q)||m.kind.includes(q));
+  const groups=groupBy(items,'category');
+  for(const cat of Object.keys(groups).sort()){list.insertAdjacentHTML('beforeend',`<div class="browseGroup">${cat.replaceAll('_',' ')} · ${groups[cat].length}</div>`);
+   const grid=document.createElement('div');grid.className='browseGrid';
+   for(const m of groups[cat]){const sel=state.materials.some(x=>x.id===m.id);
+    const b=document.createElement('button');b.className='browseItem'+(sel?' sel':'');
+    b.innerHTML=`${sel?'✓ ':''}${m.name}<small>${m.kind} · ${m.category}</small>`;
+    b.onclick=()=>{if(state.matLocked)return;
+     if(sel)state.materials=state.materials.filter(x=>x.id!==m.id);else state.materials.push(m);
+     renderChips();renderBrowse()};grid.appendChild(b)}
+   list.appendChild(grid)}
+  $('browseCount').textContent=state.materials.length+' material(s) selected';
+ }else{
+  const items=DATA.objects.filter(o=>!q||o.name.toLowerCase().includes(q)||o.category.includes(q));
+  const groups=groupBy(items,'category');
+  for(const cat of Object.keys(groups).sort()){list.insertAdjacentHTML('beforeend',`<div class="browseGroup">${cat.replaceAll('_',' ')} · ${groups[cat].length}</div>`);
+   const grid=document.createElement('div');grid.className='browseGrid';
+   for(const o of groups[cat]){const count=state.objects.filter(x=>x.id===o.id).length;
+    const b=document.createElement('button');b.className='browseItem'+(count?' sel':'');
+    b.innerHTML=`${count?'✓ ×'+count+' ':''}${o.name}<small>${objectMatches(o)?'uses locked material · ':''}${o.materialNames.join(', ')} · ${o.mass} kg</small>`;
+    b.onclick=()=>{if(state.objLocked)return;state.currentObject=o;
+     state.selectedColor=o.colorable?palette[1]:null;renderColors();
+     state.objects.push({...o,color:state.selectedColor});renderChips();renderBrowse();
+     log('Object added: '+o.name)};grid.appendChild(b)}
+   list.appendChild(grid)}
+  $('browseCount').textContent=state.objects.length+' object(s) selected';
+ }}
+$('browseMaterials').onclick=()=>openBrowse('materials');
+$('browseObjects').onclick=()=>openBrowse('objects');
+$('browseSearch').addEventListener('input',renderBrowse);
+$('browseClose').onclick=()=>closeBrowse(true);$('browseDone').onclick=()=>closeBrowse(false);
+$('browseDialog').addEventListener('click',e=>{const r=$('browseDialog').getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeBrowse(true)});
+$('browseDialog').addEventListener('cancel',e=>{e.preventDefault();closeBrowse(true)});
+
+
+state.ground=grounds[3];state.groundColor=grounds[3].color;$('groundColor').value=state.groundColor;
+renderGrounds();resize();requestAnimationFrame(loop);
+log('Studio ready. Select materials to begin.');
+const browseParam=new URLSearchParams(location.search).get('browse');
+if(browseParam==='materials'||browseParam==='objects')openBrowse(browseParam);
+</script></body></html>

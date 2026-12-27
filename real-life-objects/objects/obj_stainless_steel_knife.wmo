@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_stainless_steel_knife",
+  "name": "Stainless steel knife",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "blade and handle",
+      "material_id": "mat_steel_304_annealed",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.23,
+      0.025,
+      0.02
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.09,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.01
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.025
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact or overload",
+        "to": "ductile_dent",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Stainless steel kitchen knife. Empty elemental object."
+}

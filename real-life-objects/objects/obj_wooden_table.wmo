@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_wooden_table",
+  "name": "Wooden table",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "table",
+      "material_id": "mat_wood_oak",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      1.2,
+      0.8,
+      0.75
+    ],
+    "hollow": false
+  },
+  "mass_kg": 18,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.375
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.8
+  },
+  "behavior": {
+    "failure_mode": "split",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact or overload",
+        "to": "split",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Wooden dining table. Empty elemental object."
+}
