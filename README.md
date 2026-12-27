@@ -6,21 +6,23 @@ models. Written in Rust.
 ## Current state
 
 We are very far from that goal. What exists today is only the modeling of
-the world model objects: their types, their materials, and the file format
-that references them. There is no renderer yet.
+materials. Real objects will be created from these materials later. There
+is no renderer yet, and no real object has been modeled yet.
 
-That work lives in [`object-modeling/`](object-modeling/):
+That work lives in [`material-modeling/`](material-modeling/):
 
-- `object-modeling/crates/wmo-core`: object and material types, catalog validation
-- `object-modeling/crates/wmo-cli`: catalog validator and sample object generator
-- `object-modeling/data/materials_seed_catalog.csv`: 200-material seed catalog
-- `object-modeling/schemas/wmo_object.schema.json`: schema for `.wmo.json` objects
-- `object-modeling/examples/object.wmo.json`: sample object
+- `material-modeling/crates/wmo-core`: material types and catalog validation
+- `material-modeling/crates/wmo-cli`: catalog validator and sample generator
+- `material-modeling/data/materials_seed_catalog.csv`: 200-material seed catalog
+- `material-modeling/schemas/wmo_object.schema.json`: schema for `.wmo.json`
+  files that reference a material by `material_id`
+- `material-modeling/examples/object.wmo.json`: sample reference only,
+  not a modeled real object
 
 ## Run what exists
 
 ```bash
-cd object-modeling
+cd material-modeling
 cargo test --workspace
 cargo run -p wmo-cli
 ```
