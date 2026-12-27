@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_toothpaste_tube_empty",
+  "name": "Toothpaste tube, empty",
+  "category": "personal_care_medical",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_ldpe",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "capsule",
+    "dimensions_m": [
+      0.05,
+      0.03,
+      0.15
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.015,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.075
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.03
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty toothpaste tube, stays crumpled. Empty elemental object."
+}

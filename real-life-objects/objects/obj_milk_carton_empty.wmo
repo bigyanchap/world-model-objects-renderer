@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_milk_carton_empty",
+  "name": "Milk carton, empty",
+  "category": "food_drink",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_paper",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.19
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.03,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.095
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.07
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty gable-top paper carton. Empty elemental object."
+}

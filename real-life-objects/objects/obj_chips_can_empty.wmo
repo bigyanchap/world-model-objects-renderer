@@ -1,0 +1,59 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_chips_can_empty",
+  "name": "Empty chips can",
+  "category": "containers",
+  "benchmark_ref": "YCB chips can",
+  "parts": [
+    {
+      "name": "tube",
+      "material_id": "mat_cardboard_corrugated",
+      "role": "primary",
+      "mass_fraction": 0.8
+    },
+    {
+      "name": "base",
+      "material_id": "mat_aluminum_8011_h14",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.24
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.06,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.12
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.075
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty tube can. Empty elemental object."
+}

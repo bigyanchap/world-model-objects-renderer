@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_yoga_block",
+  "name": "Yoga block",
+  "category": "toys_sports_shapes",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_eva_foam",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      0.23,
+      0.15,
+      0.1
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.3,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.05
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.15
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Firm foam block. Empty elemental object."
+}

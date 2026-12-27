@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_toy_airplane",
+  "name": "Toy airplane",
+  "category": "toys_sports_shapes",
+  "benchmark_ref": "YCB toy airplane",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_abs",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.2,
+      0.18,
+      0.08
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.08,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.04
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.18
+  },
+  "behavior": {
+    "failure_mode": "brittle_crack",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "cracked",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Assembled plastic airplane. Empty elemental object."
+}

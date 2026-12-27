@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_hardcover_book",
+  "name": "Hardcover book",
+  "category": "office_school",
+  "parts": [
+    {
+      "name": "pages",
+      "material_id": "mat_paper",
+      "role": "primary",
+      "mass_fraction": 0.85
+    },
+    {
+      "name": "cover",
+      "material_id": "mat_cardboard_corrugated",
+      "role": "secondary",
+      "mass_fraction": 0.15
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      0.16,
+      0.04,
+      0.24
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.8,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.12
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.04
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Closed book; pages tear. Empty elemental object."
+}

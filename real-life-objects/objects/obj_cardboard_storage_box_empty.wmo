@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_cardboard_storage_box_empty",
+  "name": "Cardboard storage box (empty)",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_cardboard_corrugated",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.45,
+      0.32,
+      0.3
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.5,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.15
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.32
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty corrugated box; crushes and tears. Empty elemental object."
+}

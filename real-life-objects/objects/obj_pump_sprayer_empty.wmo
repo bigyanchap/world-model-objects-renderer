@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_pump_sprayer_empty",
+  "name": "Empty pump sprayer",
+  "category": "garden_outdoor",
+  "parts": [
+    {
+      "name": "tank",
+      "material_id": "mat_hdpe",
+      "role": "primary",
+      "mass_fraction": 0.8
+    },
+    {
+      "name": "wand and nozzle",
+      "material_id": "mat_abs",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.18,
+      0.18,
+      0.45
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.9,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.225
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.18
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

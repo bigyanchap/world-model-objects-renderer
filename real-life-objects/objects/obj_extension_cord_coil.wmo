@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_extension_cord_coil",
+  "name": "Extension cord coil",
+  "category": "tools_hardware",
+  "parts": [
+    {
+      "name": "cable jacket",
+      "material_id": "mat_pvc_rigid",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "conductors",
+      "material_id": "mat_copper_etp_c11000",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "torus",
+    "dimensions_m": [
+      0.28,
+      0.28,
+      0.1
+    ],
+    "hollow": false
+  },
+  "mass_kg": 1.2,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.05
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.28
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

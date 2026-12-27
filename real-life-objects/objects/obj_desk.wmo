@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_desk",
+  "name": "Desk",
+  "category": "office_school",
+  "parts": [
+    {
+      "name": "top",
+      "material_id": "mat_mdf",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "legs",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      1.4,
+      0.7,
+      0.75
+    ],
+    "hollow": false
+  },
+  "mass_kg": 28.0,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.375
+  ],
+  "grasp": {
+    "graspable": false,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.7
+  },
+  "behavior": {
+    "failure_mode": "split",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "impact along grain or overload",
+        "to": "split",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty desk; top can split at edges. Empty elemental object."
+}

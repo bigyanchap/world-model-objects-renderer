@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_scrub_cleanser_bottle_empty",
+  "name": "Scrub cleanser bottle (empty)",
+  "category": "household_cleaning",
+  "benchmark_ref": "YCB scrub cleanser",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_hdpe",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.05,
+      0.21
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.05,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.105
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.05
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty squeezable cleanser bottle. Empty elemental object."
+}

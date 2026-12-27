@@ -1,0 +1,59 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_flat_screwdriver",
+  "name": "Flathead screwdriver",
+  "category": "tools_hardware",
+  "benchmark_ref": "YCB flat screwdriver",
+  "parts": [
+    {
+      "name": "shaft",
+      "material_id": "mat_steel_1045_normalized",
+      "role": "primary",
+      "mass_fraction": 0.6
+    },
+    {
+      "name": "handle",
+      "material_id": "mat_abs",
+      "role": "secondary",
+      "mass_fraction": 0.4
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.22
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.08,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.11
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.025
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

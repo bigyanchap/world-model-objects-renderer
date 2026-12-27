@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_bicycle_helmet",
+  "name": "Bicycle helmet",
+  "category": "toys_sports_shapes",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_eps_foam",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "part_2",
+      "material_id": "mat_polycarbonate",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.28,
+      0.22,
+      0.18
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.28,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.09
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.22
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Foam liner crushes in impact, single use. Empty elemental object."
+}

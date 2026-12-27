@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_wall_clock",
+  "name": "Wall clock",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "frame",
+      "material_id": "mat_abs",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "face cover",
+      "material_id": "mat_soda_lime_glass",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.04
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.7,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.02
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.3
+  },
+  "behavior": {
+    "failure_mode": "brittle_shatter",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "dropped on rock or hard surface",
+        "to": "shattered_fragments",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Glass face can shatter. Empty elemental object."
+}

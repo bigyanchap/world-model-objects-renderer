@@ -1,0 +1,59 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_scissors",
+  "name": "Scissors",
+  "category": "tools_hardware",
+  "benchmark_ref": "YCB scissors",
+  "parts": [
+    {
+      "name": "blades",
+      "material_id": "mat_steel_304_annealed",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "handles",
+      "material_id": "mat_polypropylene",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.21,
+      0.08,
+      0.015
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.09,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.0075
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

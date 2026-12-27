@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_orange",
+  "name": "Orange fruit",
+  "kind": "solid",
+  "category": "food",
+  "properties": {
+    "density": {
+      "value": 960,
+      "unit": "kg/m3",
+      "status": "range_estimate",
+      "range": [
+        900,
+        1020
+      ]
+    }
+  },
+  "notes": "Soft fruit; bruises, peel protects flesh."
+}

@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_kick_scooter",
+  "name": "Kick scooter",
+  "category": "toys_sports_shapes",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_aluminum_6061_t6",
+      "role": "primary",
+      "mass_fraction": 0.8
+    },
+    {
+      "name": "part_2",
+      "material_id": "mat_tpu_95a",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.7,
+      0.35,
+      0.8
+    ],
+    "hollow": false
+  },
+  "mass_kg": 3.0,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.4
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.35
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Folding scooter, unfolded. Empty elemental object."
+}

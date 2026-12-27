@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_kitchen_scale",
+  "name": "Kitchen scale",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "platform",
+      "material_id": "mat_tempered_glass",
+      "role": "primary",
+      "mass_fraction": 0.6
+    },
+    {
+      "name": "body",
+      "material_id": "mat_abs",
+      "role": "secondary",
+      "mass_fraction": 0.4
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      0.22,
+      0.16,
+      0.025
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.6,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.0125
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.16
+  },
+  "behavior": {
+    "failure_mode": "brittle_crack",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "cracked",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Flat scale; glass platform can crack. Empty elemental object."
+}

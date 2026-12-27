@@ -1,0 +1,64 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_wheelbarrow_empty",
+  "name": "Empty wheelbarrow",
+  "category": "garden_outdoor",
+  "parts": [
+    {
+      "name": "tray",
+      "material_id": "mat_steel_1045_normalized",
+      "role": "primary",
+      "mass_fraction": 0.6
+    },
+    {
+      "name": "handles and legs",
+      "material_id": "mat_wood_pine",
+      "role": "secondary",
+      "mass_fraction": 0.25
+    },
+    {
+      "name": "wheel",
+      "material_id": "mat_natural_rubber",
+      "role": "secondary",
+      "mass_fraction": 0.15
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      1.45,
+      0.65,
+      0.65
+    ],
+    "hollow": true
+  },
+  "mass_kg": 14.0,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.325
+  ],
+  "grasp": {
+    "graspable": false,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.65
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

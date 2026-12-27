@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_board_game_box",
+  "name": "Board game box, empty",
+  "category": "toys_sports_shapes",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_cardboard_corrugated",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.07
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.4,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.035
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.3
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty elemental object, typical dimensions and mass. Empty elemental object."
+}

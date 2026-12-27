@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_hair_dryer",
+  "name": "Hair dryer",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_abs",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.22,
+      0.08,
+      0.24
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.6,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.12
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Handheld hair dryer. Empty elemental object."
+}

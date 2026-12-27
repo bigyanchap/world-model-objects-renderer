@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_steel_whisk",
+  "name": "Steel whisk",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_steel_304_annealed",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.28,
+      0.07,
+      0.07
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.12,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.035
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.07
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Wire whisk bends permanently if crushed. Empty elemental object."
+}

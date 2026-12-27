@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_cast_iron_teapot",
+  "name": "Cast iron teapot",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_iron_gray_cast_g25",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.19,
+      0.15,
+      0.14
+    ],
+    "hollow": true
+  },
+  "mass_kg": 1.4,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.07
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.15
+  },
+  "behavior": {
+    "failure_mode": "brittle_crack",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "cracked",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty; heavy, can crack, does not dent much. Empty elemental object."
+}

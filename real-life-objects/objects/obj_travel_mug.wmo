@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_travel_mug",
+  "name": "Travel mug",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_steel_304_annealed",
+      "role": "primary",
+      "mass_fraction": 0.8
+    },
+    {
+      "name": "lid",
+      "material_id": "mat_polypropylene",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.09,
+      0.09,
+      0.2
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.3,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.1
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.09
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty insulated mug with lid. Empty elemental object."
+}

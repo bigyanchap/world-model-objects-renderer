@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_cheese_block",
+  "name": "Cheese block",
+  "category": "food_drink",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_cheese_cheddar",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      0.12,
+      0.06,
+      0.05
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.4,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.025
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Block of cheddar, deforms and crumbles at edges. Empty elemental object."
+}

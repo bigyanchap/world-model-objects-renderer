@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_garden_bucket",
+  "name": "Garden bucket",
+  "category": "garden_outdoor",
+  "parts": [
+    {
+      "name": "bucket",
+      "material_id": "mat_hdpe",
+      "role": "primary",
+      "mass_fraction": 0.9
+    },
+    {
+      "name": "handle",
+      "material_id": "mat_steel_1045_normalized",
+      "role": "secondary",
+      "mass_fraction": 0.1
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.32,
+      0.32,
+      0.3
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.7,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.15
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.32
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

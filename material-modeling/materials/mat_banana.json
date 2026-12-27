@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_banana",
+  "name": "Banana fruit",
+  "kind": "solid",
+  "category": "food",
+  "properties": {
+    "density": {
+      "value": 950,
+      "unit": "kg/m3",
+      "status": "range_estimate",
+      "range": [
+        900,
+        1000
+      ]
+    }
+  },
+  "notes": "Soft fruit; bruises and squashes, peel tears."
+}

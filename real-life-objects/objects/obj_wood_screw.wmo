@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_wood_screw",
+  "name": "Wood screw",
+  "category": "tools_hardware",
+  "benchmark_ref": "YCB wood screw",
+  "parts": [
+    {
+      "name": "screw",
+      "material_id": "mat_steel_1045_normalized",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.005,
+      0.005,
+      0.04
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.003,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.02
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.005
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

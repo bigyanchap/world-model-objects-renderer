@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_muffin_tin",
+  "name": "Muffin tin",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "sheet",
+    "dimensions_m": [
+      0.35,
+      0.26,
+      0.035
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.5,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.0175
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.26
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty twelve-cup tin. Empty elemental object."
+}

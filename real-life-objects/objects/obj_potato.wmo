@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_potato",
+  "name": "Potato",
+  "category": "food_drink",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_raw_potato",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "capsule",
+    "dimensions_m": [
+      0.06,
+      0.05,
+      0.09
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.18,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.045
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.05
+  },
+  "behavior": {
+    "failure_mode": "bruise_squash",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "fresh",
+        "trigger": "dropped or squeezed",
+        "to": "bruised_squashed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Whole raw potato, hard but bruises. Empty elemental object."
+}

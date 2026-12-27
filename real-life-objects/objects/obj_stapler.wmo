@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_stapler",
+  "name": "Stapler",
+  "category": "office_school",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "cover",
+      "material_id": "mat_abs",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.045,
+      0.16,
+      0.06
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.35,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.03
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.045
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Desktop stapler, empty. Empty elemental object."
+}

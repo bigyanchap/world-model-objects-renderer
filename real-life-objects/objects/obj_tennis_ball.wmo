@@ -1,0 +1,65 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_tennis_ball",
+  "name": "Tennis ball",
+  "category": "toys_sports_shapes",
+  "benchmark_ref": "YCB tennis ball",
+  "parts": [
+    {
+      "name": "rubber core",
+      "material_id": "mat_natural_rubber",
+      "role": "primary",
+      "mass_fraction": 0.9
+    },
+    {
+      "name": "felt cover",
+      "material_id": "mat_cotton_fabric",
+      "role": "coating",
+      "mass_fraction": 0.1
+    }
+  ],
+  "geometry": {
+    "shape": "sphere",
+    "dimensions_m": [
+      0.067,
+      0.067,
+      0.067
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.058,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.0335
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.067
+  },
+  "behavior": {
+    "failure_mode": "elastic_bounce",
+    "reversible": true,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "round",
+        "trigger": "impact",
+        "to": "compressed",
+        "reversible": true
+      },
+      {
+        "from": "pressurized",
+        "trigger": "puncture or age",
+        "to": "flat",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Bounces and recovers shape. Loses pressure over time."
+}

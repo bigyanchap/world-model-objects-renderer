@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_garden_hose_coil",
+  "name": "Garden hose coil",
+  "category": "garden_outdoor",
+  "parts": [
+    {
+      "name": "hose",
+      "material_id": "mat_pvc_rigid",
+      "role": "primary",
+      "mass_fraction": 0.9
+    },
+    {
+      "name": "fittings",
+      "material_id": "mat_brass_70_30_annealed",
+      "role": "secondary",
+      "mass_fraction": 0.1
+    }
+  ],
+  "geometry": {
+    "shape": "torus",
+    "dimensions_m": [
+      0.55,
+      0.55,
+      0.25
+    ],
+    "hollow": false
+  },
+  "mass_kg": 3.5,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.125
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.55
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

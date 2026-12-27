@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_bowling_ball",
+  "name": "Bowling ball",
+  "category": "toys_sports_shapes",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_polyester_resin_unsaturated",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "sphere",
+    "dimensions_m": [
+      0.218,
+      0.218,
+      0.218
+    ],
+    "hollow": false
+  },
+  "mass_kg": 6.0,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.109
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.218
+  },
+  "behavior": {
+    "failure_mode": "none_rigid",
+    "reversible": true,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "normal handling",
+        "to": "intact",
+        "reversible": true
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Heavy rigid ball with finger holes. Empty elemental object."
+}

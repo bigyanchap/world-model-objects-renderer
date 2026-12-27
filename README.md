@@ -5,24 +5,23 @@ models. Written in Rust.
 
 ## Current state
 
-We are very far from that goal. What exists today is only the modeling of
-materials. Real objects will be created from these materials later. There
-is no renderer yet, and no real object has been modeled yet.
+We are very far from that goal. There is no renderer yet.
 
-That work lives in [`material-modeling/`](material-modeling/):
+- [`material-modeling/`](material-modeling/): materials modeled as
+  semi-structured JSON documents, one per material, source of truth.
+  Real objects are created from these materials.
+- [`real-life-objects/`](real-life-objects/): 500 real-life objects
+  forged from those materials, one `.wmo` file per object, seeded by
+  the YCB robotics manipulation benchmark set. All objects are empty
+  and elemental; filling and combining come with emulators, later.
 
-- `material-modeling/crates/wmo-core`: material types and catalog validation
-- `material-modeling/crates/wmo-cli`: catalog validator and sample generator
-- `material-modeling/materials/`: 200 JSON material documents, source of truth
-- `material-modeling/schemas/wmo_object.schema.json`: schema for `.wmo.json`
-  files that reference a material by `material_id`
-- `material-modeling/examples/object.wmo.json`: sample reference only,
-  not a modeled real object
+Behaviour is realistic and mostly irreversible: a glass dropped on rock
+shatters into pieces and never reassembles.
 
 ## Run what exists
 
 ```bash
 cd material-modeling
 cargo test --workspace
-cargo run -p wmo-cli
+cargo run -p wmo-cli -- validate-materials
 ```

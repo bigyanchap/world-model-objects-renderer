@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_mop",
+  "name": "Mop",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "handle",
+      "material_id": "mat_aluminum_6063_t5",
+      "role": "primary",
+      "mass_fraction": 0.5
+    },
+    {
+      "name": "head",
+      "material_id": "mat_cotton_fabric",
+      "role": "secondary",
+      "mass_fraction": 0.5
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.25,
+      0.25,
+      1.4
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.9,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.7
+  ],
+  "grasp": {
+    "graspable": false,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.25
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Cotton strands tear and fray. Empty elemental object."
+}

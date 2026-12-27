@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_table_fan",
+  "name": "Table fan",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "housing",
+      "material_id": "mat_abs",
+      "role": "primary",
+      "mass_fraction": 0.6
+    },
+    {
+      "name": "grille",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "secondary",
+      "mass_fraction": 0.4
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.32,
+      0.22,
+      0.45
+    ],
+    "hollow": false
+  },
+  "mass_kg": 2.2,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.225
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.22
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Electric table fan. Empty elemental object."
+}

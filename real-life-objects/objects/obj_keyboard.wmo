@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_keyboard",
+  "name": "Keyboard",
+  "category": "office_school",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_abs",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      0.45,
+      0.15,
+      0.03
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.8,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.015
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.15
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Desktop keyboard. Empty elemental object."
+}

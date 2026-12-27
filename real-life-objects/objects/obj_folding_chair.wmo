@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_folding_chair",
+  "name": "Folding chair",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "frame",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "seat",
+      "material_id": "mat_polypropylene",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.45,
+      0.08,
+      0.85
+    ],
+    "hollow": false
+  },
+  "mass_kg": 3.5,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.425
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Folded chair. Empty elemental object."
+}

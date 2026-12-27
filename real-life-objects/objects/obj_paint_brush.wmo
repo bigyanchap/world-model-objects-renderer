@@ -1,0 +1,64 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_paint_brush",
+  "name": "Paint brush",
+  "category": "tools_hardware",
+  "parts": [
+    {
+      "name": "handle",
+      "material_id": "mat_wood_pine",
+      "role": "primary",
+      "mass_fraction": 0.5
+    },
+    {
+      "name": "bristles",
+      "material_id": "mat_nylon_66_dry",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    },
+    {
+      "name": "ferrule",
+      "material_id": "mat_steel_304_annealed",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.05,
+      0.02,
+      0.24
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.07,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.12
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.02
+  },
+  "behavior": {
+    "failure_mode": "split",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "impact along grain or overload",
+        "to": "split",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

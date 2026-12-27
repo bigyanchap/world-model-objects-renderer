@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_binder_clip",
+  "name": "Binder clip",
+  "category": "office_school",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_steel_spring_5160",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.032,
+      0.025,
+      0.03
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.015,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.015
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.025
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Medium binder clip. Empty elemental object."
+}

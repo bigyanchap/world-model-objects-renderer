@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_volleyball",
+  "name": "Volleyball",
+  "category": "toys_sports_shapes",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_pvc_plasticized",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "sphere",
+    "dimensions_m": [
+      0.21,
+      0.21,
+      0.21
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.27,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.105
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.21
+  },
+  "behavior": {
+    "failure_mode": "elastic_bounce",
+    "reversible": true,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "round",
+        "trigger": "impact",
+        "to": "compressed_then_recovered",
+        "reversible": true
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Light inflated ball. Empty elemental object."
+}

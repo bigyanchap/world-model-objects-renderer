@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_aluminum_can",
+  "name": "Aluminum can",
+  "category": "containers",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_aluminum_3003_h14",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.066,
+      0.066,
+      0.122
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.014,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.061
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.066
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty drink can, crushes easily. Empty elemental object."
+}

@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_bed_sheet",
+  "name": "Bed sheet",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_cotton_fabric",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "sheet",
+    "dimensions_m": [
+      0.35,
+      0.06,
+      0.25
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.6,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.125
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Folded bed sheet. Empty elemental object."
+}

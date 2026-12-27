@@ -5,6 +5,7 @@
 //!   cargo run -p wmo-cli -- migrate          CSV catalog -> materials/*.json (source of truth)
 //!   cargo run -p wmo-cli -- validate-materials
 //!   cargo run -p wmo-cli -- export-csv       materials/*.json -> CSV export view
+//!   cargo run -p wmo-cli -- validate-objects real-life-objects/objects/*.wmo
 
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
@@ -36,7 +37,7 @@ fn parse_args(root: &Path) -> Args {
         out: root.join("examples/object.wmo.json"),
         materials_dir: root.join("materials"),
         material_id: "mat_steel_a36".to_string(),
-        expected_rows: Some(200),
+        expected_rows: None,
     };
     let mut iter = std::env::args().skip(1).peekable();
     if let Some(first) = iter.peek() {
@@ -58,7 +59,7 @@ fn parse_args(root: &Path) -> Args {
             "--material-id" => args.material_id = next_value("--material-id"),
             "--expected-rows" => args.expected_rows = next_value("--expected-rows").parse().ok(),
             "-h" | "--help" => {
-                println!("Usage: wmo-cli [validate-catalog|migrate|validate-materials|export-csv] [--catalog PATH] [--materials-dir PATH] [--material-id ID] [--out PATH] [--expected-rows N]");
+                println!("Usage: wmo-cli [validate-catalog|migrate|validate-materials|export-csv|validate-objects] [--catalog PATH] [--materials-dir PATH] [--material-id ID] [--out PATH] [--expected-rows N]");
                 std::process::exit(0);
             }
             other => {
@@ -75,7 +76,7 @@ fn load_catalog(args: &Args) -> Result<wmo_core::Catalog, ExitCode> {
         eprintln!("cannot read {}: {e}", args.catalog.display());
         ExitCode::FAILURE
     })?;
-    wmo_core::parse_catalog(&bytes, args.expected_rows).map_err(|errors| {
+    wmo_core::parse_catalog(&bytes, args.expected_rows.or(Some(200))).map_err(|errors| {
         eprintln!("INVALID catalog:");
         for e in &errors {
             eprintln!(" - {e}");
@@ -263,6 +264,74 @@ fn cmd_export_csv(args: &Args, root: &Path) -> ExitCode {
     ExitCode::SUCCESS
 }
 
+fn cmd_validate_objects(args: &Args, root: &Path) -> ExitCode {
+    // Objects live in their own folder beside material-modeling/.
+    let objects_dir = root.join("../real-life-objects/objects");
+    let docs = match load_documents(&args.materials_dir) {
+        Ok(v) => v,
+        Err(code) => return code,
+    };
+    let material_ids: std::collections::BTreeSet<&str> =
+        docs.iter().map(|d| d.material_id.as_str()).collect();
+    let mut errors: Vec<String> = Vec::new();
+    let mut count = 0usize;
+    let entries = match std::fs::read_dir(&objects_dir) {
+        Ok(v) => v,
+        Err(e) => {
+            eprintln!("cannot read {}: {e}", objects_dir.display());
+            return ExitCode::FAILURE;
+        }
+    };
+    for entry in entries.flatten() {
+        let path = entry.path();
+        if path.extension().and_then(|x| x.to_str()) != Some("wmo") {
+            continue;
+        }
+        count += 1;
+        let text = std::fs::read_to_string(&path).unwrap_or_default();
+        let value: serde_json::Value = match serde_json::from_str(&text) {
+            Ok(v) => v,
+            Err(e) => {
+                errors.push(format!("{}: invalid JSON: {e}", path.display()));
+                continue;
+            }
+        };
+        if value["format"] != "wmo" {
+            errors.push(format!("{}: format is not wmo", path.display()));
+        }
+        let mut fraction = 0.0f64;
+        if let Some(parts) = value["parts"].as_array() {
+            for part in parts {
+                let mid = part["material_id"].as_str().unwrap_or("");
+                if !material_ids.contains(mid) {
+                    errors.push(format!("{}: unknown material {mid}", path.display()));
+                }
+                if part["role"] == "contents" {
+                    errors.push(format!("{}: contents part, objects are elemental", path.display()));
+                }
+                fraction += part["mass_fraction"].as_f64().unwrap_or(0.0);
+            }
+        } else {
+            errors.push(format!("{}: parts missing", path.display()));
+        }
+        if (fraction - 1.0).abs() > 1e-6 {
+            errors.push(format!("{}: mass fractions sum to {fraction}", path.display()));
+        }
+        if value["mass_kg"].as_f64().map_or(true, |m| m <= 0.0) {
+            errors.push(format!("{}: mass_kg not positive", path.display()));
+        }
+    }
+    if !errors.is_empty() {
+        eprintln!("INVALID objects:");
+        for e in &errors {
+            eprintln!(" - {e}");
+        }
+        return ExitCode::FAILURE;
+    }
+    println!("OK: {count} .wmo objects, all valid, all empty and elemental");
+    ExitCode::SUCCESS
+}
+
 fn main() -> ExitCode {
     let root = workspace_root();
     let args = parse_args(&root);
@@ -271,6 +340,7 @@ fn main() -> ExitCode {
         "migrate" => cmd_migrate(&args),
         "validate-materials" => cmd_validate_materials(&args),
         "export-csv" => cmd_export_csv(&args, &root),
+        "validate-objects" => cmd_validate_objects(&args, &root),
         other => {
             eprintln!("unknown command: {other}");
             ExitCode::from(2)

@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_umbrella",
+  "name": "Umbrella (closed)",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "canopy",
+      "material_id": "mat_nylon_fabric",
+      "role": "primary",
+      "mass_fraction": 0.5
+    },
+    {
+      "name": "shaft and ribs",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "secondary",
+      "mass_fraction": 0.5
+    }
+  ],
+  "geometry": {
+    "shape": "capsule",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.85
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.45,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.425
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Closed umbrella; canopy tears. Empty elemental object."
+}

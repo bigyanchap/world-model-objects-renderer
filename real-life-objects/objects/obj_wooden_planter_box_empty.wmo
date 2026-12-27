@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_wooden_planter_box_empty",
+  "name": "Empty wooden planter box",
+  "category": "garden_outdoor",
+  "parts": [
+    {
+      "name": "box",
+      "material_id": "mat_wood_pine",
+      "role": "primary",
+      "mass_fraction": 0.95
+    },
+    {
+      "name": "screws",
+      "material_id": "mat_steel_1045_normalized",
+      "role": "secondary",
+      "mass_fraction": 0.05
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.6,
+      0.25,
+      0.25
+    ],
+    "hollow": true
+  },
+  "mass_kg": 3.5,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.125
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.25
+  },
+  "behavior": {
+    "failure_mode": "split",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "impact along grain or overload",
+        "to": "split",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

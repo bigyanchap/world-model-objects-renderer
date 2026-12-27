@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_ice_pack_empty",
+  "name": "Ice pack pouch, empty",
+  "category": "personal_care_medical",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_ldpe",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.15,
+      0.03,
+      0.22
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.03,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.11
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.03
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty flexible ice pack pouch, no fill. Empty elemental object."
+}

@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_garden_rake",
+  "name": "Garden rake",
+  "category": "garden_outdoor",
+  "parts": [
+    {
+      "name": "head",
+      "material_id": "mat_steel_1045_normalized",
+      "role": "primary",
+      "mass_fraction": 0.4
+    },
+    {
+      "name": "handle",
+      "material_id": "mat_wood_pine",
+      "role": "secondary",
+      "mass_fraction": 0.6
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.36,
+      0.08,
+      1.5
+    ],
+    "hollow": false
+  },
+  "mass_kg": 1.6,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.75
+  ],
+  "grasp": {
+    "graspable": false,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

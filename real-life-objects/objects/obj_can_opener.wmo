@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_can_opener",
+  "name": "Can opener",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "mechanism",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "primary",
+      "mass_fraction": 0.8
+    },
+    {
+      "name": "handles",
+      "material_id": "mat_abs",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.18,
+      0.06,
+      0.04
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.18,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.02
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Hand can opener. Empty elemental object."
+}

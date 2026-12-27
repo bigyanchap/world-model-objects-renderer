@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_flour_bag_empty",
+  "name": "Flour bag, empty",
+  "category": "food_drink",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_paper",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.18,
+      0.09,
+      0.28
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.04,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.14
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.09
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty paper flour bag. Empty elemental object."
+}

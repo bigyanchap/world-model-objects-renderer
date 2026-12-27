@@ -1,0 +1,2734 @@
+[
+  {
+    "object_id": "obj_power_drill",
+    "name": "Cordless power drill",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB power drill",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "motor and chuck",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.2,
+      0.08,
+      0.22
+    ],
+    "mass_kg": 1.4,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_scissors",
+    "name": "Scissors",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB scissors",
+    "parts": [
+      {
+        "name": "blades",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "handles",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.21,
+      0.08,
+      0.015
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_large_clamp",
+    "name": "Large spring clamp",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB large clamp",
+    "parts": [
+      {
+        "name": "jaws",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "spring",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.16,
+      0.05,
+      0.07
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_extra_large_clamp",
+    "name": "Extra large spring clamp",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB extra large clamp",
+    "parts": [
+      {
+        "name": "jaws",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "spring",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.2,
+      0.06,
+      0.09
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_medium_spring_clamp",
+    "name": "Medium spring clamp",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB spring clamp",
+    "parts": [
+      {
+        "name": "jaws",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "spring",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.12,
+      0.04,
+      0.055
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_small_spring_clamp",
+    "name": "Small spring clamp",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB spring clamp",
+    "parts": [
+      {
+        "name": "jaws",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "spring",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.09,
+      0.03,
+      0.04
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_flat_screwdriver",
+    "name": "Flathead screwdriver",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB flat screwdriver",
+    "parts": [
+      {
+        "name": "shaft",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.22
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_phillips_screwdriver",
+    "name": "Phillips screwdriver",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB Phillips screwdriver",
+    "parts": [
+      {
+        "name": "shaft",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.22
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_adjustable_wrench",
+    "name": "Adjustable wrench",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB adjustable wrench",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.06,
+      0.015,
+      0.25
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_padlock",
+    "name": "Padlock",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB padlock",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "shackle",
+        "material_id": "mat_steel_304_annealed",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.05,
+      0.02,
+      0.08
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wood_block",
+    "name": "Wood block",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB wood block",
+    "parts": [
+      {
+        "name": "block",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.075,
+      0.05,
+      0.025
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_plastic_bolt",
+    "name": "Plastic bolt",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB plastic bolt",
+    "parts": [
+      {
+        "name": "bolt",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.03,
+      0.03,
+      0.09
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_plastic_nut",
+    "name": "Plastic nut",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB plastic nut",
+    "parts": [
+      {
+        "name": "nut",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.045,
+      0.045,
+      0.03
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wood_screw",
+    "name": "Wood screw",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB wood screw",
+    "parts": [
+      {
+        "name": "screw",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.005,
+      0.005,
+      0.04
+    ],
+    "mass_kg": 0.003,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_nail_small",
+    "name": "Small nail",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB nail",
+    "parts": [
+      {
+        "name": "nail",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.003,
+      0.003,
+      0.05
+    ],
+    "mass_kg": 0.002,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_nail_large",
+    "name": "Large nail",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB nail",
+    "parts": [
+      {
+        "name": "nail",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.005,
+      0.005,
+      0.1
+    ],
+    "mass_kg": 0.008,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_ball_peen_hammer",
+    "name": "Ball-peen hammer",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "head",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.75
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.25
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.11,
+      0.03,
+      0.32
+    ],
+    "mass_kg": 0.65,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_rubber_mallet",
+    "name": "Rubber mallet",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "head",
+        "material_id": "mat_natural_rubber",
+        "role": "primary",
+        "mass_fraction": 0.65
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.35
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.09,
+      0.06,
+      0.32
+    ],
+    "mass_kg": 0.55,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_sledgehammer",
+    "name": "Sledgehammer",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "head",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.17,
+      0.06,
+      0.8
+    ],
+    "mass_kg": 4.5,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_combination_wrench",
+    "name": "Combination wrench",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.035,
+      0.008,
+      0.2
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_ratchet_wrench",
+    "name": "Ratchet wrench",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.04,
+      0.02,
+      0.25
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_hex_key",
+    "name": "Hex key",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "key",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.06,
+      0.008,
+      0.09
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_torx_screwdriver",
+    "name": "Torx screwdriver",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "shaft",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.2
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_needle_nose_pliers",
+    "name": "Needle-nose pliers",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "jaws",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "grips",
+        "material_id": "mat_pvc_rigid",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.05,
+      0.015,
+      0.16
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_slip_joint_pliers",
+    "name": "Slip-joint pliers",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "jaws",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "grips",
+        "material_id": "mat_pvc_rigid",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.055,
+      0.015,
+      0.2
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_locking_pliers",
+    "name": "Locking pliers",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.06,
+      0.02,
+      0.25
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wire_cutters",
+    "name": "Wire cutters",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "jaws",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "grips",
+        "material_id": "mat_pvc_rigid",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.05,
+      0.015,
+      0.16
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_bolt_cutters",
+    "name": "Bolt cutters",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "jaws and arms",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "grips",
+        "material_id": "mat_natural_rubber",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.14,
+      0.03,
+      0.6
+    ],
+    "mass_kg": 2.2,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_pipe_wrench",
+    "name": "Pipe wrench",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.08,
+      0.03,
+      0.35
+    ],
+    "mass_kg": 1.1,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_tape_measure",
+    "name": "Tape measure",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "case",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "tape",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.075,
+      0.04,
+      0.075
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_spirit_level",
+    "name": "Spirit level",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "vials",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.6,
+      0.025,
+      0.05
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_carpenter_square",
+    "name": "Carpenter square",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "square",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.4,
+      0.3,
+      0.003
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_utility_knife",
+    "name": "Utility knife",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "handle",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "blade",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.16,
+      0.025,
+      0.035
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_hand_saw",
+    "name": "Hand saw",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.55,
+      0.14,
+      0.03
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_hacksaw",
+    "name": "Hacksaw",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "frame",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.45,
+      0.13,
+      0.025
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_cordless_jigsaw",
+    "name": "Cordless jigsaw",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.65
+      },
+      {
+        "name": "motor and shoe",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.35
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.24,
+      0.08,
+      0.2
+    ],
+    "mass_kg": 1.8,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_angle_grinder",
+    "name": "Angle grinder",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.55
+      },
+      {
+        "name": "motor and disc",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.45
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.3,
+      0.12,
+      0.12
+    ],
+    "mass_kg": 2.0,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_orbital_sander",
+    "name": "Orbital sander",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "motor",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.24,
+      0.12,
+      0.15
+    ],
+    "mass_kg": 1.4,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_heat_gun",
+    "name": "Heat gun",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "nozzle",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.26,
+      0.08,
+      0.22
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_soldering_iron",
+    "name": "Soldering iron",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "handle",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "shaft and tip",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.5
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.03,
+      0.03,
+      0.24
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_multimeter",
+    "name": "Digital multimeter",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "case",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "dial and screen",
+        "material_id": "mat_polycarbonate",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.09,
+      0.04,
+      0.18
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_stud_finder",
+    "name": "Stud finder",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "case",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.08,
+      0.04,
+      0.16
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_flashlight",
+    "name": "Flashlight",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "lens",
+        "material_id": "mat_polycarbonate",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.04,
+      0.04,
+      0.16
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_headlamp",
+    "name": "Headlamp",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "housing",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "strap",
+        "material_id": "mat_cotton_fabric",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.07,
+      0.05,
+      0.05
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_step_ladder",
+    "name": "Step ladder",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "frame",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "feet",
+        "material_id": "mat_natural_rubber",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.45,
+      0.12,
+      1.2
+    ],
+    "mass_kg": 5.5,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_extension_cord_coil",
+    "name": "Extension cord coil",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "cable jacket",
+        "material_id": "mat_pvc_rigid",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "conductors",
+        "material_id": "mat_copper_etp_c11000",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.28,
+      0.28,
+      0.1
+    ],
+    "mass_kg": 1.2,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_duct_tape_roll",
+    "name": "Duct tape roll",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "tape",
+        "material_id": "mat_polyethylene_tape",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "core",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.13,
+      0.13,
+      0.05
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_electrical_tape_roll",
+    "name": "Electrical tape roll",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "tape",
+        "material_id": "mat_pvc_rigid",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "core",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.02
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_cable_tie",
+    "name": "Cable tie",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "tie",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.2,
+      0.005,
+      0.002
+    ],
+    "mass_kg": 0.002,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_plastic_chain",
+    "name": "Plastic chain",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB plastic chain",
+    "parts": [
+      {
+        "name": "links",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.5,
+      0.04,
+      0.02
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_steel_washer",
+    "name": "Steel washer",
+    "category": "tools_hardware",
+    "benchmark_ref": "YCB washer",
+    "parts": [
+      {
+        "name": "washer",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.04,
+      0.04,
+      0.003
+    ],
+    "mass_kg": 0.012,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_hex_bolt_steel",
+    "name": "Steel hex bolt",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "bolt",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.018,
+      0.018,
+      0.06
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_hex_nut_steel",
+    "name": "Steel hex nut",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "nut",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.018,
+      0.018,
+      0.01
+    ],
+    "mass_kg": 0.012,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wing_nut",
+    "name": "Wing nut",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "nut",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.035,
+      0.015,
+      0.02
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_eye_bolt",
+    "name": "Eye bolt",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "bolt",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.035,
+      0.01,
+      0.09
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wood_dowel",
+    "name": "Wood dowel",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "dowel",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.02,
+      0.02,
+      0.3
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_sandpaper_sheet",
+    "name": "Sandpaper sheet",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "backing",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "abrasive",
+        "material_id": "mat_silicon_carbide",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.28,
+      0.23,
+      0.001
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_paint_brush",
+    "name": "Paint brush",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "bristles",
+        "material_id": "mat_nylon_66_dry",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      },
+      {
+        "name": "ferrule",
+        "material_id": "mat_steel_304_annealed",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.05,
+      0.02,
+      0.24
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_paint_roller",
+    "name": "Paint roller",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "roller cover",
+        "material_id": "mat_polyurethane_foam_flexible",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "frame",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.24,
+      0.06,
+      0.3
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_putty_knife",
+    "name": "Putty knife",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.05,
+      0.015,
+      0.22
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wood_chisel",
+    "name": "Wood chisel",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 0.65
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.35
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.27
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_metal_file",
+    "name": "Metal file",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "file",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.008,
+      0.3
+    ],
+    "mass_kg": 0.16,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wood_rasp",
+    "name": "Wood rasp",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "rasp",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.01,
+      0.3
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_awl",
+    "name": "Awl",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "point",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.5
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.03,
+      0.03,
+      0.16
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_staple_gun",
+    "name": "Staple gun",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "grip",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.18,
+      0.03,
+      0.09
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_hot_glue_gun",
+    "name": "Hot glue gun",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "nozzle",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.18,
+      0.05,
+      0.16
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_caulk_gun",
+    "name": "Caulk gun",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "frame",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.33,
+      0.06,
+      0.2
+    ],
+    "mass_kg": 0.55,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_toolbox_empty",
+    "name": "Empty toolbox",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "box",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "latches",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.45,
+      0.22,
+      0.22
+    ],
+    "mass_kg": 2.2,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_cordless_impact_driver",
+    "name": "Cordless impact driver",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "motor and chuck",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.16,
+      0.07,
+      0.2
+    ],
+    "mass_kg": 1.1,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_combination_square",
+    "name": "Combination square",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "ruler",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "head",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.3,
+      0.05,
+      0.025
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_trowel",
+    "name": "Garden trowel",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.65
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.35
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.08,
+      0.03,
+      0.32
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_hand_fork",
+    "name": "Garden hand fork",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "tines",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.65
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.35
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.08,
+      0.03,
+      0.32
+    ],
+    "mass_kg": 0.28,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_pruning_shears",
+    "name": "Pruning shears",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "blades",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "handles",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.06,
+      0.025,
+      0.22
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_hedge_shears",
+    "name": "Hedge shears",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "blades",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 0.65
+      },
+      {
+        "name": "handles",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.35
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.16,
+      0.04,
+      0.6
+    ],
+    "mass_kg": 1.1,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_loppers",
+    "name": "Loppers",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "blades",
+        "material_id": "mat_steel_tool_o1_hardened",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "handles",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "secondary",
+        "mass_fraction": 0.5
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.18,
+      0.04,
+      0.7
+    ],
+    "mass_kg": 1.3,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_spade",
+    "name": "Garden spade",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.55
+      },
+      {
+        "name": "shaft",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.45
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.2,
+      0.05,
+      1.1
+    ],
+    "mass_kg": 1.8,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_digging_fork",
+    "name": "Digging fork",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "tines",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.55
+      },
+      {
+        "name": "shaft",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.45
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.2,
+      0.05,
+      1.1
+    ],
+    "mass_kg": 1.9,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_rake",
+    "name": "Garden rake",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "head",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.36,
+      0.08,
+      1.5
+    ],
+    "mass_kg": 1.6,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_leaf_rake",
+    "name": "Leaf rake",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "tines",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.6,
+      0.06,
+      1.5
+    ],
+    "mass_kg": 1.0,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_hoe",
+    "name": "Garden hoe",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.16,
+      0.08,
+      1.4
+    ],
+    "mass_kg": 1.4,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_watering_can_empty",
+    "name": "Empty watering can",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "can",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.42,
+      0.18,
+      0.3
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_hose_coil",
+    "name": "Garden hose coil",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "hose",
+        "material_id": "mat_pvc_rigid",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "fittings",
+        "material_id": "mat_brass_70_30_annealed",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.55,
+      0.55,
+      0.25
+    ],
+    "mass_kg": 3.5,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_hose_nozzle",
+    "name": "Hose nozzle",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "fitting",
+        "material_id": "mat_brass_70_30_annealed",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.16
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_terracotta_plant_pot",
+    "name": "Terracotta plant pot",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "pot",
+        "material_id": "mat_terracotta",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.2,
+      0.18
+    ],
+    "mass_kg": 1.1,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_plastic_plant_pot",
+    "name": "Plastic plant pot",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "pot",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.2,
+      0.18
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_seed_tray",
+    "name": "Seed tray",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "tray",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.36,
+      0.23,
+      0.06
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_glove",
+    "name": "Garden glove",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "palm",
+        "material_id": "mat_leather",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "back",
+        "material_id": "mat_cotton_fabric",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.1,
+      0.03,
+      0.26
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_kneeling_pad",
+    "name": "Kneeling pad",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "pad",
+        "material_id": "mat_eva_foam",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.4,
+      0.2,
+      0.04
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wheelbarrow_empty",
+    "name": "Empty wheelbarrow",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "tray",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "handles and legs",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.25
+      },
+      {
+        "name": "wheel",
+        "material_id": "mat_natural_rubber",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      1.45,
+      0.65,
+      0.65
+    ],
+    "mass_kg": 14.0,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_bucket",
+    "name": "Garden bucket",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "bucket",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.32,
+      0.32,
+      0.3
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_compost_bin_empty",
+    "name": "Empty compost bin",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "bin",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.8,
+      0.8,
+      0.9
+    ],
+    "mass_kg": 8.0,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_bird_feeder_empty",
+    "name": "Empty bird feeder",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "window",
+        "material_id": "mat_pmma_acrylic",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.2,
+      0.3
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_garden_gnome",
+    "name": "Garden gnome",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "figure",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.15,
+      0.13,
+      0.35
+    ],
+    "mass_kg": 1.2,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_stepping_stone",
+    "name": "Stepping stone",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "stone",
+        "material_id": "mat_concrete_normal_strength",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.4,
+      0.4,
+      0.04
+    ],
+    "mass_kg": 9.0,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_clay_paver_brick",
+    "name": "Clay paver brick",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "brick",
+        "material_id": "mat_clay_brick_fired",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.2,
+      0.1,
+      0.06
+    ],
+    "mass_kg": 2.4,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_concrete_paver",
+    "name": "Concrete paver",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "paver",
+        "material_id": "mat_concrete_normal_strength",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.05
+    ],
+    "mass_kg": 10.0,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_wooden_planter_box_empty",
+    "name": "Empty wooden planter box",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "box",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.95
+      },
+      {
+        "name": "screws",
+        "material_id": "mat_steel_1045_normalized",
+        "role": "secondary",
+        "mass_fraction": 0.05
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.6,
+      0.25,
+      0.25
+    ],
+    "mass_kg": 3.5,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_bamboo_garden_stake",
+    "name": "Bamboo garden stake",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "stake",
+        "material_id": "mat_bamboo_along_grain",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.02,
+      0.02,
+      1.2
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_twine_ball",
+    "name": "Twine ball",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "twine",
+        "material_id": "mat_jute_fiber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.09,
+      0.09,
+      0.09
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  },
+  {
+    "object_id": "obj_pump_sprayer_empty",
+    "name": "Empty pump sprayer",
+    "category": "garden_outdoor",
+    "parts": [
+      {
+        "name": "tank",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "wand and nozzle",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.18,
+      0.18,
+      0.45
+    ],
+    "mass_kg": 0.9,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Typical empty elemental object; dimensions and mass are typical values."
+  }
+]

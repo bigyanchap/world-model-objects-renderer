@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_grape",
+  "name": "Grape",
+  "kind": "solid",
+  "category": "food",
+  "properties": {
+    "density": {
+      "value": 1000,
+      "unit": "kg/m3",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Added because a real-life object needed this material. Typical density prior."
+}

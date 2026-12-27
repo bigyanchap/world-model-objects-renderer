@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_laptop",
+  "name": "Laptop (closed)",
+  "category": "office_school",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_aluminum_6061_t6",
+      "role": "primary",
+      "mass_fraction": 0.8
+    },
+    {
+      "name": "screen",
+      "material_id": "mat_soda_lime_glass",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      0.33,
+      0.23,
+      0.018
+    ],
+    "hollow": false
+  },
+  "mass_kg": 1.4,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.009
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.23
+  },
+  "behavior": {
+    "failure_mode": "brittle_crack",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "cracked",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Closed laptop; screen cracks. Empty elemental object."
+}

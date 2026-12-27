@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_cotton_fabric",
+  "name": "Cotton fabric",
+  "kind": "solid",
+  "category": "household",
+  "properties": {
+    "density": {
+      "value": 400,
+      "unit": "kg/m3",
+      "status": "range_estimate",
+      "range": [
+        200,
+        700
+      ]
+    },
+    "uts": {
+      "value": 30,
+      "unit": "MPa",
+      "status": "range_estimate",
+      "range": [
+        10,
+        60
+      ]
+    },
+    "ductility_pct": {
+      "value": 10,
+      "unit": "%",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Woven textile; direction and weave dependent. Flexible sheet, folds and drapes."
+}

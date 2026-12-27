@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_blender_jar",
+  "name": "Blender jar",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "jar",
+      "material_id": "mat_polycarbonate",
+      "role": "primary",
+      "mass_fraction": 0.85
+    },
+    {
+      "name": "lid",
+      "material_id": "mat_polypropylene",
+      "role": "secondary",
+      "mass_fraction": 0.15
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.16,
+      0.14,
+      0.24
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.5,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.12
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.14
+  },
+  "behavior": {
+    "failure_mode": "brittle_crack",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "cracked",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty jar, no base motor. Empty elemental object."
+}

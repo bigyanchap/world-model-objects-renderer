@@ -1,0 +1,2457 @@
+[
+  {
+    "object_id": "obj_foam_brick",
+    "name": "Foam brick",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB foam brick",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyurethane_foam_flexible",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.075,
+      0.05,
+      0.025
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Soft foam block, compresses and slowly recovers."
+  },
+  {
+    "object_id": "obj_wood_block",
+    "name": "Wood block",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB wood block",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Solid hardwood cube."
+  },
+  {
+    "object_id": "obj_baseball",
+    "name": "Baseball",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB baseball",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_leather",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_cork",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.074,
+      0.074,
+      0.074
+    ],
+    "mass_kg": 0.145,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Leather cover over cork and rubber core, empty of contents."
+  },
+  {
+    "object_id": "obj_softball",
+    "name": "Softball",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB softball",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_leather",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_cork",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.097,
+      0.097,
+      0.097
+    ],
+    "mass_kg": 0.19,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Larger, softer ball."
+  },
+  {
+    "object_id": "obj_golf_ball",
+    "name": "Golf ball",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB golf ball",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_tpu_95a",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.043,
+      0.043,
+      0.043
+    ],
+    "mass_kg": 0.046,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Dimpled hard ball, bounces."
+  },
+  {
+    "object_id": "obj_racquetball",
+    "name": "Racquetball",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB racquetball",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_natural_rubber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.057,
+      0.057,
+      0.057
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Hollow rubber ball."
+  },
+  {
+    "object_id": "obj_mini_soccer_ball",
+    "name": "Mini soccer ball",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB mini soccer ball",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pvc_plasticized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.15,
+      0.15,
+      0.15
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Inflated hollow ball, elemental."
+  },
+  {
+    "object_id": "obj_basketball",
+    "name": "Basketball",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_natural_rubber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "mass_kg": 0.62,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Inflated hollow ball."
+  },
+  {
+    "object_id": "obj_american_football",
+    "name": "American football",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_leather",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.28,
+      0.17,
+      0.17
+    ],
+    "mass_kg": 0.43,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Prolate inflated ball."
+  },
+  {
+    "object_id": "obj_volleyball",
+    "name": "Volleyball",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pvc_plasticized",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.21,
+      0.21,
+      0.21
+    ],
+    "mass_kg": 0.27,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Light inflated ball."
+  },
+  {
+    "object_id": "obj_bowling_ball",
+    "name": "Bowling ball",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_resin_unsaturated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.218,
+      0.218,
+      0.218
+    ],
+    "mass_kg": 6.0,
+    "failure_mode": "none_rigid",
+    "data_status": "range_estimate",
+    "notes": "Heavy rigid ball with finger holes."
+  },
+  {
+    "object_id": "obj_table_tennis_ball",
+    "name": "Table tennis ball",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.04,
+      0.04,
+      0.04
+    ],
+    "mass_kg": 0.0027,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Thin hollow shell, dents and cracks."
+  },
+  {
+    "object_id": "obj_shuttlecock",
+    "name": "Badminton shuttlecock",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_cork",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "cone",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.09
+    ],
+    "mass_kg": 0.005,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Feather skirt on cork tip."
+  },
+  {
+    "object_id": "obj_glass_marble",
+    "name": "Glass marble",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB marble",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.016,
+      0.016,
+      0.016
+    ],
+    "mass_kg": 0.005,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Small glass sphere, chips or cracks on hard impact."
+  },
+  {
+    "object_id": "obj_large_glass_marble",
+    "name": "Large glass marble",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB marble",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.025
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Shooter marble."
+  },
+  {
+    "object_id": "obj_steel_ball",
+    "name": "Steel ball",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_52100_hardened",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.025
+    ],
+    "mass_kg": 0.064,
+    "failure_mode": "none_rigid",
+    "data_status": "range_estimate",
+    "notes": "Bearing ball, very hard."
+  },
+  {
+    "object_id": "obj_die",
+    "name": "Die",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB dice",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pmma_acrylic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.016,
+      0.016,
+      0.016
+    ],
+    "mass_kg": 0.005,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Single gaming die."
+  },
+  {
+    "object_id": "obj_foam_die",
+    "name": "Foam die",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_eva_foam",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Soft oversized die."
+  },
+  {
+    "object_id": "obj_washer_small",
+    "name": "Small washer",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB washer",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.02,
+      0.02,
+      0.002
+    ],
+    "mass_kg": 0.002,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Flat ring."
+  },
+  {
+    "object_id": "obj_washer_large",
+    "name": "Large washer",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB washer",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.04,
+      0.04,
+      0.003
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Flat ring."
+  },
+  {
+    "object_id": "obj_plastic_chain",
+    "name": "Plastic chain",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB chain",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.3,
+      0.05,
+      0.02
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Linked plastic rings, drapes."
+  },
+  {
+    "object_id": "obj_metal_chain",
+    "name": "Metal chain",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.3,
+      0.04,
+      0.02
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Linked steel rings, drapes."
+  },
+  {
+    "object_id": "obj_rope",
+    "name": "Rope",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB rope",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.5,
+      0.02,
+      0.02
+    ],
+    "mass_kg": 0.1,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Coiled rope segment, flexible."
+  },
+  {
+    "object_id": "obj_jump_rope",
+    "name": "Jump rope",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pvc_rigid",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.3,
+      0.1,
+      0.05
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Cord with two handles, coiled."
+  },
+  {
+    "object_id": "obj_stacking_block",
+    "name": "Stacking block",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB stacking blocks",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "One block from a stacking set."
+  },
+  {
+    "object_id": "obj_alphabet_block",
+    "name": "Alphabet block",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.045,
+      0.045,
+      0.045
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Printed wooden block."
+  },
+  {
+    "object_id": "obj_toy_airplane",
+    "name": "Toy airplane",
+    "category": "toys_sports_shapes",
+    "benchmark_ref": "YCB toy airplane",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.2,
+      0.18,
+      0.08
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Assembled plastic airplane."
+  },
+  {
+    "object_id": "obj_rubik_cube",
+    "name": "Rubik cube",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.057,
+      0.057,
+      0.057
+    ],
+    "mass_kg": 0.11,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Twisty puzzle cube."
+  },
+  {
+    "object_id": "obj_yoyo",
+    "name": "Yo-yo",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.035
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Two discs on an axle with string."
+  },
+  {
+    "object_id": "obj_spinning_top",
+    "name": "Spinning top",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cone",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.06
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Turned wooden top."
+  },
+  {
+    "object_id": "obj_puzzle_piece",
+    "name": "Jigsaw puzzle piece",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.002
+    ],
+    "mass_kg": 0.005,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Single cardboard piece."
+  },
+  {
+    "object_id": "obj_playing_card",
+    "name": "Playing card",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.063,
+      0.088,
+      0.0003
+    ],
+    "mass_kg": 0.002,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Thin coated card, bends and tears."
+  },
+  {
+    "object_id": "obj_chess_pawn",
+    "name": "Chess pawn",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.05
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Turned wooden pawn."
+  },
+  {
+    "object_id": "obj_chess_king",
+    "name": "Chess king",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_walnut",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.035,
+      0.035,
+      0.095
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Turned wooden king."
+  },
+  {
+    "object_id": "obj_domino",
+    "name": "Domino tile",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.05,
+      0.025,
+      0.008
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Flat tile."
+  },
+  {
+    "object_id": "obj_toy_car",
+    "name": "Toy car",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_natural_rubber",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.12,
+      0.05,
+      0.04
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Plastic body, rubber wheels."
+  },
+  {
+    "object_id": "obj_toy_train",
+    "name": "Toy train locomotive",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.15,
+      0.05,
+      0.07
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Wooden locomotive."
+  },
+  {
+    "object_id": "obj_teddy_bear",
+    "name": "Teddy bear",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_plush",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.3,
+      0.2,
+      0.15
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Soft plush, deformable."
+  },
+  {
+    "object_id": "obj_plush_rabbit",
+    "name": "Plush rabbit",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_plush",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.18,
+      0.15,
+      0.3
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Soft plush with ears."
+  },
+  {
+    "object_id": "obj_doll",
+    "name": "Doll",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pvc_plasticized",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_polyester_fabric",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.12,
+      0.08,
+      0.3
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Vinyl doll with fabric clothes."
+  },
+  {
+    "object_id": "obj_action_figure",
+    "name": "Action figure",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.06,
+      0.03,
+      0.15
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Jointed plastic figure."
+  },
+  {
+    "object_id": "obj_building_brick",
+    "name": "Building brick",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.032,
+      0.016,
+      0.012
+    ],
+    "mass_kg": 0.002,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Interlocking brick."
+  },
+  {
+    "object_id": "obj_large_building_brick",
+    "name": "Large building brick",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.064,
+      0.032,
+      0.024
+    ],
+    "mass_kg": 0.008,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Toddler-size interlocking brick."
+  },
+  {
+    "object_id": "obj_toy_bucket",
+    "name": "Toy bucket",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.18,
+      0.18,
+      0.16
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty sand bucket."
+  },
+  {
+    "object_id": "obj_toy_shovel",
+    "name": "Toy shovel",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.25,
+      0.08,
+      0.04
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Sand shovel."
+  },
+  {
+    "object_id": "obj_water_pistol",
+    "name": "Water pistol",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.2,
+      0.04,
+      0.15
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic water gun."
+  },
+  {
+    "object_id": "obj_kite",
+    "name": "Kite",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_nylon_fabric",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_wood_balsa",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.6,
+      0.5,
+      0.02
+    ],
+    "mass_kg": 0.1,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Diamond kite, folded flat state."
+  },
+  {
+    "object_id": "obj_flying_disc",
+    "name": "Flying disc",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.27,
+      0.27,
+      0.03
+    ],
+    "mass_kg": 0.175,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Frisbee-type disc."
+  },
+  {
+    "object_id": "obj_hula_hoop",
+    "name": "Hula hoop",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.9,
+      0.9,
+      0.025
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Large flexible ring."
+  },
+  {
+    "object_id": "obj_skateboard",
+    "name": "Skateboard",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_plywood_birch",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_tpu_95a",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.8,
+      0.2,
+      0.1
+    ],
+    "mass_kg": 2.5,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Deck, trucks and wheels."
+  },
+  {
+    "object_id": "obj_kick_scooter",
+    "name": "Kick scooter",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_tpu_95a",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.7,
+      0.35,
+      0.8
+    ],
+    "mass_kg": 3.0,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Folding scooter, unfolded."
+  },
+  {
+    "object_id": "obj_bicycle_helmet",
+    "name": "Bicycle helmet",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_eps_foam",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_polycarbonate",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.28,
+      0.22,
+      0.18
+    ],
+    "mass_kg": 0.28,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Foam liner crushes in impact, single use."
+  },
+  {
+    "object_id": "obj_baseball_bat",
+    "name": "Baseball bat",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.86,
+      0.066,
+      0.066
+    ],
+    "mass_kg": 0.9,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Wooden bat."
+  },
+  {
+    "object_id": "obj_tennis_racket",
+    "name": "Tennis racket",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cfrp_quasi_isotropic",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_nylon_66_dry",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.685,
+      0.28,
+      0.03
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Graphite frame, strung."
+  },
+  {
+    "object_id": "obj_badminton_racket",
+    "name": "Badminton racket",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_nylon_66_dry",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.675,
+      0.2,
+      0.02
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Light racket, strung."
+  },
+  {
+    "object_id": "obj_dumbbell",
+    "name": "Dumbbell",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_iron_gray_cast_g25",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.25,
+      0.12,
+      0.12
+    ],
+    "mass_kg": 5.0,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Cast iron weights on steel handle."
+  },
+  {
+    "object_id": "obj_kettlebell",
+    "name": "Kettlebell",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_iron_gray_cast_g25",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.21,
+      0.21,
+      0.28
+    ],
+    "mass_kg": 8.0,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Cast iron ball with handle."
+  },
+  {
+    "object_id": "obj_yoga_block",
+    "name": "Yoga block",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_eva_foam",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.23,
+      0.15,
+      0.1
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Firm foam block."
+  },
+  {
+    "object_id": "obj_resistance_band",
+    "name": "Resistance band",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_natural_rubber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.6,
+      0.05,
+      0.005
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Elastic loop band."
+  },
+  {
+    "object_id": "obj_bean_bag",
+    "name": "Bean bag",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 0.3
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_eps_foam",
+        "role": "secondary",
+        "mass_fraction": 0.7
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.12,
+      0.12,
+      0.04
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Fabric pouch with bead fill, deformable."
+  },
+  {
+    "object_id": "obj_shipping_box",
+    "name": "Cardboard shipping box",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty corrugated box."
+  },
+  {
+    "object_id": "obj_small_cardboard_box",
+    "name": "Small cardboard box",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.15,
+      0.15
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty box."
+  },
+  {
+    "object_id": "obj_storage_bin",
+    "name": "Plastic storage bin",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.45,
+      0.35,
+      0.3
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty bin without lid."
+  },
+  {
+    "object_id": "obj_storage_bin_lid",
+    "name": "Storage bin lid",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.45,
+      0.35,
+      0.03
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Snap lid."
+  },
+  {
+    "object_id": "obj_laundry_basket",
+    "name": "Laundry basket",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.55,
+      0.4,
+      0.35
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty vented basket."
+  },
+  {
+    "object_id": "obj_shopping_basket",
+    "name": "Shopping basket",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.43,
+      0.3,
+      0.25
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty basket with handles."
+  },
+  {
+    "object_id": "obj_tote_bag",
+    "name": "Tote bag",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.4,
+      0.1,
+      0.4
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty fabric bag, drapes."
+  },
+  {
+    "object_id": "obj_backpack",
+    "name": "Backpack",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_fabric",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_nylon_66_dry",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.15,
+      0.45
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty backpack."
+  },
+  {
+    "object_id": "obj_suitcase",
+    "name": "Hard suitcase",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polycarbonate",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.55,
+      0.25,
+      0.75
+    ],
+    "mass_kg": 3.5,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty wheeled suitcase."
+  },
+  {
+    "object_id": "obj_duffel_bag",
+    "name": "Duffel bag",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_nylon_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.55,
+      0.3,
+      0.3
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty soft bag."
+  },
+  {
+    "object_id": "obj_lunch_box",
+    "name": "Lunch box",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.22,
+      0.16,
+      0.09
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty lidded box."
+  },
+  {
+    "object_id": "obj_bento_box",
+    "name": "Bento box",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.13,
+      0.06
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty compartment box."
+  },
+  {
+    "object_id": "obj_food_container",
+    "name": "Food storage container",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.16,
+      0.12,
+      0.07
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty container without lid."
+  },
+  {
+    "object_id": "obj_food_container_lid",
+    "name": "Food container lid",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.16,
+      0.12,
+      0.015
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Flexible snap lid."
+  },
+  {
+    "object_id": "obj_glass_jar",
+    "name": "Glass jar",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.12
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty jar, shatters on hard drop."
+  },
+  {
+    "object_id": "obj_plastic_jar",
+    "name": "Plastic jar",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.12
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty jar."
+  },
+  {
+    "object_id": "obj_tin_can",
+    "name": "Tin can",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_tinplate_steel",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.11
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty open can, dents and crushes."
+  },
+  {
+    "object_id": "obj_aluminum_can",
+    "name": "Aluminum can",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_3003_h14",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.066,
+      0.066,
+      0.122
+    ],
+    "mass_kg": 0.014,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty drink can, crushes easily."
+  },
+  {
+    "object_id": "obj_plastic_bottle",
+    "name": "Plastic bottle",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.21
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty bottle."
+  },
+  {
+    "object_id": "obj_glass_bottle",
+    "name": "Glass bottle",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.23
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty bottle, shatters."
+  },
+  {
+    "object_id": "obj_wine_bottle",
+    "name": "Wine bottle",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.076,
+      0.076,
+      0.3
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty thick-wall bottle."
+  },
+  {
+    "object_id": "obj_milk_jug",
+    "name": "Milk jug",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.15,
+      0.15,
+      0.25
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty gallon jug."
+  },
+  {
+    "object_id": "obj_bucket",
+    "name": "Bucket",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.28
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty bucket with handle."
+  },
+  {
+    "object_id": "obj_metal_pail",
+    "name": "Metal pail",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_galvanized_steel",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.28,
+      0.28,
+      0.26
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty galvanized pail."
+  },
+  {
+    "object_id": "obj_wooden_crate",
+    "name": "Wooden crate",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.4,
+      0.3,
+      0.25
+    ],
+    "mass_kg": 2.0,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Empty slatted crate."
+  },
+  {
+    "object_id": "obj_plastic_crate",
+    "name": "Plastic crate",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.6,
+      0.4,
+      0.32
+    ],
+    "mass_kg": 1.8,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty stacking crate."
+  },
+  {
+    "object_id": "obj_envelope",
+    "name": "Envelope",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.24,
+      0.11,
+      0.001
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty paper envelope."
+  },
+  {
+    "object_id": "obj_padded_mailer",
+    "name": "Padded mailer",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_ldpe",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.25,
+      0.18,
+      0.02
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty bubble mailer."
+  },
+  {
+    "object_id": "obj_zip_bag",
+    "name": "Zip-lock bag",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.18,
+      0.16,
+      0.005
+    ],
+    "mass_kg": 0.005,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty resealable bag."
+  },
+  {
+    "object_id": "obj_trash_bag",
+    "name": "Trash bag",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.6,
+      0.05,
+      0.7
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty folded bag, drapes."
+  },
+  {
+    "object_id": "obj_notebook",
+    "name": "Notebook",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.21,
+      0.005,
+      0.297
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Spiral notebook, blank elemental state."
+  },
+  {
+    "object_id": "obj_hardcover_book",
+    "name": "Hardcover book",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.16,
+      0.03,
+      0.24
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Bound book."
+  },
+  {
+    "object_id": "obj_pencil",
+    "name": "Pencil",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_graphite_polycrystalline",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.175,
+      0.007,
+      0.007
+    ],
+    "mass_kg": 0.006,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Wooden pencil, snaps under bending."
+  },
+  {
+    "object_id": "obj_ballpoint_pen",
+    "name": "Ballpoint pen",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_brass_70_30_annealed",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.14,
+      0.01,
+      0.01
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Plastic pen."
+  },
+  {
+    "object_id": "obj_marker",
+    "name": "Marker",
+    "category": "office_school",
+    "benchmark_ref": "YCB marker",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.14,
+      0.015,
+      0.015
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Capped marker."
+  },
+  {
+    "object_id": "obj_eraser",
+    "name": "Eraser",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_natural_rubber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.05,
+      0.02,
+      0.01
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Rubber eraser, wears away."
+  },
+  {
+    "object_id": "obj_ruler",
+    "name": "Wooden ruler",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.31,
+      0.03,
+      0.003
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "30 cm ruler."
+  },
+  {
+    "object_id": "obj_stapler",
+    "name": "Stapler",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "part_2",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.13,
+      0.03,
+      0.06
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Desktop stapler."
+  },
+  {
+    "object_id": "obj_paper_clip",
+    "name": "Paper clip",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.03,
+      0.01,
+      0.002
+    ],
+    "mass_kg": 0.001,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Bent wire clip."
+  },
+  {
+    "object_id": "obj_sticky_note_pad",
+    "name": "Sticky note pad",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.076,
+      0.076,
+      0.01
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Pad of notes."
+  }
+]

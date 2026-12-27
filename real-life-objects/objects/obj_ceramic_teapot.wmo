@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_ceramic_teapot",
+  "name": "Ceramic teapot",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_stoneware_ceramic",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.14,
+      0.15
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.7,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.075
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.14
+  },
+  "behavior": {
+    "failure_mode": "brittle_shatter",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "dropped on rock or hard surface",
+        "to": "shattered_fragments",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty teapot. Empty elemental object."
+}

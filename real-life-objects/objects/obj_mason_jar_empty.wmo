@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_mason_jar_empty",
+  "name": "Empty mason jar",
+  "category": "containers",
+  "parts": [
+    {
+      "name": "jar",
+      "material_id": "mat_soda_lime_glass",
+      "role": "primary",
+      "mass_fraction": 0.92
+    },
+    {
+      "name": "lid ring",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "secondary",
+      "mass_fraction": 0.08
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.085,
+      0.085,
+      0.15
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.3,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.075
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.085
+  },
+  "behavior": {
+    "failure_mode": "brittle_shatter",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "dropped on rock or hard surface",
+        "to": "shattered_fragments",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty canning jar. Empty elemental object."
+}

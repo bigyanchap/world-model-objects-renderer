@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_laundry_detergent_bottle_empty",
+  "name": "Laundry detergent bottle (empty)",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "bottle",
+      "material_id": "mat_hdpe",
+      "role": "primary",
+      "mass_fraction": 0.9
+    },
+    {
+      "name": "cap cup",
+      "material_id": "mat_polypropylene",
+      "role": "secondary",
+      "mass_fraction": 0.1
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.16,
+      0.11,
+      0.28
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.12,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.14
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.11
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty detergent bottle with handle. Empty elemental object."
+}

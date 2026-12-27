@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_soda_can_empty",
+  "name": "Soda can, empty",
+  "category": "food_drink",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_aluminum_3003_o",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.066,
+      0.066,
+      0.122
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.015,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.061
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.066
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty aluminum soda can, crushes easily. Empty elemental object."
+}

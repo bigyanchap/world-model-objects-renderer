@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_hand_mirror",
+  "name": "Hand mirror",
+  "category": "personal_care_medical",
+  "parts": [
+    {
+      "name": "mirror",
+      "material_id": "mat_soda_lime_glass",
+      "role": "primary",
+      "mass_fraction": 0.6
+    },
+    {
+      "name": "frame and handle",
+      "material_id": "mat_abs",
+      "role": "secondary",
+      "mass_fraction": 0.4
+    }
+  ],
+  "geometry": {
+    "shape": "sheet",
+    "dimensions_m": [
+      0.12,
+      0.02,
+      0.24
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.18,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.12
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.02
+  },
+  "behavior": {
+    "failure_mode": "brittle_shatter",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "dropped on rock or hard surface",
+        "to": "shattered_fragments",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Mirror glass in plastic frame, shatters. Empty elemental object."
+}

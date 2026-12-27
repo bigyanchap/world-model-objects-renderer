@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_tomato_soup_can_empty",
+  "name": "Empty tomato soup can",
+  "category": "containers",
+  "benchmark_ref": "YCB tomato soup can",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.1
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.045,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.05
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.065
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty open can; sharp rim, dents. Empty elemental object."
+}

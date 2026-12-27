@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_wall_mirror",
+  "name": "Wall mirror",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "mirror",
+      "material_id": "mat_soda_lime_glass",
+      "role": "primary",
+      "mass_fraction": 0.8
+    },
+    {
+      "name": "frame",
+      "material_id": "mat_wood_pine",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "sheet",
+    "dimensions_m": [
+      0.5,
+      0.03,
+      0.7
+    ],
+    "hollow": false
+  },
+  "mass_kg": 3.5,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.35
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.03
+  },
+  "behavior": {
+    "failure_mode": "brittle_shatter",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "dropped on rock or hard surface",
+        "to": "shattered_fragments",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Mirror glass shatters irreversibly. Empty elemental object."
+}

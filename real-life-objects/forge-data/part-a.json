@@ -1,0 +1,2492 @@
+[
+  {
+    "object_id": "obj_ceramic_dinner_plate",
+    "name": "Ceramic dinner plate",
+    "category": "kitchenware",
+    "benchmark_ref": "YCB plate",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.258,
+      0.258,
+      0.01
+    ],
+    "mass_kg": 0.279,
+    "failure_mode": "brittle_shatter",
+    "data_status": "verified_prior",
+    "notes": "YCB measured plate; empty, flat tableware."
+  },
+  {
+    "object_id": "obj_ceramic_side_plate",
+    "name": "Ceramic side plate",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.19,
+      0.19,
+      0.018
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Small plate; chips then shatters."
+  },
+  {
+    "object_id": "obj_plastic_plate",
+    "name": "Plastic plate",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.24,
+      0.24,
+      0.02
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Light reusable plate; bends and cracks."
+  },
+  {
+    "object_id": "obj_paper_plate",
+    "name": "Paper plate",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.23,
+      0.23,
+      0.015
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Disposable; crushes and weakens when wet."
+  },
+  {
+    "object_id": "obj_ycb_bowl",
+    "name": "Bowl",
+    "category": "kitchenware",
+    "benchmark_ref": "YCB bowl",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.16,
+      0.16,
+      0.07
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty benchmark bowl."
+  },
+  {
+    "object_id": "obj_plastic_mixing_bowl",
+    "name": "Plastic mixing bowl",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.26,
+      0.26,
+      0.13
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty mixing bowl."
+  },
+  {
+    "object_id": "obj_steel_mixing_bowl",
+    "name": "Stainless steel mixing bowl",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.24,
+      0.24,
+      0.12
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty; dents, does not shatter."
+  },
+  {
+    "object_id": "obj_glass_mixing_bowl",
+    "name": "Glass mixing bowl",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_borosilicate_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.22,
+      0.22,
+      0.11
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty; shatters on hard drop."
+  },
+  {
+    "object_id": "obj_ceramic_soup_bowl",
+    "name": "Ceramic soup bowl",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.15,
+      0.15,
+      0.07
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty soup bowl."
+  },
+  {
+    "object_id": "obj_plastic_cereal_bowl",
+    "name": "Plastic cereal bowl",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.14,
+      0.14,
+      0.06
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty cereal bowl."
+  },
+  {
+    "object_id": "obj_steel_mug",
+    "name": "Stainless steel mug",
+    "category": "kitchenware",
+    "benchmark_ref": "YCB metal mug",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.11,
+      0.08,
+      0.09
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty metal mug; dents."
+  },
+  {
+    "object_id": "obj_plastic_cup_yellow",
+    "name": "Yellow plastic cup",
+    "category": "kitchenware",
+    "benchmark_ref": "YCB yellow cup",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.1
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty light cup."
+  },
+  {
+    "object_id": "obj_enamel_style_steel_cup",
+    "name": "Enamel-style steel cup",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.09,
+      0.09,
+      0.08
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty coated steel cup modeled by steel body."
+  },
+  {
+    "object_id": "obj_glass_mug",
+    "name": "Glass mug",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.12,
+      0.08,
+      0.12
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty; handle and wall shatter."
+  },
+  {
+    "object_id": "obj_travel_mug",
+    "name": "Travel mug",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "lid",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.09,
+      0.09,
+      0.2
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty insulated mug with lid."
+  },
+  {
+    "object_id": "obj_steel_water_bottle",
+    "name": "Steel water bottle",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "cap",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.27
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty bottle."
+  },
+  {
+    "object_id": "obj_plastic_water_bottle",
+    "name": "Plastic water bottle",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "cap",
+        "material_id": "mat_hdpe",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.21
+    ],
+    "mass_kg": 0.025,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty PET bottle; crushes easily."
+  },
+  {
+    "object_id": "obj_glass_bottle",
+    "name": "Glass bottle",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.24
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty bottle; shatters irreversibly."
+  },
+  {
+    "object_id": "obj_plastic_wine_glass",
+    "name": "Plastic wine glass",
+    "category": "kitchenware",
+    "benchmark_ref": "YCB plastic wine glass",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polystyrene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.19
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty; stem cracks."
+  },
+  {
+    "object_id": "obj_glass_wine_glass",
+    "name": "Glass wine glass",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.2
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty; thin stem and bowl shatter."
+  },
+  {
+    "object_id": "obj_champagne_flute",
+    "name": "Champagne flute",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.23
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty flute."
+  },
+  {
+    "object_id": "obj_shot_glass",
+    "name": "Shot glass",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.06
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty small glass."
+  },
+  {
+    "object_id": "obj_plastic_pitcher",
+    "name": "Plastic pitcher",
+    "category": "kitchenware",
+    "benchmark_ref": "YCB pitcher",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.19,
+      0.13,
+      0.22
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty pitcher with handle."
+  },
+  {
+    "object_id": "obj_glass_pitcher",
+    "name": "Glass pitcher",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.18,
+      0.13,
+      0.2
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty pitcher."
+  },
+  {
+    "object_id": "obj_steel_jug",
+    "name": "Steel jug",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.16,
+      0.12,
+      0.18
+    ],
+    "mass_kg": 0.4,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty jug."
+  },
+  {
+    "object_id": "obj_electric_kettle",
+    "name": "Electric kettle",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "handle and lid",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.22,
+      0.15,
+      0.24
+    ],
+    "mass_kg": 1.0,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty kettle, no water."
+  },
+  {
+    "object_id": "obj_stovetop_kettle",
+    "name": "Stovetop kettle",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_phenolic_bakelite",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.2,
+      0.2
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty kettle."
+  },
+  {
+    "object_id": "obj_ceramic_teapot",
+    "name": "Ceramic teapot",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.14,
+      0.15
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty teapot."
+  },
+  {
+    "object_id": "obj_cast_iron_teapot",
+    "name": "Cast iron teapot",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_iron_gray_cast_g25",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.19,
+      0.15,
+      0.14
+    ],
+    "mass_kg": 1.4,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty; heavy, can crack, does not dent much."
+  },
+  {
+    "object_id": "obj_glass_coffee_pot",
+    "name": "Glass coffee pot",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_borosilicate_glass",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.18,
+      0.13,
+      0.17
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty coffee pot."
+  },
+  {
+    "object_id": "obj_frying_pan",
+    "name": "Frying pan",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "pan",
+        "material_id": "mat_aluminum_3003_h14",
+        "role": "primary",
+        "mass_fraction": 0.75
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_phenolic_bakelite",
+        "role": "secondary",
+        "mass_fraction": 0.25
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.44,
+      0.26,
+      0.06
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty pan with long handle."
+  },
+  {
+    "object_id": "obj_cast_iron_skillet",
+    "name": "Cast iron skillet",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_iron_gray_cast_g25",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.4,
+      0.26,
+      0.05
+    ],
+    "mass_kg": 2.2,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty skillet; very heavy."
+  },
+  {
+    "object_id": "obj_saucepan",
+    "name": "Saucepan",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "pot",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_phenolic_bakelite",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.32,
+      0.18,
+      0.1
+    ],
+    "mass_kg": 0.9,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty saucepan, no lid."
+  },
+  {
+    "object_id": "obj_stock_pot",
+    "name": "Stock pot",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.26
+    ],
+    "mass_kg": 1.8,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty large pot."
+  },
+  {
+    "object_id": "obj_aluminum_cooking_pot",
+    "name": "Aluminum cooking pot",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_3003_h14",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.24,
+      0.24,
+      0.16
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty pot; dents easily."
+  },
+  {
+    "object_id": "obj_baking_tray",
+    "name": "Baking tray",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.38,
+      0.26,
+      0.025
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Flat tray; bends and dents."
+  },
+  {
+    "object_id": "obj_glass_baking_dish",
+    "name": "Glass baking dish",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_borosilicate_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.32,
+      0.2,
+      0.06
+    ],
+    "mass_kg": 1.1,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty baking dish."
+  },
+  {
+    "object_id": "obj_ceramic_casserole_dish",
+    "name": "Ceramic casserole dish",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.2,
+      0.09
+    ],
+    "mass_kg": 1.3,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty casserole dish, no lid."
+  },
+  {
+    "object_id": "obj_cake_pan",
+    "name": "Round cake pan",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_3003_h14",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.23,
+      0.23,
+      0.05
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty cake pan."
+  },
+  {
+    "object_id": "obj_muffin_tin",
+    "name": "Muffin tin",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.35,
+      0.26,
+      0.035
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty twelve-cup tin."
+  },
+  {
+    "object_id": "obj_wood_cutting_board",
+    "name": "Wood cutting board",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.35,
+      0.25,
+      0.02
+    ],
+    "mass_kg": 0.9,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Board can split along grain."
+  },
+  {
+    "object_id": "obj_plastic_cutting_board",
+    "name": "Plastic cutting board",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.35,
+      0.25,
+      0.01
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Board bends and scars."
+  },
+  {
+    "object_id": "obj_chef_knife",
+    "name": "Chef knife",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_420_hardened",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.33,
+      0.05,
+      0.02
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Sharp blade; tip can chip."
+  },
+  {
+    "object_id": "obj_paring_knife",
+    "name": "Paring knife",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_420_hardened",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.2,
+      0.03,
+      0.015
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Small sharp knife."
+  },
+  {
+    "object_id": "obj_bread_knife",
+    "name": "Bread knife",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_420_hardened",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.36,
+      0.04,
+      0.02
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Serrated blade."
+  },
+  {
+    "object_id": "obj_kitchen_scissors",
+    "name": "Kitchen scissors",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "blades",
+        "material_id": "mat_steel_420_hardened",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "handles",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.21,
+      0.08,
+      0.015
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Pivoted blades."
+  },
+  {
+    "object_id": "obj_vegetable_peeler",
+    "name": "Vegetable peeler",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "blade",
+        "material_id": "mat_steel_420_hardened",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.15,
+      0.06,
+      0.02
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Handle bends, blade stays sharp."
+  },
+  {
+    "object_id": "obj_can_opener",
+    "name": "Can opener",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "mechanism",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "handles",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.18,
+      0.06,
+      0.04
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Hand can opener."
+  },
+  {
+    "object_id": "obj_bottle_opener",
+    "name": "Bottle opener",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.14,
+      0.04,
+      0.01
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Flat steel opener."
+  },
+  {
+    "object_id": "obj_corkscrew",
+    "name": "Corkscrew",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "screw and lever",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_oak",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.12,
+      0.07,
+      0.025
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Wing corkscrew."
+  },
+  {
+    "object_id": "obj_silicone_spatula",
+    "name": "Silicone spatula",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "head",
+        "material_id": "mat_silicone_rubber_50a",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_maple",
+        "role": "secondary",
+        "mass_fraction": 0.5
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.28,
+      0.06,
+      0.02
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "elastic_bounce",
+    "data_status": "range_estimate",
+    "notes": "Flexible head recovers shape."
+  },
+  {
+    "object_id": "obj_wooden_spoon",
+    "name": "Wooden spoon",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.3,
+      0.06,
+      0.02
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Spoon can split along grain."
+  },
+  {
+    "object_id": "obj_steel_ladle",
+    "name": "Steel ladle",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.32,
+      0.09,
+      0.06
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty ladle."
+  },
+  {
+    "object_id": "obj_plastic_slotted_spoon",
+    "name": "Plastic slotted spoon",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_nylon_66_dry",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.3,
+      0.07,
+      0.03
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Heat-resistant spoon."
+  },
+  {
+    "object_id": "obj_steel_whisk",
+    "name": "Steel whisk",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.28,
+      0.07,
+      0.07
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Wire whisk bends permanently if crushed."
+  },
+  {
+    "object_id": "obj_kitchen_tongs",
+    "name": "Kitchen tongs",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.3,
+      0.04,
+      0.04
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Spring tongs."
+  },
+  {
+    "object_id": "obj_dinner_fork",
+    "name": "Dinner fork",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.2,
+      0.025,
+      0.015
+    ],
+    "mass_kg": 0.045,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Table fork; tines bend."
+  },
+  {
+    "object_id": "obj_table_knife",
+    "name": "Table knife",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_420_hardened",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.23,
+      0.02,
+      0.01
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Dull table knife."
+  },
+  {
+    "object_id": "obj_teaspoon",
+    "name": "Teaspoon",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.14,
+      0.03,
+      0.015
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Small spoon."
+  },
+  {
+    "object_id": "obj_tablespoon",
+    "name": "Tablespoon",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.19,
+      0.04,
+      0.02
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Serving-size spoon."
+  },
+  {
+    "object_id": "obj_bamboo_chopsticks_pair",
+    "name": "Bamboo chopsticks pair",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_bamboo_along_grain",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.24,
+      0.02,
+      0.01
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Pair modeled as one object."
+  },
+  {
+    "object_id": "obj_serving_spoon",
+    "name": "Serving spoon",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.24,
+      0.05,
+      0.025
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Large spoon."
+  },
+  {
+    "object_id": "obj_steel_colander",
+    "name": "Steel colander",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.28,
+      0.24,
+      0.12
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty perforated bowl."
+  },
+  {
+    "object_id": "obj_mesh_strainer",
+    "name": "Mesh strainer",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "mesh and rim",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_maple",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.3,
+      0.14,
+      0.07
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Fine mesh dents."
+  },
+  {
+    "object_id": "obj_box_grater",
+    "name": "Box grater",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.11,
+      0.09,
+      0.24
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Hollow grater with sharp faces."
+  },
+  {
+    "object_id": "obj_rolling_pin",
+    "name": "Wooden rolling pin",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_maple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.45,
+      0.06,
+      0.06
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Cylinder with handles."
+  },
+  {
+    "object_id": "obj_plastic_measuring_cup",
+    "name": "Plastic measuring cup",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.13,
+      0.1,
+      0.09
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty measuring cup."
+  },
+  {
+    "object_id": "obj_glass_measuring_jug",
+    "name": "Glass measuring jug",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_borosilicate_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.15,
+      0.11,
+      0.13
+    ],
+    "mass_kg": 0.4,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty jug with spout."
+  },
+  {
+    "object_id": "obj_measuring_spoon",
+    "name": "Measuring spoon",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.12,
+      0.04,
+      0.02
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Single tablespoon measure."
+  },
+  {
+    "object_id": "obj_kitchen_scale",
+    "name": "Kitchen scale",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "platform",
+        "material_id": "mat_tempered_glass",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.22,
+      0.16,
+      0.025
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Flat scale; glass platform can crack."
+  },
+  {
+    "object_id": "obj_toaster",
+    "name": "Toaster",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "controls and base",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.27,
+      0.16,
+      0.19
+    ],
+    "mass_kg": 1.4,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty two-slot toaster."
+  },
+  {
+    "object_id": "obj_blender_jar",
+    "name": "Blender jar",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "jar",
+        "material_id": "mat_polycarbonate",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "lid",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.16,
+      0.14,
+      0.24
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty jar, no base motor."
+  },
+  {
+    "object_id": "obj_food_processor_bowl",
+    "name": "Food processor bowl",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polycarbonate",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.18,
+      0.15
+    ],
+    "mass_kg": 0.4,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty bowl, no blade unit."
+  },
+  {
+    "object_id": "obj_rice_cooker_inner_pot",
+    "name": "Rice cooker inner pot",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_3003_h14",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.22,
+      0.22,
+      0.13
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty inner pot."
+  },
+  {
+    "object_id": "obj_slow_cooker_crock",
+    "name": "Slow cooker crock",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.32,
+      0.24,
+      0.14
+    ],
+    "mass_kg": 1.8,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty ceramic insert."
+  },
+  {
+    "object_id": "obj_kitchen_sponge",
+    "name": "Kitchen sponge",
+    "category": "kitchenware",
+    "benchmark_ref": "YCB sponge",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_sponge_cellulose",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.12,
+      0.08,
+      0.03
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Dry empty sponge; compresses, absorbs water later."
+  },
+  {
+    "object_id": "obj_dish_brush",
+    "name": "Dish brush",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "handle",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "bristles",
+        "material_id": "mat_nylon_6_dry",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.26,
+      0.05,
+      0.05
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Long-handled brush."
+  },
+  {
+    "object_id": "obj_scrub_brush",
+    "name": "Scrub brush",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "block",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "bristles",
+        "material_id": "mat_nylon_6_dry",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.13,
+      0.06,
+      0.05
+    ],
+    "mass_kg": 0.1,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Wood block can split."
+  },
+  {
+    "object_id": "obj_dish_towel",
+    "name": "Dish towel",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.6,
+      0.4,
+      0.005
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Foldable cloth sheet."
+  },
+  {
+    "object_id": "obj_oven_mitt",
+    "name": "Oven mitt",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.28,
+      0.15,
+      0.04
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Padded mitt; fabric tears, does not shatter."
+  },
+  {
+    "object_id": "obj_cracker_box_empty",
+    "name": "Empty cracker box",
+    "category": "containers",
+    "benchmark_ref": "YCB cracker box",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.16,
+      0.06,
+      0.21
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty cardboard box; contents removed, elemental."
+  },
+  {
+    "object_id": "obj_sugar_box_empty",
+    "name": "Empty sugar box",
+    "category": "containers",
+    "benchmark_ref": "YCB sugar box",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.09,
+      0.04,
+      0.18
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty box."
+  },
+  {
+    "object_id": "obj_cereal_box_empty",
+    "name": "Empty cereal box",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.2,
+      0.05,
+      0.3
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty cereal box."
+  },
+  {
+    "object_id": "obj_tomato_soup_can_empty",
+    "name": "Empty tomato soup can",
+    "category": "containers",
+    "benchmark_ref": "YCB tomato soup can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.1
+    ],
+    "mass_kg": 0.045,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty open can; sharp rim, dents."
+  },
+  {
+    "object_id": "obj_tuna_can_empty",
+    "name": "Empty tuna can",
+    "category": "containers",
+    "benchmark_ref": "YCB tuna fish can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.085,
+      0.085,
+      0.04
+    ],
+    "mass_kg": 0.035,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty shallow can."
+  },
+  {
+    "object_id": "obj_coffee_can_empty",
+    "name": "Empty coffee can",
+    "category": "containers",
+    "benchmark_ref": "YCB coffee can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.1,
+      0.1,
+      0.14
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty can, no lid contents."
+  },
+  {
+    "object_id": "obj_chips_can_empty",
+    "name": "Empty chips can",
+    "category": "containers",
+    "benchmark_ref": "YCB chips can",
+    "parts": [
+      {
+        "name": "tube",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "base",
+        "material_id": "mat_aluminum_8011_h14",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.24
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty tube can."
+  },
+  {
+    "object_id": "obj_mustard_bottle_empty",
+    "name": "Empty mustard bottle",
+    "category": "containers",
+    "benchmark_ref": "YCB mustard bottle",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "cap",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.19
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty squeeze bottle."
+  },
+  {
+    "object_id": "obj_bleach_cleanser_bottle_empty",
+    "name": "Empty bleach cleanser bottle",
+    "category": "containers",
+    "benchmark_ref": "YCB bleach cleanser",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "cap",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.11,
+      0.07,
+      0.24
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty cleanser bottle."
+  },
+  {
+    "object_id": "obj_spray_bottle_empty",
+    "name": "Empty spray bottle",
+    "category": "containers",
+    "benchmark_ref": "YCB glass cleaner bottle",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "trigger head",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.09,
+      0.07,
+      0.25
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty trigger spray bottle."
+  },
+  {
+    "object_id": "obj_plastic_storage_container",
+    "name": "Plastic storage container with lid",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.18,
+      0.13,
+      0.08
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty lidded box."
+  },
+  {
+    "object_id": "obj_glass_jar_empty",
+    "name": "Empty glass jar with lid",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "jar",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "lid",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.12
+    ],
+    "mass_kg": 0.22,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty jar."
+  },
+  {
+    "object_id": "obj_jam_jar_empty",
+    "name": "Empty jam jar",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "jar",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "lid",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.09
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty small jar."
+  },
+  {
+    "object_id": "obj_mason_jar_empty",
+    "name": "Empty mason jar",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "jar",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 0.92
+      },
+      {
+        "name": "lid ring",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.08
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.085,
+      0.085,
+      0.15
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty canning jar."
+  },
+  {
+    "object_id": "obj_cardboard_shipping_box",
+    "name": "Cardboard shipping box",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty folded shipping box."
+  },
+  {
+    "object_id": "obj_plastic_crate",
+    "name": "Plastic crate",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.4,
+      0.3,
+      0.25
+    ],
+    "mass_kg": 1.2,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty open crate; corners crack under impact."
+  },
+  {
+    "object_id": "obj_laundry_basket",
+    "name": "Laundry basket",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.55,
+      0.4,
+      0.3
+    ],
+    "mass_kg": 0.9,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty basket."
+  },
+  {
+    "object_id": "obj_plastic_bucket",
+    "name": "Plastic bucket",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.28
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty bucket with handle."
+  },
+  {
+    "object_id": "obj_steel_bucket",
+    "name": "Steel bucket",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.28,
+      0.28,
+      0.26
+    ],
+    "mass_kg": 1.1,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty galvanized-style bucket modeled as steel."
+  },
+  {
+    "object_id": "obj_paper_bag",
+    "name": "Paper bag",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.18,
+      0.4
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty grocery bag; tears and crushes."
+  }
+]

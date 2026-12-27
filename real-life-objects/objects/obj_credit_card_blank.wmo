@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_credit_card_blank",
+  "name": "Credit card blank",
+  "category": "office_school",
+  "benchmark_ref": "YCB credit card blank",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_pvc_rigid",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "sheet",
+    "dimensions_m": [
+      0.0856,
+      0.054,
+      0.00076
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.005,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.0004
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.054
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "verified_prior",
+  "notes": "Standard card size; bends and snaps. Empty elemental object."
+}

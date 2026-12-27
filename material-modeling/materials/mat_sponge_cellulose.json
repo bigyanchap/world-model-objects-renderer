@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_sponge_cellulose",
+  "name": "Cellulose sponge",
+  "kind": "solid",
+  "category": "household",
+  "properties": {
+    "density": {
+      "value": 80,
+      "unit": "kg/m3",
+      "status": "range_estimate",
+      "range": [
+        40,
+        150
+      ]
+    },
+    "youngs_modulus": {
+      "value": 0.01,
+      "unit": "GPa",
+      "status": "range_estimate",
+      "range": [
+        0.002,
+        0.05
+      ]
+    }
+  },
+  "notes": "Porous and compressible; absorbs water and gains mass."
+}

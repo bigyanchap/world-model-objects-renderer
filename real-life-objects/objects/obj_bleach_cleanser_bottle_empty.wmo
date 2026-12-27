@@ -1,0 +1,59 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_bleach_cleanser_bottle_empty",
+  "name": "Empty bleach cleanser bottle",
+  "category": "containers",
+  "benchmark_ref": "YCB bleach cleanser",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_hdpe",
+      "role": "primary",
+      "mass_fraction": 0.9
+    },
+    {
+      "name": "cap",
+      "material_id": "mat_polypropylene",
+      "role": "secondary",
+      "mass_fraction": 0.1
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.11,
+      0.07,
+      0.24
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.08,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.12
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.07
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty cleanser bottle. Empty elemental object."
+}

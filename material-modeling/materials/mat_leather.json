@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_leather",
+  "name": "Leather",
+  "kind": "solid",
+  "category": "household",
+  "properties": {
+    "density": {
+      "value": 900,
+      "unit": "kg/m3",
+      "status": "range_estimate",
+      "range": [
+        700,
+        1100
+      ]
+    },
+    "youngs_modulus": {
+      "value": 0.1,
+      "unit": "GPa",
+      "status": "range_estimate",
+      "range": [
+        0.02,
+        0.5
+      ]
+    },
+    "uts": {
+      "value": 20,
+      "unit": "MPa",
+      "status": "range_estimate",
+      "range": [
+        10,
+        40
+      ]
+    },
+    "ductility_pct": {
+      "value": 40,
+      "unit": "%",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Flexible, tears rather than shatters."
+}

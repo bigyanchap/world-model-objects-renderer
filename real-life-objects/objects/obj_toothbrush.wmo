@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_toothbrush",
+  "name": "Toothbrush",
+  "category": "personal_care_medical",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_polypropylene",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.015,
+      0.19
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.02,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.095
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.015
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Manual toothbrush. Empty elemental object."
+}

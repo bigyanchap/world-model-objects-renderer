@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_key_ring",
+  "name": "Key ring with keys",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_steel_304_annealed",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "torus",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.01
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.05,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.005
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "none_rigid",
+    "reversible": true,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "normal handling",
+        "to": "intact",
+        "reversible": true
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty elemental object, typical dimensions and mass. Empty elemental object."
+}

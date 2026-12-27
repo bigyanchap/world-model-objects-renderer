@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_desk_lamp",
+  "name": "Desk lamp",
+  "category": "office_school",
+  "parts": [
+    {
+      "name": "arm and base",
+      "material_id": "mat_steel_1018_cold_drawn",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "shade",
+      "material_id": "mat_aluminum_1100_o",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.18,
+      0.18,
+      0.45
+    ],
+    "hollow": false
+  },
+  "mass_kg": 1.6,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.225
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.18
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Articulated desk lamp. Empty elemental object."
+}

@@ -1,0 +1,59 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_softball",
+  "name": "Softball",
+  "category": "toys_sports_shapes",
+  "benchmark_ref": "YCB softball",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_leather",
+      "role": "primary",
+      "mass_fraction": 0.4
+    },
+    {
+      "name": "part_2",
+      "material_id": "mat_cork",
+      "role": "secondary",
+      "mass_fraction": 0.6
+    }
+  ],
+  "geometry": {
+    "shape": "sphere",
+    "dimensions_m": [
+      0.097,
+      0.097,
+      0.097
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.19,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.0485
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.097
+  },
+  "behavior": {
+    "failure_mode": "elastic_bounce",
+    "reversible": true,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "round",
+        "trigger": "impact",
+        "to": "compressed_then_recovered",
+        "reversible": true
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Larger, softer ball. Empty elemental object."
+}

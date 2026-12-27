@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_tennis_racket",
+  "name": "Tennis racket",
+  "category": "toys_sports_shapes",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_cfrp_quasi_isotropic",
+      "role": "primary",
+      "mass_fraction": 0.85
+    },
+    {
+      "name": "part_2",
+      "material_id": "mat_nylon_66_dry",
+      "role": "secondary",
+      "mass_fraction": 0.15
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.685,
+      0.28,
+      0.03
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.3,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.015
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.28
+  },
+  "behavior": {
+    "failure_mode": "brittle_crack",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "cracked",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Graphite frame, strung. Empty elemental object."
+}

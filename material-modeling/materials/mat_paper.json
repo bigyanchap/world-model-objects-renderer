@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_paper",
+  "name": "Paper",
+  "kind": "solid",
+  "category": "household",
+  "properties": {
+    "density": {
+      "value": 800,
+      "unit": "kg/m3",
+      "status": "range_estimate",
+      "range": [
+        600,
+        1200
+      ]
+    },
+    "youngs_modulus": {
+      "value": 3,
+      "unit": "GPa",
+      "status": "range_estimate",
+      "range": [
+        1,
+        6
+      ]
+    },
+    "uts": {
+      "value": 40,
+      "unit": "MPa",
+      "status": "range_estimate",
+      "range": [
+        20,
+        80
+      ]
+    },
+    "ductility_pct": {
+      "value": 3,
+      "unit": "%",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Added for paper cup and other paper objects. Wet paper loses most strength."
+}

@@ -1,0 +1,59 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_baseball",
+  "name": "Baseball",
+  "category": "toys_sports_shapes",
+  "benchmark_ref": "YCB baseball",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_leather",
+      "role": "primary",
+      "mass_fraction": 0.4
+    },
+    {
+      "name": "part_2",
+      "material_id": "mat_cork",
+      "role": "secondary",
+      "mass_fraction": 0.6
+    }
+  ],
+  "geometry": {
+    "shape": "sphere",
+    "dimensions_m": [
+      0.074,
+      0.074,
+      0.074
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.145,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.037
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.074
+  },
+  "behavior": {
+    "failure_mode": "elastic_bounce",
+    "reversible": true,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "round",
+        "trigger": "impact",
+        "to": "compressed_then_recovered",
+        "reversible": true
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Leather cover over cork and rubber core, empty of contents. Empty elemental object."
+}

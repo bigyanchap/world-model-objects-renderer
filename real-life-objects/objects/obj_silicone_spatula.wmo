@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_silicone_spatula",
+  "name": "Silicone spatula",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "head",
+      "material_id": "mat_silicone_rubber_50a",
+      "role": "primary",
+      "mass_fraction": 0.5
+    },
+    {
+      "name": "handle",
+      "material_id": "mat_wood_maple",
+      "role": "secondary",
+      "mass_fraction": 0.5
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.28,
+      0.06,
+      0.02
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.08,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.01
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "elastic_bounce",
+    "reversible": true,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "round",
+        "trigger": "impact",
+        "to": "compressed_then_recovered",
+        "reversible": true
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Flexible head recovers shape. Empty elemental object."
+}

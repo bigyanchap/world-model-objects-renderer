@@ -1,0 +1,59 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_paper_cup",
+  "name": "Paper cup",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "cup wall",
+      "material_id": "mat_paper",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.12
+    ],
+    "wall_thickness_m": 0.0004,
+    "hollow": true
+  },
+  "mass_kg": 0.012,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.05
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp, low force",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": true,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or dropped",
+        "to": "crushed",
+        "reversible": false
+      },
+      {
+        "from": "dry",
+        "trigger": "filled with liquid for long",
+        "to": "wet_weakened",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical 350 ml paper cup. Crushes, tears, weakens when wet. Does not spring back fully."
+}

@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_plastic_wine_glass",
+  "name": "Plastic wine glass",
+  "category": "kitchenware",
+  "benchmark_ref": "YCB plastic wine glass",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_polystyrene",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.19
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.04,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.095
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "brittle_crack",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "cracked",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty; stem cracks. Empty elemental object."
+}

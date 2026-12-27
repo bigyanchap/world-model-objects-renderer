@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_pencil_case",
+  "name": "Pencil case",
+  "category": "office_school",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_polyester_fabric",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.07,
+      0.06
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.08,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.03
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.07
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty zip pencil case. Empty elemental object."
+}

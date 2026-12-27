@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_step_ladder",
+  "name": "Step ladder",
+  "category": "tools_hardware",
+  "parts": [
+    {
+      "name": "frame",
+      "material_id": "mat_aluminum_6061_t6",
+      "role": "primary",
+      "mass_fraction": 0.9
+    },
+    {
+      "name": "feet",
+      "material_id": "mat_natural_rubber",
+      "role": "secondary",
+      "mass_fraction": 0.1
+    }
+  ],
+  "geometry": {
+    "shape": "irregular",
+    "dimensions_m": [
+      0.45,
+      0.12,
+      1.2
+    ],
+    "hollow": false
+  },
+  "mass_kg": 5.5,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.6
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.12
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

@@ -1,0 +1,600 @@
+[
+  {
+    "object_id": "obj_remote_control",
+    "name": "Remote control",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.05,
+      0.02,
+      0.16
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_key_ring",
+    "name": "Key ring with keys",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.01
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "none_rigid",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_wallet",
+    "name": "Wallet",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_leather",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.11,
+      0.02,
+      0.09
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_sunglasses",
+    "name": "Sunglasses",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polycarbonate",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.14,
+      0.05,
+      0.04
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_sneaker",
+    "name": "Sneaker",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.29,
+      0.11,
+      0.11
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_sock",
+    "name": "Sock",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.25,
+      0.09,
+      0.02
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_alarm_clock",
+    "name": "Alarm clock",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.12,
+      0.05,
+      0.08
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_flower_vase",
+    "name": "Flower vase",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.12,
+      0.12,
+      0.25
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_computer_keyboard",
+    "name": "Computer keyboard",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.45,
+      0.15,
+      0.03
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_tablet_computer",
+    "name": "Tablet computer",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.25,
+      0.17,
+      0.008
+    ],
+    "mass_kg": 0.47,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_thermos_flask",
+    "name": "Thermos flask",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.25
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_lunchbox",
+    "name": "Lunchbox",
+    "category": "containers",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.22,
+      0.16,
+      0.08
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_ice_cube_tray",
+    "name": "Ice cube tray",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_silicone_rubber_50a",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.3,
+      0.11,
+      0.03
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_whisk",
+    "name": "Whisk",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.28
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_ladle",
+    "name": "Ladle",
+    "category": "kitchenware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.09,
+      0.09,
+      0.32
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_electric_toothbrush",
+    "name": "Electric toothbrush",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.03,
+      0.03,
+      0.22
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_shaving_razor",
+    "name": "Shaving razor",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.04,
+      0.03,
+      0.14
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_comb",
+    "name": "Comb",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.18,
+      0.04,
+      0.005
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_nail_clippers",
+    "name": "Nail clippers",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.06,
+      0.015,
+      0.015
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "none_rigid",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_crutch",
+    "name": "Crutch",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.15,
+      0.05,
+      1.2
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_wheelchair_caster",
+    "name": "Wheelchair caster wheel",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyurethane_foam_flexible",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.15,
+      0.04,
+      0.15
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_helmet",
+    "name": "Bicycle helmet",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_eps_foam",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.28,
+      0.22,
+      0.16
+    ],
+    "mass_kg": 0.28,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_bicycle_pump",
+    "name": "Bicycle pump",
+    "category": "tools_hardware",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.55
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_yoga_mat",
+    "name": "Yoga mat",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_eva_foam",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.6,
+      0.15,
+      0.15
+    ],
+    "mass_kg": 1.0,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_board_game_box",
+    "name": "Board game box, empty",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.07
+    ],
+    "mass_kg": 0.4,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  },
+  {
+    "object_id": "obj_jigsaw_puzzle_box",
+    "name": "Jigsaw puzzle box, empty",
+    "category": "toys_sports_shapes",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.28,
+      0.2,
+      0.05
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty elemental object, typical dimensions and mass."
+  }
+]

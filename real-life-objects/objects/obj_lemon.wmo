@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_lemon",
+  "name": "Lemon",
+  "category": "food_drink",
+  "benchmark_ref": "YCB lemon",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_lemon",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "capsule",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.09
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.12,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.045
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "bruise_squash",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "fresh",
+        "trigger": "dropped or squeezed",
+        "to": "bruised_squashed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Whole lemon. Empty elemental object."
+}

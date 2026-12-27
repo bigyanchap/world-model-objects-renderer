@@ -1,0 +1,60 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_ceramic_mug",
+  "name": "Ceramic mug",
+  "category": "kitchenware",
+  "benchmark_ref": "YCB mug",
+  "parts": [
+    {
+      "name": "mug body and handle",
+      "material_id": "mat_stoneware_ceramic",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.12,
+      0.08,
+      0.095
+    ],
+    "wall_thickness_m": 0.005,
+    "hollow": true
+  },
+  "mass_kg": 0.35,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.045
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "handle grasp or side grasp",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "brittle_shatter",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": true,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "dropped on hard surface",
+        "to": "broken_fragments",
+        "reversible": false
+      },
+      {
+        "from": "intact",
+        "trigger": "knocked against hard edge",
+        "to": "chipped",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Chips first, shatters on hard drop. Irreversible."
+}

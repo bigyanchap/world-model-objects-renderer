@@ -1,0 +1,2572 @@
+[
+  {
+    "object_id": "obj_bleach_cleanser_bottle_empty",
+    "name": "Bleach cleanser bottle (empty)",
+    "category": "household_cleaning",
+    "benchmark_ref": "YCB bleach cleanser",
+    "parts": [
+      {
+        "name": "bottle",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "cap",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.11,
+      0.07,
+      0.26
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty HDPE bottle; dents and creases."
+  },
+  {
+    "object_id": "obj_glass_cleaner_spray_bottle_empty",
+    "name": "Glass cleaner spray bottle (empty)",
+    "category": "household_cleaning",
+    "benchmark_ref": "YCB glass cleaner",
+    "parts": [
+      {
+        "name": "bottle",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 0.75
+      },
+      {
+        "name": "trigger",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.25
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.09,
+      0.06,
+      0.27
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty trigger spray bottle."
+  },
+  {
+    "object_id": "obj_scrub_cleanser_bottle_empty",
+    "name": "Scrub cleanser bottle (empty)",
+    "category": "household_cleaning",
+    "benchmark_ref": "YCB scrub cleanser",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.05,
+      0.21
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty squeezable cleanser bottle."
+  },
+  {
+    "object_id": "obj_laundry_detergent_bottle_empty",
+    "name": "Laundry detergent bottle (empty)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "bottle",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 0.9
+      },
+      {
+        "name": "cap cup",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.1
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.16,
+      0.11,
+      0.28
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty detergent bottle with handle."
+  },
+  {
+    "object_id": "obj_dish_soap_bottle_empty",
+    "name": "Dish soap bottle (empty)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.07,
+      0.045,
+      0.21
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty dish soap bottle."
+  },
+  {
+    "object_id": "obj_laundry_basket",
+    "name": "Laundry basket",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.56,
+      0.42,
+      0.28
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Open slatted basket, empty."
+  },
+  {
+    "object_id": "obj_dustpan",
+    "name": "Dustpan",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.24,
+      0.3,
+      0.09
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Hand dustpan with handle."
+  },
+  {
+    "object_id": "obj_broom",
+    "name": "Broom",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "bristles",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.3,
+      0.05,
+      1.35
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Wooden handle can split; bristles bend."
+  },
+  {
+    "object_id": "obj_mop",
+    "name": "Mop",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "handle",
+        "material_id": "mat_aluminum_6063_t5",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "head",
+        "material_id": "mat_cotton_fabric",
+        "role": "secondary",
+        "mass_fraction": 0.5
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.25,
+      0.25,
+      1.4
+    ],
+    "mass_kg": 0.9,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Cotton strands tear and fray."
+  },
+  {
+    "object_id": "obj_bucket",
+    "name": "Bucket",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.28
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty bucket with handle."
+  },
+  {
+    "object_id": "obj_trash_can",
+    "name": "Trash can",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.28,
+      0.28,
+      0.36
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty pedal-free trash can."
+  },
+  {
+    "object_id": "obj_recycling_bin",
+    "name": "Recycling bin",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.4,
+      0.3,
+      0.32
+    ],
+    "mass_kg": 0.9,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty open recycling bin."
+  },
+  {
+    "object_id": "obj_storage_tote",
+    "name": "Storage tote with lid",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.6,
+      0.4,
+      0.32
+    ],
+    "mass_kg": 1.6,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty lidded storage tote."
+  },
+  {
+    "object_id": "obj_cardboard_storage_box_empty",
+    "name": "Cardboard storage box (empty)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.45,
+      0.32,
+      0.3
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty corrugated box; crushes and tears."
+  },
+  {
+    "object_id": "obj_plastic_clothes_hanger",
+    "name": "Plastic clothes hanger",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.42,
+      0.01,
+      0.2
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Thin hanger; bends then snaps at hook."
+  },
+  {
+    "object_id": "obj_laundry_hamper",
+    "name": "Laundry hamper",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.38,
+      0.38,
+      0.6
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty fabric hamper; fabric tears."
+  },
+  {
+    "object_id": "obj_bath_towel",
+    "name": "Bath towel",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.7,
+      0.02,
+      1.4
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Folded cotton towel."
+  },
+  {
+    "object_id": "obj_hand_towel",
+    "name": "Hand towel",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.4,
+      0.015,
+      0.7
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Folded cotton hand towel."
+  },
+  {
+    "object_id": "obj_washcloth",
+    "name": "Washcloth",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.3,
+      0.01,
+      0.3
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Small cotton cloth."
+  },
+  {
+    "object_id": "obj_bed_sheet",
+    "name": "Bed sheet",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.35,
+      0.06,
+      0.25
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Folded bed sheet."
+  },
+  {
+    "object_id": "obj_pillow",
+    "name": "Pillow",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "case",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 0.3
+      },
+      {
+        "name": "fill",
+        "material_id": "mat_polyurethane_foam_flexible",
+        "role": "secondary",
+        "mass_fraction": 0.7
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.65,
+      0.4,
+      0.15
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Soft pillow; case tears."
+  },
+  {
+    "object_id": "obj_blanket",
+    "name": "Blanket",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.45,
+      0.1,
+      0.35
+    ],
+    "mass_kg": 1.2,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Folded fleece blanket."
+  },
+  {
+    "object_id": "obj_curtain_panel",
+    "name": "Curtain panel",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.4,
+      0.04,
+      0.3
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Folded curtain panel."
+  },
+  {
+    "object_id": "obj_area_rug",
+    "name": "Area rug (rolled)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wool_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.18,
+      0.18,
+      1.6
+    ],
+    "mass_kg": 4.0,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Rolled wool rug."
+  },
+  {
+    "object_id": "obj_doormat",
+    "name": "Doormat",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "surface",
+        "material_id": "mat_coir_fiber",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "backing",
+        "material_id": "mat_natural_rubber",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.6,
+      0.4,
+      0.02
+    ],
+    "mass_kg": 1.0,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Coir mat with rubber backing."
+  },
+  {
+    "object_id": "obj_scrub_sponge",
+    "name": "Scrub sponge",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "sponge",
+        "material_id": "mat_sponge_cellulose",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "scouring pad",
+        "material_id": "mat_nylon_66_dry",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.12,
+      0.07,
+      0.03
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Dry sponge; compresses and tears."
+  },
+  {
+    "object_id": "obj_scrub_brush",
+    "name": "Scrub brush",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "bristles",
+        "material_id": "mat_nylon_66_dry",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.14,
+      0.06,
+      0.05
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Hand scrub brush."
+  },
+  {
+    "object_id": "obj_toilet_brush",
+    "name": "Toilet brush",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.1,
+      0.1,
+      0.4
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Brush with handle, no holder."
+  },
+  {
+    "object_id": "obj_plunger",
+    "name": "Plunger",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "cup",
+        "material_id": "mat_natural_rubber",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.15,
+      0.15,
+      0.55
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Rubber cup flexes; handle can split."
+  },
+  {
+    "object_id": "obj_feather_duster",
+    "name": "Feather duster",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "handle",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "feathers",
+        "material_id": "mat_feather",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.12,
+      0.12,
+      0.45
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Feathers bend and detach."
+  },
+  {
+    "object_id": "obj_vacuum_cleaner",
+    "name": "Vacuum cleaner",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "hose",
+        "material_id": "mat_pvc_plasticized",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.35,
+      0.45,
+      0.35
+    ],
+    "mass_kg": 5.5,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Canister vacuum, dustbin empty."
+  },
+  {
+    "object_id": "obj_clothes_iron",
+    "name": "Clothes iron",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "soleplate",
+        "material_id": "mat_steel_304_annealed",
+        "role": "secondary",
+        "mass_fraction": 0.5
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.12,
+      0.28,
+      0.14
+    ],
+    "mass_kg": 1.2,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Steam iron, water tank empty."
+  },
+  {
+    "object_id": "obj_hair_dryer",
+    "name": "Hair dryer",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.22,
+      0.08,
+      0.24
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Handheld hair dryer."
+  },
+  {
+    "object_id": "obj_table_fan",
+    "name": "Table fan",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "housing",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "grille",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.32,
+      0.22,
+      0.45
+    ],
+    "mass_kg": 2.2,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Electric table fan."
+  },
+  {
+    "object_id": "obj_table_lamp",
+    "name": "Table lamp",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "base and stem",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "shade",
+        "material_id": "mat_cotton_fabric",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.28,
+      0.28,
+      0.45
+    ],
+    "mass_kg": 1.5,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Lamp with fabric shade; shade tears."
+  },
+  {
+    "object_id": "obj_light_bulb",
+    "name": "Light bulb",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "envelope",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "base",
+        "material_id": "mat_aluminum_1100_o",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.11
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Glass envelope shatters irreversibly."
+  },
+  {
+    "object_id": "obj_candle",
+    "name": "Candle",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paraffin_wax",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.12
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Pillar candle; wax cracks and dents."
+  },
+  {
+    "object_id": "obj_lighter_empty",
+    "name": "Lighter (empty)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "top",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.025,
+      0.012,
+      0.08
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty disposable lighter."
+  },
+  {
+    "object_id": "obj_extension_cord",
+    "name": "Extension cord (coiled)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "jacket",
+        "material_id": "mat_pvc_plasticized",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "conductors",
+        "material_id": "mat_copper_etp_c11000",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.25,
+      0.25,
+      0.08
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Coiled cord; jacket tears."
+  },
+  {
+    "object_id": "obj_power_strip",
+    "name": "Power strip",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "cord",
+        "material_id": "mat_pvc_plasticized",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.28,
+      0.06,
+      0.04
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Six-outlet power strip."
+  },
+  {
+    "object_id": "obj_aa_battery",
+    "name": "AA battery",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.0145,
+      0.0145,
+      0.0505
+    ],
+    "mass_kg": 0.023,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Steel-cased AA cell."
+  },
+  {
+    "object_id": "obj_flashlight",
+    "name": "Flashlight",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "lens",
+        "material_id": "mat_pmma_acrylic",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.035,
+      0.035,
+      0.14
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Aluminum flashlight."
+  },
+  {
+    "object_id": "obj_wall_clock",
+    "name": "Wall clock",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "frame",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "face cover",
+        "material_id": "mat_soda_lime_glass",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.3,
+      0.3,
+      0.04
+    ],
+    "mass_kg": 0.7,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Glass face can shatter."
+  },
+  {
+    "object_id": "obj_picture_frame",
+    "name": "Picture frame",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "frame",
+        "material_id": "mat_wood_oak",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "glazing",
+        "material_id": "mat_soda_lime_glass",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.25,
+      0.02,
+      0.2
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty frame; glass glazing shatters."
+  },
+  {
+    "object_id": "obj_wall_mirror",
+    "name": "Wall mirror",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "mirror",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "frame",
+        "material_id": "mat_wood_pine",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.5,
+      0.03,
+      0.7
+    ],
+    "mass_kg": 3.5,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Mirror glass shatters irreversibly."
+  },
+  {
+    "object_id": "obj_ceramic_vase",
+    "name": "Ceramic vase",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.14,
+      0.14,
+      0.28
+    ],
+    "mass_kg": 0.9,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty stoneware vase."
+  },
+  {
+    "object_id": "obj_terracotta_flower_pot",
+    "name": "Terracotta flower pot",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_terracotta",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.18,
+      0.18,
+      0.16
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty flower pot."
+  },
+  {
+    "object_id": "obj_watering_can",
+    "name": "Watering can",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.38,
+      0.16,
+      0.28
+    ],
+    "mass_kg": 0.5,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty watering can."
+  },
+  {
+    "object_id": "obj_step_stool",
+    "name": "Step stool",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.4,
+      0.3,
+      0.25
+    ],
+    "mass_kg": 1.4,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "One-step plastic stool."
+  },
+  {
+    "object_id": "obj_folding_chair",
+    "name": "Folding chair",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "frame",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "seat",
+        "material_id": "mat_polypropylene",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.45,
+      0.08,
+      0.85
+    ],
+    "mass_kg": 3.5,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Folded chair."
+  },
+  {
+    "object_id": "obj_cushion",
+    "name": "Cushion",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "cover",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 0.3
+      },
+      {
+        "name": "fill",
+        "material_id": "mat_polyurethane_foam_flexible",
+        "role": "secondary",
+        "mass_fraction": 0.7
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.45,
+      0.45,
+      0.14
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Throw cushion; cover tears."
+  },
+  {
+    "object_id": "obj_umbrella",
+    "name": "Umbrella (closed)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "canopy",
+        "material_id": "mat_nylon_fabric",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "shaft and ribs",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.5
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.85
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Closed umbrella; canopy tears."
+  },
+  {
+    "object_id": "obj_backpack",
+    "name": "Backpack",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.32,
+      0.18,
+      0.48
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty backpack."
+  },
+  {
+    "object_id": "obj_tote_bag",
+    "name": "Tote bag",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.38,
+      0.1,
+      0.4
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty canvas tote."
+  },
+  {
+    "object_id": "obj_suitcase",
+    "name": "Suitcase",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polycarbonate",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.45,
+      0.25,
+      0.65
+    ],
+    "mass_kg": 3.2,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty hard-shell suitcase."
+  },
+  {
+    "object_id": "obj_soap_dish",
+    "name": "Soap dish",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_stoneware_ceramic",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.13,
+      0.09,
+      0.025
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty ceramic soap dish."
+  },
+  {
+    "object_id": "obj_tissue_box_empty",
+    "name": "Tissue box (empty)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.23,
+      0.11,
+      0.08
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty tissue box."
+  },
+  {
+    "object_id": "obj_paper_towel_roll",
+    "name": "Paper towel roll",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.13,
+      0.13,
+      0.28
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Paper roll; crushes and tears."
+  },
+  {
+    "object_id": "obj_trash_bag",
+    "name": "Trash bag",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.6,
+      0.005,
+      0.7
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty folded trash bag."
+  },
+  {
+    "object_id": "obj_rubber_gloves",
+    "name": "Rubber gloves (pair)",
+    "category": "household_cleaning",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_latex_rubber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.12,
+      0.02,
+      0.3
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Pair of cleaning gloves."
+  },
+  {
+    "object_id": "obj_large_marker",
+    "name": "Large marker",
+    "category": "office_school",
+    "benchmark_ref": "YCB large marker",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.14
+    ],
+    "mass_kg": 0.025,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Capped marker."
+  },
+  {
+    "object_id": "obj_small_marker",
+    "name": "Small marker",
+    "category": "office_school",
+    "benchmark_ref": "YCB small marker",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.015,
+      0.015,
+      0.13
+    ],
+    "mass_kg": 0.012,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Capped marker."
+  },
+  {
+    "object_id": "obj_credit_card_blank",
+    "name": "Credit card blank",
+    "category": "office_school",
+    "benchmark_ref": "YCB credit card blank",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pvc_rigid",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.0856,
+      0.054,
+      0.00076
+    ],
+    "mass_kg": 0.005,
+    "failure_mode": "plastic_deform",
+    "data_status": "verified_prior",
+    "notes": "Standard card size; bends and snaps."
+  },
+  {
+    "object_id": "obj_ballpoint_pen",
+    "name": "Ballpoint pen",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.012,
+      0.012,
+      0.14
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Capped ballpoint pen."
+  },
+  {
+    "object_id": "obj_pencil",
+    "name": "Pencil",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_pine",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "core",
+        "material_id": "mat_graphite_polycrystalline",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.007,
+      0.007,
+      0.175
+    ],
+    "mass_kg": 0.006,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Wooden pencil; snaps."
+  },
+  {
+    "object_id": "obj_eraser",
+    "name": "Eraser",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_natural_rubber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.055,
+      0.02,
+      0.012
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Rubber eraser."
+  },
+  {
+    "object_id": "obj_plastic_ruler",
+    "name": "Plastic ruler",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polystyrene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.31,
+      0.04,
+      0.002
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "30 cm ruler; cracks."
+  },
+  {
+    "object_id": "obj_office_scissors",
+    "name": "Office scissors",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "blades",
+        "material_id": "mat_steel_420_hardened",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "handles",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.08,
+      0.01,
+      0.21
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Closed scissors."
+  },
+  {
+    "object_id": "obj_stapler",
+    "name": "Stapler",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "cover",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.045,
+      0.16,
+      0.06
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Desktop stapler, empty."
+  },
+  {
+    "object_id": "obj_paper_clip",
+    "name": "Paper clip",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.03,
+      0.01,
+      0.002
+    ],
+    "mass_kg": 0.001,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Wire paper clip; bends permanently."
+  },
+  {
+    "object_id": "obj_binder_clip",
+    "name": "Binder clip",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_spring_5160",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.032,
+      0.025,
+      0.03
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Medium binder clip."
+  },
+  {
+    "object_id": "obj_tape_dispenser",
+    "name": "Tape dispenser",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "cutter",
+        "material_id": "mat_steel_420_hardened",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.15,
+      0.06,
+      0.07
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Desktop dispenser, no tape roll."
+  },
+  {
+    "object_id": "obj_glue_stick",
+    "name": "Glue stick",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.025,
+      0.025,
+      0.09
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Capped glue stick."
+  },
+  {
+    "object_id": "obj_glue_bottle_empty",
+    "name": "Glue bottle (empty)",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.14
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty squeeze glue bottle."
+  },
+  {
+    "object_id": "obj_spiral_notebook",
+    "name": "Spiral notebook",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "pages",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "cover",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.21,
+      0.015,
+      0.28
+    ],
+    "mass_kg": 0.35,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Paper notebook; pages tear."
+  },
+  {
+    "object_id": "obj_manila_folder",
+    "name": "Manila folder",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.24,
+      0.003,
+      0.3
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty folder."
+  },
+  {
+    "object_id": "obj_ring_binder",
+    "name": "Ring binder",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "cover",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "rings",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.26,
+      0.05,
+      0.31
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty ring binder."
+  },
+  {
+    "object_id": "obj_envelope",
+    "name": "Envelope",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.24,
+      0.001,
+      0.11
+    ],
+    "mass_kg": 0.008,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty paper envelope."
+  },
+  {
+    "object_id": "obj_sticky_notes_pad",
+    "name": "Sticky notes pad",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.076,
+      0.076,
+      0.012
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Pad of sticky notes."
+  },
+  {
+    "object_id": "obj_printer_paper_stack",
+    "name": "Printer paper stack",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.21,
+      0.297,
+      0.05
+    ],
+    "mass_kg": 2.5,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Stack of A4 paper."
+  },
+  {
+    "object_id": "obj_hardcover_book",
+    "name": "Hardcover book",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "pages",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 0.85
+      },
+      {
+        "name": "cover",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "secondary",
+        "mass_fraction": 0.15
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.16,
+      0.04,
+      0.24
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Closed book; pages tear."
+  },
+  {
+    "object_id": "obj_calculator",
+    "name": "Calculator",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.1,
+      0.15,
+      0.02
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Desktop calculator."
+  },
+  {
+    "object_id": "obj_laptop",
+    "name": "Laptop (closed)",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "primary",
+        "mass_fraction": 0.8
+      },
+      {
+        "name": "screen",
+        "material_id": "mat_soda_lime_glass",
+        "role": "secondary",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.33,
+      0.23,
+      0.018
+    ],
+    "mass_kg": 1.4,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Closed laptop; screen cracks."
+  },
+  {
+    "object_id": "obj_computer_mouse",
+    "name": "Computer mouse",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.065,
+      0.11,
+      0.04
+    ],
+    "mass_kg": 0.1,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Wireless mouse."
+  },
+  {
+    "object_id": "obj_keyboard",
+    "name": "Keyboard",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.45,
+      0.15,
+      0.03
+    ],
+    "mass_kg": 0.8,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Desktop keyboard."
+  },
+  {
+    "object_id": "obj_computer_monitor",
+    "name": "Computer monitor",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "housing",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "screen",
+        "material_id": "mat_soda_lime_glass",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.54,
+      0.2,
+      0.42
+    ],
+    "mass_kg": 4.0,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Monitor on stand; screen cracks."
+  },
+  {
+    "object_id": "obj_desk_lamp",
+    "name": "Desk lamp",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "arm and base",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "shade",
+        "material_id": "mat_aluminum_1100_o",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.18,
+      0.18,
+      0.45
+    ],
+    "mass_kg": 1.6,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Articulated desk lamp."
+  },
+  {
+    "object_id": "obj_office_chair",
+    "name": "Office chair",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "seat",
+        "material_id": "mat_polyurethane_foam_flexible",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "frame",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "cover",
+        "material_id": "mat_polyester_fabric",
+        "role": "coating",
+        "mass_fraction": 0.2
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.65,
+      0.65,
+      1.0
+    ],
+    "mass_kg": 12.0,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Wheeled office chair; cover tears."
+  },
+  {
+    "object_id": "obj_desk",
+    "name": "Desk",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "top",
+        "material_id": "mat_mdf",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "legs",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      1.4,
+      0.7,
+      0.75
+    ],
+    "mass_kg": 28.0,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Empty desk; top can split at edges."
+  },
+  {
+    "object_id": "obj_bookshelf",
+    "name": "Bookshelf (empty)",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_plywood_birch",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.8,
+      0.3,
+      1.8
+    ],
+    "mass_kg": 22.0,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Empty plywood bookshelf."
+  },
+  {
+    "object_id": "obj_filing_cabinet",
+    "name": "Filing cabinet",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.45,
+      0.6,
+      1.3
+    ],
+    "mass_kg": 30.0,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty steel filing cabinet."
+  },
+  {
+    "object_id": "obj_whiteboard",
+    "name": "Whiteboard",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "surface",
+        "material_id": "mat_melamine_formaldehyde",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "frame",
+        "material_id": "mat_aluminum_6063_t5",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      1.2,
+      0.03,
+      0.9
+    ],
+    "mass_kg": 6.0,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Wall whiteboard."
+  },
+  {
+    "object_id": "obj_chalk_stick",
+    "name": "Chalk stick",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_chalk",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.01,
+      0.01,
+      0.08
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Chalk snaps and crumbles."
+  },
+  {
+    "object_id": "obj_whiteboard_eraser",
+    "name": "Whiteboard eraser",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "pad",
+        "material_id": "mat_felt",
+        "role": "primary",
+        "mass_fraction": 0.5
+      },
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.5
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.13,
+      0.05,
+      0.035
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Felt eraser pad."
+  },
+  {
+    "object_id": "obj_hole_punch",
+    "name": "Hole punch",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.12,
+      0.07,
+      0.08
+    ],
+    "mass_kg": 0.4,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Two-hole punch."
+  },
+  {
+    "object_id": "obj_pencil_case",
+    "name": "Pencil case",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polyester_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.2,
+      0.07,
+      0.06
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty zip pencil case."
+  },
+  {
+    "object_id": "obj_desk_organizer",
+    "name": "Desk organizer",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.22,
+      0.12,
+      0.1
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty compartment organizer."
+  },
+  {
+    "object_id": "obj_usb_flash_drive",
+    "name": "USB flash drive",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "connector",
+        "material_id": "mat_steel_304_annealed",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.055,
+      0.018,
+      0.009
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "USB drive with cap on."
+  },
+  {
+    "object_id": "obj_headphones",
+    "name": "Headphones",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "cups and band",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "ear pads",
+        "material_id": "mat_polyurethane_foam_flexible",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.18,
+      0.09,
+      0.2
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Over-ear headphones."
+  },
+  {
+    "object_id": "obj_smartphone",
+    "name": "Smartphone",
+    "category": "office_school",
+    "parts": [
+      {
+        "name": "screen",
+        "material_id": "mat_tempered_glass",
+        "role": "primary",
+        "mass_fraction": 0.4
+      },
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_6061_t6",
+        "role": "secondary",
+        "mass_fraction": 0.6
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.072,
+      0.008,
+      0.15
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Phone; screen cracks irreversibly."
+  }
+]

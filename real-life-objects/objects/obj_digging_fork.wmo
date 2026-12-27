@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_digging_fork",
+  "name": "Digging fork",
+  "category": "garden_outdoor",
+  "parts": [
+    {
+      "name": "tines",
+      "material_id": "mat_steel_1045_normalized",
+      "role": "primary",
+      "mass_fraction": 0.55
+    },
+    {
+      "name": "shaft",
+      "material_id": "mat_wood_oak",
+      "role": "secondary",
+      "mass_fraction": 0.45
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.2,
+      0.05,
+      1.1
+    ],
+    "hollow": false
+  },
+  "mass_kg": 1.9,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.55
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.05
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Typical empty elemental object; dimensions and mass are typical values. Empty elemental object."
+}

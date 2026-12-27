@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_bread_knife",
+  "name": "Bread knife",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "blade",
+      "material_id": "mat_steel_420_hardened",
+      "role": "primary",
+      "mass_fraction": 0.7
+    },
+    {
+      "name": "handle",
+      "material_id": "mat_wood_oak",
+      "role": "secondary",
+      "mass_fraction": 0.3
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.36,
+      0.04,
+      0.02
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.18,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.01
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.04
+  },
+  "behavior": {
+    "failure_mode": "brittle_crack",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "cracked",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Serrated blade. Empty elemental object."
+}

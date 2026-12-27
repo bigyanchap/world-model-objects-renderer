@@ -1,0 +1,52 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_tote_bag",
+  "name": "Tote bag",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_cotton_fabric",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.38,
+      0.1,
+      0.4
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.2,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.2
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.1
+  },
+  "behavior": {
+    "failure_mode": "tear",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "pulled or snagged",
+        "to": "torn",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty canvas tote. Empty elemental object."
+}

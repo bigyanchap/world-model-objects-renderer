@@ -1,0 +1,2339 @@
+[
+  {
+    "object_id": "obj_chips_can_empty",
+    "name": "Chips can, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB chips can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.26
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty YCB chips can, cardboard tube with foil lining."
+  },
+  {
+    "object_id": "obj_coffee_can_empty",
+    "name": "Coffee can, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB coffee can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.195
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty steel coffee can."
+  },
+  {
+    "object_id": "obj_cracker_box_empty",
+    "name": "Cracker box, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB cracker box",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.16,
+      0.06,
+      0.21
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty cardboard cracker box."
+  },
+  {
+    "object_id": "obj_sugar_box_empty",
+    "name": "Sugar box, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB sugar box",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.09,
+      0.04,
+      0.175
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty cardboard sugar box."
+  },
+  {
+    "object_id": "obj_tomato_soup_can_empty",
+    "name": "Tomato soup can, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB tomato soup can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.068,
+      0.068,
+      0.102
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty steel soup can."
+  },
+  {
+    "object_id": "obj_mustard_bottle_empty",
+    "name": "Mustard bottle, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB mustard bottle",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.19
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic squeeze bottle."
+  },
+  {
+    "object_id": "obj_tuna_can_empty",
+    "name": "Tuna can, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB tuna fish can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.085,
+      0.085,
+      0.04
+    ],
+    "mass_kg": 0.025,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty short steel tuna can."
+  },
+  {
+    "object_id": "obj_pudding_box_empty",
+    "name": "Chocolate pudding box, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB chocolate pudding box",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.085,
+      0.03,
+      0.12
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty small cardboard box."
+  },
+  {
+    "object_id": "obj_gelatin_box_empty",
+    "name": "Gelatin box, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB gelatin box",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.07,
+      0.025,
+      0.09
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty small cardboard box."
+  },
+  {
+    "object_id": "obj_potted_meat_can_empty",
+    "name": "Potted meat can, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB potted meat can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_3003_o",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.08,
+      0.055,
+      0.055
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty rectangular metal can."
+  },
+  {
+    "object_id": "obj_master_chef_can_empty",
+    "name": "Master chef can, empty",
+    "category": "food_drink",
+    "benchmark_ref": "YCB master chef can",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.1,
+      0.1,
+      0.15
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty large steel can."
+  },
+  {
+    "object_id": "obj_apple",
+    "name": "Apple",
+    "category": "food_drink",
+    "benchmark_ref": "YCB apple",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_apple_flesh",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.07
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole apple, bruises on impact."
+  },
+  {
+    "object_id": "obj_lemon",
+    "name": "Lemon",
+    "category": "food_drink",
+    "benchmark_ref": "YCB lemon",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_lemon",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.09
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole lemon."
+  },
+  {
+    "object_id": "obj_peach",
+    "name": "Peach",
+    "category": "food_drink",
+    "benchmark_ref": "YCB peach",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_peach",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.065
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole peach, soft skin bruises easily."
+  },
+  {
+    "object_id": "obj_pear",
+    "name": "Pear",
+    "category": "food_drink",
+    "benchmark_ref": "YCB pear",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pear",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.1
+    ],
+    "mass_kg": 0.17,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole pear."
+  },
+  {
+    "object_id": "obj_orange",
+    "name": "Orange",
+    "category": "food_drink",
+    "benchmark_ref": "YCB orange",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_orange",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.075
+    ],
+    "mass_kg": 0.2,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole orange."
+  },
+  {
+    "object_id": "obj_plum",
+    "name": "Plum",
+    "category": "food_drink",
+    "benchmark_ref": "YCB plum",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_plum",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole plum."
+  },
+  {
+    "object_id": "obj_banana",
+    "name": "Banana",
+    "category": "food_drink",
+    "benchmark_ref": "YCB banana",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_banana",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.035,
+      0.035,
+      0.19
+    ],
+    "mass_kg": 0.12,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole banana, peel tears, flesh bruises."
+  },
+  {
+    "object_id": "obj_strawberry",
+    "name": "Strawberry",
+    "category": "food_drink",
+    "benchmark_ref": "YCB strawberry",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_strawberry",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cone",
+    "dimensions_m": [
+      0.035,
+      0.035,
+      0.045
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole strawberry, very soft."
+  },
+  {
+    "object_id": "obj_carrot",
+    "name": "Carrot",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_carrot",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cone",
+    "dimensions_m": [
+      0.035,
+      0.035,
+      0.19
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Whole carrot, snaps when bent."
+  },
+  {
+    "object_id": "obj_cucumber",
+    "name": "Cucumber",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cucumber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.045,
+      0.045,
+      0.2
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Whole cucumber."
+  },
+  {
+    "object_id": "obj_tomato",
+    "name": "Tomato",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_tomato",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.06
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole tomato, skin splits under squeeze."
+  },
+  {
+    "object_id": "obj_onion",
+    "name": "Onion",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_onion",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.075
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole onion, papery skin tears."
+  },
+  {
+    "object_id": "obj_bell_pepper",
+    "name": "Bell pepper",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_bell_pepper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.09
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Hollow pepper, crushes."
+  },
+  {
+    "object_id": "obj_potato",
+    "name": "Potato",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_raw_potato",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.06,
+      0.05,
+      0.09
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole raw potato, hard but bruises."
+  },
+  {
+    "object_id": "obj_corn_cob",
+    "name": "Corn cob",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_corn_cob",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.2
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole corn cob."
+  },
+  {
+    "object_id": "obj_avocado",
+    "name": "Avocado",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_avocado",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.065,
+      0.06,
+      0.1
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole avocado, bruises easily."
+  },
+  {
+    "object_id": "obj_mango",
+    "name": "Mango",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_mango",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.08,
+      0.065,
+      0.11
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole mango."
+  },
+  {
+    "object_id": "obj_pineapple",
+    "name": "Pineapple",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pineapple",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.13,
+      0.13,
+      0.28
+    ],
+    "mass_kg": 1.2,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole pineapple with crown."
+  },
+  {
+    "object_id": "obj_watermelon_small",
+    "name": "Small watermelon",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_watermelon",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.2,
+      0.2,
+      0.25
+    ],
+    "mass_kg": 3.5,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Whole small watermelon, rind cracks on hard drop."
+  },
+  {
+    "object_id": "obj_grape_bunch",
+    "name": "Grape bunch",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_grape",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.12,
+      0.09,
+      0.16
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Bunch of grapes, berries squash and detach."
+  },
+  {
+    "object_id": "obj_egg",
+    "name": "Egg",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_egg_shell",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.043,
+      0.043,
+      0.057
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Whole egg in shell, cracks irreversibly."
+  },
+  {
+    "object_id": "obj_cheese_block",
+    "name": "Cheese block",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cheese_cheddar",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.12,
+      0.06,
+      0.05
+    ],
+    "mass_kg": 0.4,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Block of cheddar, deforms and crumbles at edges."
+  },
+  {
+    "object_id": "obj_bread_loaf",
+    "name": "Bread loaf",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_bread_crumb",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.24,
+      0.13,
+      0.13
+    ],
+    "mass_kg": 0.6,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Whole bread loaf, crushes and tears."
+  },
+  {
+    "object_id": "obj_bread_slice",
+    "name": "Bread slice",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_bread_crumb",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.13,
+      0.13,
+      0.015
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Single bread slice."
+  },
+  {
+    "object_id": "obj_croissant",
+    "name": "Croissant",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_bread_crumb",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.16,
+      0.07,
+      0.05
+    ],
+    "mass_kg": 0.07,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Croissant, flaky and crushable."
+  },
+  {
+    "object_id": "obj_donut",
+    "name": "Donut",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_bread_crumb",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "torus",
+    "dimensions_m": [
+      0.09,
+      0.09,
+      0.04
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Ring donut."
+  },
+  {
+    "object_id": "obj_cookie",
+    "name": "Cookie",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cookie",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.012
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Baked cookie, snaps and crumbles."
+  },
+  {
+    "object_id": "obj_chocolate_bar",
+    "name": "Chocolate bar",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_chocolate",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.15,
+      0.07,
+      0.012
+    ],
+    "mass_kg": 0.1,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Chocolate bar, snaps along segments, melts with heat."
+  },
+  {
+    "object_id": "obj_granola_bar",
+    "name": "Granola bar",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_granola",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.12,
+      0.035,
+      0.02
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Granola bar."
+  },
+  {
+    "object_id": "obj_water_bottle_empty",
+    "name": "Water bottle, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.21
+    ],
+    "mass_kg": 0.025,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty PET bottle, crushes with crackle."
+  },
+  {
+    "object_id": "obj_soda_can_empty",
+    "name": "Soda can, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_aluminum_3003_o",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.066,
+      0.066,
+      0.122
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty aluminum soda can, crushes easily."
+  },
+  {
+    "object_id": "obj_glass_bottle_empty",
+    "name": "Glass bottle, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.23
+    ],
+    "mass_kg": 0.3,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty glass bottle, shatters on hard drop."
+  },
+  {
+    "object_id": "obj_wine_bottle_empty",
+    "name": "Wine bottle, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.076,
+      0.076,
+      0.3
+    ],
+    "mass_kg": 0.45,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty wine bottle."
+  },
+  {
+    "object_id": "obj_jam_jar_empty",
+    "name": "Jam jar, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.1
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty glass jar, no lid contents."
+  },
+  {
+    "object_id": "obj_milk_carton_empty",
+    "name": "Milk carton, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.07,
+      0.07,
+      0.19
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty gable-top paper carton."
+  },
+  {
+    "object_id": "obj_juice_box_empty",
+    "name": "Juice box, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.055,
+      0.04,
+      0.11
+    ],
+    "mass_kg": 0.012,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty juice box."
+  },
+  {
+    "object_id": "obj_cereal_box_empty",
+    "name": "Cereal box, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.2,
+      0.055,
+      0.3
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty cereal box."
+  },
+  {
+    "object_id": "obj_pasta_box_empty",
+    "name": "Pasta box, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.09,
+      0.05,
+      0.18
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty pasta box."
+  },
+  {
+    "object_id": "obj_rice_bag_empty",
+    "name": "Rice bag, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.25,
+      0.08,
+      0.35
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic rice bag, floppy sheet."
+  },
+  {
+    "object_id": "obj_chip_bag_empty",
+    "name": "Chip bag, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.2,
+      0.05,
+      0.28
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty foil-lined chip bag, crinkles and tears."
+  },
+  {
+    "object_id": "obj_egg_carton_empty",
+    "name": "Egg carton, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.3,
+      0.1,
+      0.07
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty molded pulp egg carton."
+  },
+  {
+    "object_id": "obj_yogurt_cup_empty",
+    "name": "Yogurt cup, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.07
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic yogurt cup."
+  },
+  {
+    "object_id": "obj_ketchup_bottle_empty",
+    "name": "Ketchup bottle, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.2
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic ketchup bottle."
+  },
+  {
+    "object_id": "obj_salad_dressing_bottle_empty",
+    "name": "Salad dressing bottle, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.19
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic dressing bottle."
+  },
+  {
+    "object_id": "obj_peanut_butter_jar_empty",
+    "name": "Peanut butter jar, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.085,
+      0.085,
+      0.12
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic jar."
+  },
+  {
+    "object_id": "obj_tea_box_empty",
+    "name": "Tea box, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.14,
+      0.07,
+      0.09
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty tea box."
+  },
+  {
+    "object_id": "obj_coffee_bag_empty",
+    "name": "Coffee bag, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.13,
+      0.07,
+      0.22
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty paper coffee bag."
+  },
+  {
+    "object_id": "obj_flour_bag_empty",
+    "name": "Flour bag, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_paper",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.18,
+      0.09,
+      0.28
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty paper flour bag."
+  },
+  {
+    "object_id": "obj_salt_shaker_empty",
+    "name": "Salt shaker, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.045,
+      0.045,
+      0.09
+    ],
+    "mass_kg": 0.08,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty glass salt shaker."
+  },
+  {
+    "object_id": "obj_pepper_grinder_empty",
+    "name": "Pepper grinder, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_wood_oak",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.055,
+      0.055,
+      0.18
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Empty wooden pepper grinder."
+  },
+  {
+    "object_id": "obj_honey_bottle_empty",
+    "name": "Honey bottle, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.055,
+      0.055,
+      0.16
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic honey squeeze bottle."
+  },
+  {
+    "object_id": "obj_oil_bottle_empty",
+    "name": "Cooking oil bottle, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.25
+    ],
+    "mass_kg": 0.05,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic oil bottle."
+  },
+  {
+    "object_id": "obj_vinegar_bottle_empty",
+    "name": "Vinegar bottle, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.065,
+      0.065,
+      0.24
+    ],
+    "mass_kg": 0.28,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Empty glass vinegar bottle."
+  },
+  {
+    "object_id": "obj_canned_beans_can_empty",
+    "name": "Bean can, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_1018_cold_drawn",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.11
+    ],
+    "mass_kg": 0.045,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Empty steel bean can."
+  },
+  {
+    "object_id": "obj_pizza_box_empty",
+    "name": "Pizza box, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.35,
+      0.35,
+      0.04
+    ],
+    "mass_kg": 0.15,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty flat pizza box."
+  },
+  {
+    "object_id": "obj_takeout_container_empty",
+    "name": "Takeout container, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.18,
+      0.13,
+      0.06
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty plastic takeout tub."
+  },
+  {
+    "object_id": "obj_styrofoam_cup_empty",
+    "name": "Foam cup, empty",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_eps_foam",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.12
+    ],
+    "mass_kg": 0.005,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty expanded polystyrene cup, crushes and tears."
+  },
+  {
+    "object_id": "obj_kiwi",
+    "name": "Kiwi fruit",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_kiwi",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.07
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "bruise_squash",
+    "data_status": "range_estimate",
+    "notes": "Whole kiwi fruit."
+  },
+  {
+    "object_id": "obj_zucchini",
+    "name": "Zucchini",
+    "category": "food_drink",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_zucchini",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.19
+    ],
+    "mass_kg": 0.22,
+    "failure_mode": "split",
+    "data_status": "range_estimate",
+    "notes": "Whole zucchini."
+  },
+  {
+    "object_id": "obj_toothbrush",
+    "name": "Toothbrush",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.025,
+      0.015,
+      0.19
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Manual toothbrush."
+  },
+  {
+    "object_id": "obj_toothpaste_tube_empty",
+    "name": "Toothpaste tube, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.05,
+      0.03,
+      0.15
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty toothpaste tube, stays crumpled."
+  },
+  {
+    "object_id": "obj_soap_bar",
+    "name": "Soap bar",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_soap_bar",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.09,
+      0.055,
+      0.028
+    ],
+    "mass_kg": 0.1,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Bar of soap, cracks and wears with water."
+  },
+  {
+    "object_id": "obj_shampoo_bottle_empty",
+    "name": "Shampoo bottle, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.2
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty shampoo bottle."
+  },
+  {
+    "object_id": "obj_lotion_bottle_empty",
+    "name": "Lotion bottle, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_hdpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.055,
+      0.055,
+      0.18
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty lotion pump bottle."
+  },
+  {
+    "object_id": "obj_deodorant_stick_empty",
+    "name": "Deodorant stick, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.055,
+      0.035,
+      0.11
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty deodorant stick case."
+  },
+  {
+    "object_id": "obj_lip_balm_tube_empty",
+    "name": "Lip balm tube, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.016,
+      0.016,
+      0.065
+    ],
+    "mass_kg": 0.008,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty lip balm tube."
+  },
+  {
+    "object_id": "obj_hair_comb",
+    "name": "Hair comb",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.045,
+      0.005,
+      0.18
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Plastic comb, teeth snap."
+  },
+  {
+    "object_id": "obj_hairbrush",
+    "name": "Hairbrush",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.06,
+      0.035,
+      0.23
+    ],
+    "mass_kg": 0.09,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Hairbrush with handle."
+  },
+  {
+    "object_id": "obj_disposable_razor",
+    "name": "Disposable razor",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.04,
+      0.015,
+      0.13
+    ],
+    "mass_kg": 0.012,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Disposable razor."
+  },
+  {
+    "object_id": "obj_nail_clipper",
+    "name": "Nail clipper",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.015,
+      0.012,
+      0.06
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "ductile_dent",
+    "data_status": "range_estimate",
+    "notes": "Steel nail clipper."
+  },
+  {
+    "object_id": "obj_tweezers",
+    "name": "Tweezers",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_steel_304_annealed",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "tool",
+    "dimensions_m": [
+      0.012,
+      0.006,
+      0.095
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Steel tweezers, bend permanently if forced."
+  },
+  {
+    "object_id": "obj_hand_mirror",
+    "name": "Hand mirror",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "mirror",
+        "material_id": "mat_soda_lime_glass",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "frame and handle",
+        "material_id": "mat_abs",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.12,
+      0.02,
+      0.24
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "brittle_shatter",
+    "data_status": "range_estimate",
+    "notes": "Mirror glass in plastic frame, shatters."
+  },
+  {
+    "object_id": "obj_pill_bottle_empty",
+    "name": "Pill bottle, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.045,
+      0.045,
+      0.085
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty orange pill bottle with cap."
+  },
+  {
+    "object_id": "obj_syringe_empty",
+    "name": "Syringe, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.02,
+      0.02,
+      0.13
+    ],
+    "mass_kg": 0.01,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty 5 ml syringe, no liquid."
+  },
+  {
+    "object_id": "obj_bandage_roll",
+    "name": "Bandage roll",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "cylinder",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.075
+    ],
+    "mass_kg": 0.04,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Rolled cotton bandage, unrolls and tears."
+  },
+  {
+    "object_id": "obj_cotton_ball",
+    "name": "Cotton ball",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sphere",
+    "dimensions_m": [
+      0.035,
+      0.035,
+      0.035
+    ],
+    "mass_kg": 0.003,
+    "failure_mode": "crush",
+    "data_status": "proxy_estimate",
+    "notes": "Cotton ball, compresses and absorbs liquid."
+  },
+  {
+    "object_id": "obj_thermometer",
+    "name": "Digital thermometer",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.02,
+      0.012,
+      0.13
+    ],
+    "mass_kg": 0.015,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Digital stick thermometer."
+  },
+  {
+    "object_id": "obj_stethoscope",
+    "name": "Stethoscope",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "tubing",
+        "material_id": "mat_pvc_plasticized",
+        "role": "primary",
+        "mass_fraction": 0.7
+      },
+      {
+        "name": "chestpiece",
+        "material_id": "mat_steel_304_annealed",
+        "role": "secondary",
+        "mass_fraction": 0.3
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.18,
+      0.05,
+      0.7
+    ],
+    "mass_kg": 0.18,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Stethoscope tubing with steel chestpiece."
+  },
+  {
+    "object_id": "obj_blood_pressure_cuff",
+    "name": "Blood pressure cuff",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_nylon_6_dry",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.14,
+      0.04,
+      0.5
+    ],
+    "mass_kg": 0.25,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Inflatable arm cuff, empty of air."
+  },
+  {
+    "object_id": "obj_latex_glove",
+    "name": "Latex glove, single",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_natural_rubber",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.1,
+      0.01,
+      0.24
+    ],
+    "mass_kg": 0.006,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Single disposable glove, stretches then tears."
+  },
+  {
+    "object_id": "obj_face_mask",
+    "name": "Face mask",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.175,
+      0.01,
+      0.095
+    ],
+    "mass_kg": 0.004,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Disposable face mask."
+  },
+  {
+    "object_id": "obj_tissue_box_empty",
+    "name": "Tissue box, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cardboard_corrugated",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.23,
+      0.115,
+      0.08
+    ],
+    "mass_kg": 0.06,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty tissue box."
+  },
+  {
+    "object_id": "obj_cotton_swab_box_empty",
+    "name": "Cotton swab box, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.09,
+      0.06,
+      0.09
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty cotton swab box."
+  },
+  {
+    "object_id": "obj_hand_sanitizer_bottle_empty",
+    "name": "Hand sanitizer bottle, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_pet",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "container",
+    "dimensions_m": [
+      0.05,
+      0.05,
+      0.14
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "plastic_deform",
+    "data_status": "range_estimate",
+    "notes": "Empty sanitizer bottle."
+  },
+  {
+    "object_id": "obj_sunscreen_tube_empty",
+    "name": "Sunscreen tube, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "capsule",
+    "dimensions_m": [
+      0.06,
+      0.035,
+      0.16
+    ],
+    "mass_kg": 0.02,
+    "failure_mode": "crush",
+    "data_status": "range_estimate",
+    "notes": "Empty sunscreen tube."
+  },
+  {
+    "object_id": "obj_contact_lens_case_empty",
+    "name": "Contact lens case, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_polypropylene",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "box",
+    "dimensions_m": [
+      0.065,
+      0.025,
+      0.03
+    ],
+    "mass_kg": 0.012,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Empty contact lens case."
+  },
+  {
+    "object_id": "obj_eyeglasses",
+    "name": "Eyeglasses",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "frame",
+        "material_id": "mat_abs",
+        "role": "primary",
+        "mass_fraction": 0.6
+      },
+      {
+        "name": "lenses",
+        "material_id": "mat_polycarbonate",
+        "role": "secondary",
+        "mass_fraction": 0.4
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.14,
+      0.035,
+      0.045
+    ],
+    "mass_kg": 0.025,
+    "failure_mode": "brittle_crack",
+    "data_status": "range_estimate",
+    "notes": "Eyeglasses, lenses crack, frame bends."
+  },
+  {
+    "object_id": "obj_ice_pack_empty",
+    "name": "Ice pack pouch, empty",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_ldpe",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "irregular",
+    "dimensions_m": [
+      0.15,
+      0.03,
+      0.22
+    ],
+    "mass_kg": 0.03,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Empty flexible ice pack pouch, no fill."
+  },
+  {
+    "object_id": "obj_heating_pad",
+    "name": "Heating pad",
+    "category": "personal_care_medical",
+    "parts": [
+      {
+        "name": "body",
+        "material_id": "mat_cotton_fabric",
+        "role": "primary",
+        "mass_fraction": 1.0
+      }
+    ],
+    "shape": "sheet",
+    "dimensions_m": [
+      0.3,
+      0.02,
+      0.4
+    ],
+    "mass_kg": 0.4,
+    "failure_mode": "tear",
+    "data_status": "range_estimate",
+    "notes": "Electric heating pad, fabric cover."
+  }
+]

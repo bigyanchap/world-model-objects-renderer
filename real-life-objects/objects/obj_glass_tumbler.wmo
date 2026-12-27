@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_glass_tumbler",
+  "name": "Glass tumbler",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "tumbler wall",
+      "material_id": "mat_soda_lime_glass",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.08,
+      0.08,
+      0.14
+    ],
+    "wall_thickness_m": 0.003,
+    "hollow": true
+  },
+  "mass_kg": 0.25,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.06
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "brittle_shatter",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": true,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "dropped on rock or hard floor",
+        "to": "shattered_fragments",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Dropped on rock it shatters into sharp pieces. Pieces never come back together."
+}

@@ -1,0 +1,59 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_glass_cleaner_spray_bottle_empty",
+  "name": "Glass cleaner spray bottle (empty)",
+  "category": "household_cleaning",
+  "benchmark_ref": "YCB glass cleaner",
+  "parts": [
+    {
+      "name": "bottle",
+      "material_id": "mat_pet",
+      "role": "primary",
+      "mass_fraction": 0.75
+    },
+    {
+      "name": "trigger",
+      "material_id": "mat_polypropylene",
+      "role": "secondary",
+      "mass_fraction": 0.25
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.09,
+      0.06,
+      0.27
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.06,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.135
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "plastic_deform",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "overload or hard impact",
+        "to": "permanently_deformed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty trigger spray bottle. Empty elemental object."
+}

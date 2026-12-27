@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_claw_hammer",
+  "name": "Claw hammer",
+  "category": "tools_hardware",
+  "benchmark_ref": "YCB hammer",
+  "parts": [
+    {
+      "name": "head",
+      "material_id": "mat_steel_1045_normalized",
+      "role": "primary",
+      "mass_fraction": 0.75
+    },
+    {
+      "name": "handle",
+      "material_id": "mat_wood_oak",
+      "role": "secondary",
+      "mass_fraction": 0.25
+    }
+  ],
+  "geometry": {
+    "shape": "tool",
+    "dimensions_m": [
+      0.13,
+      0.03,
+      0.33
+    ]
+  },
+  "mass_kg": 0.69,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.26
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "handle grasp",
+    "max_grasp_width_m": 0.035
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "extreme overload",
+        "to": "handle_split_or_head_loose",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Rigid tool. Head dents rather than shatters; wooden handle can split."
+}

@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/world-models/wmo.schema.json",
+  "title": "World Model Object (.wmo)",
+  "description": "A real-world object forged from materials. File extension .wmo, content is JSON. Parts reference materials by material_id. Behaviour is explicit: failure mode, reversibility and state transitions, so a dropped glass shatters irreversibly and never reassembles.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "wmo_version",
+    "object_id",
+    "name",
+    "category",
+    "parts",
+    "geometry",
+    "mass_kg",
+    "behavior",
+    "data_status"
+  ],
+  "properties": {
+    "format": {
+      "type": "string",
+      "const": "wmo"
+    },
+    "wmo_version": {
+      "type": "string",
+      "const": "0.1.0"
+    },
+    "object_id": {
+      "type": "string",
+      "pattern": "^obj_[a-z0-9_]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "benchmark_ref": {
+      "type": "string"
+    },
+    "parts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "material_id",
+          "role"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "material_id": {
+            "type": "string",
+            "pattern": "^mat_[a-z0-9_]+$"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "primary",
+              "secondary",
+              "coating",
+              "contents",
+              "fastener"
+            ]
+          },
+          "mass_fraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    "geometry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shape",
+        "dimensions_m"
+      ],
+      "properties": {
+        "shape": {
+          "type": "string",
+          "enum": [
+            "box",
+            "cylinder",
+            "sphere",
+            "cone",
+            "capsule",
+            "torus",
+            "container",
+            "sheet",
+            "tool",
+            "irregular"
+          ]
+        },
+        "dimensions_m": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "wall_thickness_m": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "hollow": {
+          "type": "boolean"
+        }
+      }
+    },
+    "mass_kg": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "center_of_mass_m": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "grasp": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "graspable": {
+          "type": "boolean"
+        },
+        "preferred": {
+          "type": "string"
+        },
+        "max_grasp_width_m": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "behavior": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "failure_mode",
+        "reversible",
+        "fragmenting"
+      ],
+      "properties": {
+        "failure_mode": {
+          "type": "string",
+          "enum": [
+            "brittle_shatter",
+            "brittle_crack",
+            "ductile_dent",
+            "plastic_deform",
+            "elastic_bounce",
+            "tear",
+            "crush",
+            "split",
+            "bruise_squash",
+            "spill",
+            "none_rigid"
+          ]
+        },
+        "reversible": {
+          "type": "boolean"
+        },
+        "fragmenting": {
+          "type": "boolean"
+        },
+        "deformable": {
+          "type": "boolean"
+        },
+        "spillable_contents": {
+          "type": "boolean"
+        },
+        "state_transitions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "from",
+              "trigger",
+              "to",
+              "reversible"
+            ],
+            "properties": {
+              "from": {
+                "type": "string"
+              },
+              "trigger": {
+                "type": "string"
+              },
+              "to": {
+                "type": "string"
+              },
+              "reversible": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    },
+    "data_status": {
+      "type": "string",
+      "enum": [
+        "verified_prior",
+        "range_estimate",
+        "proxy_estimate"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

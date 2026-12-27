@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_light_bulb",
+  "name": "Light bulb",
+  "category": "household_cleaning",
+  "parts": [
+    {
+      "name": "envelope",
+      "material_id": "mat_soda_lime_glass",
+      "role": "primary",
+      "mass_fraction": 0.8
+    },
+    {
+      "name": "base",
+      "material_id": "mat_aluminum_1100_o",
+      "role": "secondary",
+      "mass_fraction": 0.2
+    }
+  ],
+  "geometry": {
+    "shape": "sphere",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.11
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.03,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.055
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "whole-hand grasp",
+    "max_grasp_width_m": 0.06
+  },
+  "behavior": {
+    "failure_mode": "brittle_shatter",
+    "reversible": false,
+    "fragmenting": true,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "dropped on rock or hard surface",
+        "to": "shattered_fragments",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Glass envelope shatters irreversibly. Empty elemental object."
+}

@@ -1,0 +1,53 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_kitchen_sponge",
+  "name": "Kitchen sponge",
+  "category": "kitchenware",
+  "benchmark_ref": "YCB sponge",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_sponge_cellulose",
+      "role": "primary",
+      "mass_fraction": 1.0
+    }
+  ],
+  "geometry": {
+    "shape": "box",
+    "dimensions_m": [
+      0.12,
+      0.08,
+      0.03
+    ],
+    "hollow": false
+  },
+  "mass_kg": 0.015,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.015
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.08
+  },
+  "behavior": {
+    "failure_mode": "crush",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": true,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "squeezed or stepped on",
+        "to": "crushed",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Dry empty sponge; compresses, absorbs water later. Empty elemental object."
+}

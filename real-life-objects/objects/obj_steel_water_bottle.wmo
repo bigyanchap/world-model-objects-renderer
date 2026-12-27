@@ -1,0 +1,58 @@
+{
+  "format": "wmo",
+  "wmo_version": "0.1.0",
+  "object_id": "obj_steel_water_bottle",
+  "name": "Steel water bottle",
+  "category": "kitchenware",
+  "parts": [
+    {
+      "name": "body",
+      "material_id": "mat_steel_304_annealed",
+      "role": "primary",
+      "mass_fraction": 0.9
+    },
+    {
+      "name": "cap",
+      "material_id": "mat_polypropylene",
+      "role": "secondary",
+      "mass_fraction": 0.1
+    }
+  ],
+  "geometry": {
+    "shape": "container",
+    "dimensions_m": [
+      0.075,
+      0.075,
+      0.27
+    ],
+    "hollow": true
+  },
+  "mass_kg": 0.35,
+  "center_of_mass_m": [
+    0,
+    0,
+    0.135
+  ],
+  "grasp": {
+    "graspable": true,
+    "preferred": "side grasp",
+    "max_grasp_width_m": 0.075
+  },
+  "behavior": {
+    "failure_mode": "ductile_dent",
+    "reversible": false,
+    "fragmenting": false,
+    "deformable": false,
+    "spillable_contents": false,
+    "state_transitions": [
+      {
+        "from": "intact",
+        "trigger": "hard impact",
+        "to": "dented",
+        "reversible": false
+      }
+    ]
+  },
+  "data_status": "range_estimate",
+  "notes": "Empty bottle. Empty elemental object."
+}
