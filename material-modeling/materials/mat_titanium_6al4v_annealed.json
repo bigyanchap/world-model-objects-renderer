@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_titanium_6al4v_annealed",
+  "name": "Titanium Ti-6Al-4V annealed",
+  "kind": "solid",
+  "category": "titanium_alloy",
+  "properties": {
+    "ductility_pct": {
+      "value": 14.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 75.0,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 36.0,
+      "unit": "HRC",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 950.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 880.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 114.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; product form dependent."
+}

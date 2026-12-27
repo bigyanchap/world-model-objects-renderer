@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_soap_bar",
+  "name": "Hand soap bar",
+  "kind": "solid",
+  "category": "household",
+  "properties": {},
+  "notes": "Everyday prior only; engineering numeric fields intentionally null."
+}

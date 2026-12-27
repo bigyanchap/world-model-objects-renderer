@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_carbon_fiber_tow",
+  "name": "Carbon fiber tow",
+  "kind": "solid",
+  "category": "composite",
+  "properties": {
+    "ductility_pct": {
+      "value": 1.5,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 3500.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 230.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Fiber prior, not a finished composite."
+}

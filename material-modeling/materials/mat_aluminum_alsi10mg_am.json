@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_aluminum_alsi10mg_am",
+  "name": "AlSi10Mg additively manufactured",
+  "kind": "solid",
+  "category": "aluminum_alloy",
+  "properties": {
+    "ductility_pct": {
+      "value": 6.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 110.0,
+      "unit": "HB",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 360.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 240.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 70.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Build direction and heat treatment dependent."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_gypsum_plaster",
+  "name": "Gypsum plaster",
+  "kind": "solid",
+  "category": "ceramic",
+  "properties": {
+    "ductility_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 1.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 2.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Moisture dependent."
+}

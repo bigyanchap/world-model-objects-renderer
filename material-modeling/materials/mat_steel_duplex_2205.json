@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_steel_duplex_2205",
+  "name": "Duplex stainless steel 2205",
+  "kind": "solid",
+  "category": "steel",
+  "properties": {
+    "ductility_pct": {
+      "value": 25.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 220.0,
+      "unit": "HB",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 655.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 450.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 200.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; condition dependent."
+}

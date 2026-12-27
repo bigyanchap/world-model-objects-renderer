@@ -5,6 +5,8 @@
 //! - Toughness always carries its mode; hardness always carries its scale.
 //! - Units are newtypes, so GPa and MPa cannot be mixed by accident.
 
+pub mod material_doc;
+
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, HashSet};
@@ -78,6 +80,8 @@ pub struct Hardness {
 pub enum DataStatus {
     VerifiedPrior,
     RangeEstimate,
+    /// Borrowed from a similar material or archetype. Approximate only.
+    ProxyEstimate,
     NullMissing,
 }
 
@@ -86,6 +90,7 @@ impl fmt::Display for DataStatus {
         f.write_str(match self {
             DataStatus::VerifiedPrior => "verified_prior",
             DataStatus::RangeEstimate => "range_estimate",
+            DataStatus::ProxyEstimate => "proxy_estimate",
             DataStatus::NullMissing => "null_missing",
         })
     }

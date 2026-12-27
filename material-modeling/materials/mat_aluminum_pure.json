@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_aluminum_pure",
+  "name": "Pure aluminum polycrystalline",
+  "kind": "solid",
+  "category": "aluminum_alloy",
+  "properties": {
+    "ductility_pct": {
+      "value": 40.0,
+      "unit": "%",
+      "status": "verified_prior"
+    },
+    "hardness": {
+      "value": 20.0,
+      "unit": "HB",
+      "status": "verified_prior"
+    },
+    "uts": {
+      "value": 70.0,
+      "unit": "MPa",
+      "status": "verified_prior"
+    },
+    "yield_strength": {
+      "value": 20.0,
+      "unit": "MPa",
+      "status": "verified_prior"
+    },
+    "youngs_modulus": {
+      "value": 69.0,
+      "unit": "GPa",
+      "status": "verified_prior"
+    }
+  },
+  "notes": "Canonical modulus prior; strength varies with purity and work hardening."
+}

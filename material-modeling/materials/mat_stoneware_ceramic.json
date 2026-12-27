@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_stoneware_ceramic",
+  "name": "Stoneware ceramic",
+  "kind": "solid",
+  "category": "ceramic",
+  "properties": {
+    "ductility_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 1.2,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 50.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Brittle material; flexural strength is not entered as UTS."
+}

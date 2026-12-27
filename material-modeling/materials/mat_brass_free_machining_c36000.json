@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_brass_free_machining_c36000",
+  "name": "Free-machining brass C36000",
+  "kind": "solid",
+  "category": "copper_alloy",
+  "properties": {
+    "ductility_pct": {
+      "value": 25.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 80.0,
+      "unit": "HB",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 338.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 124.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 97.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; temper dependent."
+}

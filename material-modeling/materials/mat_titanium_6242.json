@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_titanium_6242",
+  "name": "Titanium Ti-6Al-2Sn-4Zr-2Mo",
+  "kind": "solid",
+  "category": "titanium_alloy",
+  "properties": {
+    "ductility_pct": {
+      "value": 12.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 36.0,
+      "unit": "HRC",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 990.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 860.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 114.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; product form dependent."
+}

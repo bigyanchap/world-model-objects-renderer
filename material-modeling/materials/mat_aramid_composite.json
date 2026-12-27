@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_aramid_composite",
+  "name": "Aramid fiber composite along fibers",
+  "kind": "solid",
+  "category": "composite",
+  "properties": {
+    "ductility_pct": {
+      "value": 2.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 1200.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 70.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Layup dependent; weak in compression."
+}

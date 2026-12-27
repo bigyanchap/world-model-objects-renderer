@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_eps_foam",
+  "name": "Expanded polystyrene foam EPS",
+  "kind": "solid",
+  "category": "polymer",
+  "properties": {
+    "youngs_modulus": {
+      "value": 0.005,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Density dependent; compressive data not entered as tensile yield."
+}

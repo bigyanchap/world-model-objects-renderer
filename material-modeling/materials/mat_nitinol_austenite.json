@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_nitinol_austenite",
+  "name": "Nitinol nickel-titanium austenite",
+  "kind": "solid",
+  "category": "titanium_alloy",
+  "properties": {
+    "ductility_pct": {
+      "value": 15.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 300.0,
+      "unit": "HV",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 900.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 400.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 75.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Yield is a transformation plateau, not ordinary plastic yield."
+}

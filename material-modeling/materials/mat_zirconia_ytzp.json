@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_zirconia_ytzp",
+  "name": "Zirconia Y-TZP ceramic",
+  "kind": "solid",
+  "category": "ceramic",
+  "properties": {
+    "ductility_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 6.0,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 1200.0,
+      "unit": "HV",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 210.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Brittle material; flexural strength is not entered as UTS."
+}

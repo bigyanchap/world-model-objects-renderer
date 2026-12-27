@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_cooked_rice",
+  "name": "Cooked rice",
+  "kind": "granular",
+  "category": "food",
+  "properties": {},
+  "notes": "Everyday prior only; engineering numeric fields intentionally null."
+}

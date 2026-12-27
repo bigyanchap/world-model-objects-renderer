@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_magnesia_ceramic",
+  "name": "Magnesia ceramic",
+  "kind": "solid",
+  "category": "ceramic",
+  "properties": {
+    "ductility_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 2.0,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 900.0,
+      "unit": "HV",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 300.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Brittle material; flexural strength is not entered as UTS."
+}

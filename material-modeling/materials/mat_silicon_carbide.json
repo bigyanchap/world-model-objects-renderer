@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_silicon_carbide",
+  "name": "Silicon carbide ceramic",
+  "kind": "solid",
+  "category": "ceramic",
+  "properties": {
+    "ductility_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 3.5,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 2500.0,
+      "unit": "HV",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 410.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Brittle material; flexural strength is not entered as UTS."
+}

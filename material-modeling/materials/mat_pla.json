@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_pla",
+  "name": "PLA polylactic acid",
+  "kind": "solid",
+  "category": "polymer",
+  "properties": {
+    "ductility_pct": {
+      "value": 5.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 80.0,
+      "unit": "Shore_D",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 65.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 60.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 3.5,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Printed parts are direction and infill dependent."
+}

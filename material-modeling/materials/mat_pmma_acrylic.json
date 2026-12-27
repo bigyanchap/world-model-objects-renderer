@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_pmma_acrylic",
+  "name": "PMMA acrylic",
+  "kind": "solid",
+  "category": "polymer",
+  "properties": {
+    "ductility_pct": {
+      "value": 4.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 1.0,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 90.0,
+      "unit": "Shore_D",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 75.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 70.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 3.2,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; grade, moisture, strain rate and temperature dependent."
+}

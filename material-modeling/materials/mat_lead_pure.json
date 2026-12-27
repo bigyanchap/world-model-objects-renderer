@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_lead_pure",
+  "name": "Pure lead",
+  "kind": "solid",
+  "category": "other_metal",
+  "properties": {
+    "ductility_pct": {
+      "value": 50.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 5.0,
+      "unit": "HB",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 18.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 12.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 16.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Creep occurs near room temperature; toxic."
+}

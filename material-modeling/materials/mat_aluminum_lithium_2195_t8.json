@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_aluminum_lithium_2195_t8",
+  "name": "Aluminum-lithium 2195-T8",
+  "kind": "solid",
+  "category": "aluminum_alloy",
+  "properties": {
+    "ductility_pct": {
+      "value": 8.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 160.0,
+      "unit": "HB",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 600.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 560.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 76.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Direction dependent."
+}

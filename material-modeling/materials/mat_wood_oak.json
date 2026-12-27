@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_wood_oak",
+  "name": "Oak wood along grain",
+  "kind": "solid",
+  "category": "wood",
+  "properties": {
+    "uts": {
+      "value": 100.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 12.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Along-grain or principal-direction prior; moisture dependent."
+}

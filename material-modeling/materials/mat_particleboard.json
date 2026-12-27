@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_particleboard",
+  "name": "Particleboard",
+  "kind": "solid",
+  "category": "composite",
+  "properties": {
+    "uts": {
+      "value": 15.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 2.5,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Moisture dependent."
+}

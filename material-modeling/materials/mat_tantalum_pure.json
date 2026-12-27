@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_tantalum_pure",
+  "name": "Pure tantalum annealed",
+  "kind": "solid",
+  "category": "other_metal",
+  "properties": {
+    "ductility_pct": {
+      "value": 40.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 90.0,
+      "unit": "HV",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 205.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 140.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 186.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; condition dependent."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_nylon_66_dry",
+  "name": "Nylon 6/6 dry as molded",
+  "kind": "solid",
+  "category": "polymer",
+  "properties": {
+    "ductility_pct": {
+      "value": 50.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 82.0,
+      "unit": "Shore_D",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 85.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 80.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 3.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Moisture strongly lowers stiffness and strength."
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_nitrile_rubber_nbr_70a",
+  "name": "Nitrile rubber NBR Shore A 70",
+  "kind": "elastomer",
+  "category": "elastomer",
+  "properties": {
+    "ductility_pct": {
+      "value": 400.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 70.0,
+      "unit": "Shore_A",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 15.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 0.02,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Modulus is a small-strain prior."
+}

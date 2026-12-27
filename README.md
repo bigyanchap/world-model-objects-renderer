@@ -13,7 +13,7 @@ That work lives in [`material-modeling/`](material-modeling/):
 
 - `material-modeling/crates/wmo-core`: material types and catalog validation
 - `material-modeling/crates/wmo-cli`: catalog validator and sample generator
-- `material-modeling/data/materials_seed_catalog.csv`: 200-material seed catalog
+- `material-modeling/materials/`: 200 JSON material documents, source of truth
 - `material-modeling/schemas/wmo_object.schema.json`: schema for `.wmo.json`
   files that reference a material by `material_id`
 - `material-modeling/examples/object.wmo.json`: sample reference only,

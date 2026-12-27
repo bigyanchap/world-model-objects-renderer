@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_alumina_995",
+  "name": "Alumina 99.5 percent ceramic",
+  "kind": "solid",
+  "category": "ceramic",
+  "properties": {
+    "ductility_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 3.5,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 1800.0,
+      "unit": "HV",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 380.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Brittle material; flexural strength is not entered as UTS."
+}

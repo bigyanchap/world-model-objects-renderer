@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_wood_pine",
+  "name": "Pine wood along grain",
+  "kind": "solid",
+  "category": "wood",
+  "properties": {
+    "uts": {
+      "value": 80.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 10.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Along-grain or principal-direction prior; moisture dependent."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_steel_tool_o1_hardened",
+  "name": "Tool steel O1 hardened",
+  "kind": "solid",
+  "category": "steel",
+  "properties": {
+    "hardness": {
+      "value": 60.0,
+      "unit": "HRC",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 210.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Tensile yield/UTS not entered; condition dependent."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_niobium_pure",
+  "name": "Pure niobium annealed",
+  "kind": "solid",
+  "category": "other_metal",
+  "properties": {
+    "ductility_pct": {
+      "value": 30.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 70.0,
+      "unit": "HV",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 195.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 105.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 105.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; condition dependent."
+}

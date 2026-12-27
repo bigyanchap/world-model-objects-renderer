@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_aluminum_2024_t3",
+  "name": "Aluminum 2024-T3",
+  "kind": "solid",
+  "category": "aluminum_alloy",
+  "properties": {
+    "ductility_pct": {
+      "value": 18.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 26.0,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 120.0,
+      "unit": "HB",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 470.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 345.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 73.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; temper dependent."
+}

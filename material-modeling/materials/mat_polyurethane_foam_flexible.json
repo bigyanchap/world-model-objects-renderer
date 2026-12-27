@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_polyurethane_foam_flexible",
+  "name": "Flexible polyurethane foam",
+  "kind": "solid",
+  "category": "polymer",
+  "properties": {
+    "youngs_modulus": {
+      "value": 0.001,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Density dependent; tensile values not entered."
+}

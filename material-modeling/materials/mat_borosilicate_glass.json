@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_borosilicate_glass",
+  "name": "Borosilicate glass",
+  "kind": "solid",
+  "category": "glass",
+  "properties": {
+    "ductility_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 0.8,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 600.0,
+      "unit": "HV",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 64.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Tensile strength is flaw dependent and not entered."
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_milk",
+  "name": "Milk",
+  "kind": "fluid",
+  "category": "food",
+  "properties": {},
+  "notes": "Everyday prior only; engineering numeric fields intentionally null."
+}

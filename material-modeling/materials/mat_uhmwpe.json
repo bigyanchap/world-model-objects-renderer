@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_uhmwpe",
+  "name": "UHMWPE",
+  "kind": "solid",
+  "category": "polymer",
+  "properties": {
+    "ductility_pct": {
+      "value": 350.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 65.0,
+      "unit": "Shore_D",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 40.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 22.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 0.8,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; grade, moisture, strain rate and temperature dependent."
+}

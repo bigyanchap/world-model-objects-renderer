@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_seawater",
+  "name": "Seawater",
+  "kind": "fluid",
+  "category": "fluid",
+  "properties": {},
+  "notes": "Everyday prior only; engineering numeric fields intentionally null."
+}

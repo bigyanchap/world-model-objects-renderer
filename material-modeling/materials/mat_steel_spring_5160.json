@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_steel_spring_5160",
+  "name": "Spring steel AISI 5160 quenched and tempered",
+  "kind": "solid",
+  "category": "steel",
+  "properties": {
+    "ductility_pct": {
+      "value": 8.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 45.0,
+      "unit": "HRC",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 1450.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 1200.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 205.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; condition dependent."
+}

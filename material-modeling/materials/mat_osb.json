@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_osb",
+  "name": "Oriented strand board OSB",
+  "kind": "solid",
+  "category": "composite",
+  "properties": {
+    "uts": {
+      "value": 25.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 5.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Direction dependent."
+}

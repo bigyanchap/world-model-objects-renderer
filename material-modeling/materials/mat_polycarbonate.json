@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_polycarbonate",
+  "name": "Polycarbonate PC",
+  "kind": "solid",
+  "category": "polymer",
+  "properties": {
+    "ductility_pct": {
+      "value": 110.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 2.2,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "hardness": {
+      "value": 80.0,
+      "unit": "Shore_D",
+      "status": "range_estimate"
+    },
+    "uts": {
+      "value": 66.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "yield_strength": {
+      "value": 62.0,
+      "unit": "MPa",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 2.4,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Typical room-temperature prior; grade, moisture, strain rate and temperature dependent."
+}

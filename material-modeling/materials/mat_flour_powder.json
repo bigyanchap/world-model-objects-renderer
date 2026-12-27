@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_flour_powder",
+  "name": "Wheat flour powder",
+  "kind": "powder",
+  "category": "food",
+  "properties": {},
+  "notes": "Everyday prior only; engineering numeric fields intentionally null."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1.0",
+  "material_id": "mat_terracotta",
+  "name": "Terracotta earthenware",
+  "kind": "solid",
+  "category": "ceramic",
+  "properties": {
+    "ductility_pct": {
+      "value": 0.0,
+      "unit": "%",
+      "status": "range_estimate"
+    },
+    "fracture_toughness_kic": {
+      "value": 0.6,
+      "unit": "MPa*m^0.5",
+      "status": "range_estimate"
+    },
+    "youngs_modulus": {
+      "value": 15.0,
+      "unit": "GPa",
+      "status": "range_estimate"
+    }
+  },
+  "notes": "Porosity dependent."
+}
