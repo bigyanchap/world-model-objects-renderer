@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perfect Glass — World Model Objects Renderer</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#0f172a;overflow:hidden;background:#eef4f8}
+#app{display:grid;grid-template-columns:1fr 340px;height:100vh}
+#stage{position:relative;min-width:0}
+#gl{position:absolute;inset:0}
+.badge{position:absolute;left:18px;top:16px;background:rgba(255,255,255,.82);backdrop-filter:blur(8px);
+border:1px solid #dbe4ef;border-radius:14px;padding:12px 16px;box-shadow:0 10px 30px rgba(15,23,42,.08)}
+.badge h1{font-size:19px;margin:0}.badge p{margin:3px 0 0;color:#64748b;font-size:12.5px}
+aside{background:#fff;border-left:1px solid #dbe4ef;padding:18px;overflow:auto}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#64748b;margin:20px 0 8px}
+h2:first-child{margin-top:0}
+button{border:1px solid #cbd5e1;background:#fff;border-radius:10px;padding:10px 14px;font-weight:650;cursor:pointer;font-size:14px}
+button.primary{background:#2563eb;border-color:#2563eb;color:#fff;width:100%;padding:14px;font-size:16px}
+button:hover{filter:brightness(.97)}
+.row{display:flex;gap:8px}.row button{flex:1}
+input[type=range]{width:100%}
+.read{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:13.5px}
+.read b{font-variant-numeric:tabular-nums}
+.bar{height:10px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin:4px 0 10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#38bdf8,#2563eb);border-radius:99px;transition:width .12s}
+.spec{font-size:12.5px;line-height:1.65;color:#334155;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:12px}
+.spec b{color:#0f172a}
+.note{font-size:12.5px;color:#64748b;line-height:1.55}
+@media(max-width:820px){#app{grid-template-columns:1fr;grid-template-rows:1fr auto}aside{border-left:0;border-top:1px solid #dbe4ef;max-height:46vh}}
+</style></head><body>
+<div id="app">
+ <section id="stage">
+  <div class="badge"><h1>Perfect Glass Lab</h1>
+  <p>One glass of water. One empty glass. Pour, and watch the physics.</p></div>
+ </section>
+ <aside>
+  <h2>Pour</h2>
+  <button id="pourBtn" class="primary">&#9654; Pour water into the empty glass</button>
+  <div class="row" style="margin-top:8px">
+   <button id="resetBtn">Reset water</button>
+   <button id="slowBtn">Slow motion: off</button>
+  </div>
+  <h2>Manual tilt</h2>
+  <input id="tilt" type="range" min="0" max="130" value="0">
+  <div class="read"><span>Tilt angle</span><b id="tiltVal">0&deg;</b></div>
+  <p class="note">Drag the full glass with the mouse to move it. Right-drag to orbit the camera. Scroll to zoom.</p>
+  <h2>Live physics</h2>
+  <div class="read">
+   <span>Water in source glass</span><b id="v1">240 ml</b>
+   <span>Water in target glass</span><b id="v2">0 ml</b>
+   <span>Spilled</span><b id="spill">0 ml</b>
+   <span>Flow rate</span><b id="flow">0 ml/s</b>
+   <span>Total conserved</span><b id="total">240 ml</b>
+  </div>
+  <div style="margin-top:12px;font-size:12.5px">Source<div class="bar"><i id="bar1" style="width:80%"></i></div>
+  Target<div class="bar"><i id="bar2" style="width:0%"></i></div></div>
+  <h2>Material: soda-lime glass</h2>
+  <div class="spec">
+   Density <b>2500 kg/m&sup3;</b><br>
+   Refractive index <b>1.52</b><br>
+   Wall thickness <b>3 mm</b>, base <b>8 mm</b><br>
+   Young modulus <b>70 GPa</b><br>
+   Failure <b>brittle shatter, irreversible</b>
+  </div>
+  <h2>Material: water at 20&deg;C</h2>
+  <div class="spec">
+   Density <b>998 kg/m&sup3;</b><br>
+   Dynamic viscosity <b>1.002 mPa&middot;s</b><br>
+   Surface tension <b>72.8 mN/m</b><br>
+   Refractive index <b>1.333</b><br>
+   Behaviour <b>free surface stays level under gravity</b>
+  </div>
+  <h2>Object: tumbler</h2>
+  <div class="spec">
+   Height <b>150 mm</b>, rim <b>84 mm</b>, base <b>72 mm</b><br>
+   Capacity <b>300 ml</b><br>
+   Empty mass <b>220 g</b>
+  </div>
+  <p class="note">Perfection first: two objects, two materials, one physical act.
+  Once this is right, the same principle replicates to every other object.</p>
+ </aside>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+
+const $=id=>document.getElementById(id);
+const stage=$('stage');
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.domElement.id='gl';
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
+stage.appendChild(renderer.domElement);
+const scene=new THREE.Scene();
+scene.background=new THREE.Color(0xe8f0f6);
+scene.fog=new THREE.Fog(0xe8f0f6,14,30);
+const camera=new THREE.PerspectiveCamera(38,1,.1,100);
+camera.position.set(3.4,2.5,5.2);
+const controls=new OrbitControls(camera,renderer.domElement);
+controls.target.set(0,.72,0);controls.enableDamping=true;
+controls.maxPolarAngle=Math.PI*.52;controls.minDistance=2.2;controls.maxDistance=11;
+
+const sun=new THREE.DirectionalLight(0xffffff,3.2);
+sun.position.set(3.5,6,2.5);sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048);
+sun.shadow.camera.left=-4;sun.shadow.camera.right=4;
+sun.shadow.camera.top=4;sun.shadow.camera.bottom=-4;
+sun.shadow.bias=-0.0004;
+scene.add(sun);
+scene.add(new THREE.HemisphereLight(0xffffff,0xb9c8d8,.55));
+
+/* Table: oak, exact warm color, procedural grain */
+function woodTexture(){const c=document.createElement('canvas');c.width=c.height=1024;
+ const x=c.getContext('2d');x.fillStyle='#a9743f';x.fillRect(0,0,1024,1024);
+ for(let i=0;i<220;i++){x.strokeStyle=`rgba(${70+Math.random()*60|0},${40+Math.random()*35|0},18,${.12+Math.random()*.25})`;
+  x.lineWidth=1+Math.random()*3;x.beginPath();const y=Math.random()*1024;x.moveTo(0,y);
+  x.bezierCurveTo(300,y+(Math.random()-.5)*26,700,y+(Math.random()-.5)*26,1024,y+(Math.random()-.5)*14);x.stroke()}
+ for(let y=0;y<1024;y+=256){x.fillStyle='rgba(60,35,15,.45)';x.fillRect(0,y,1024,3)}
+ const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(2,2);
+ t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t}
+const table=new THREE.Mesh(new THREE.BoxGeometry(9,.22,6),
+ new THREE.MeshStandardMaterial({map:woodTexture(),roughness:.62,metalness:0}));
+table.position.y=-.11;table.receiveShadow=true;scene.add(table);
+const backdrop=new THREE.Mesh(new THREE.PlaneGeometry(30,14),
+ new THREE.MeshStandardMaterial({color:0xdfeaf3,roughness:1}));
+backdrop.position.set(0,4,-4.2);backdrop.receiveShadow=true;scene.add(backdrop);
+
+/* Tumbler geometry: real profile, outer wall, rim, inner wall, thick base.
+   Units: 1 = 100 mm. Height 1.5, rim radius .42, base radius .36, wall .03. */
+const H=1.5,R_TOP=.42,R_BASE=.36,WALL=.03,BASE=.08,CAP=300;
+const glassMat=new THREE.MeshPhysicalMaterial({
+ color:0xeaf6fc,metalness:0,roughness:.03,ior:1.52,
+ transparent:true,opacity:.2,depthWrite:false,clearcoat:1,clearcoatRoughness:.04,
+ envMapIntensity:1.5,specularIntensity:1.1,side:THREE.DoubleSide});
+function tumblerMesh(){
+ const pts=[];
+ pts.push(new THREE.Vector2(0,0));
+ pts.push(new THREE.Vector2(R_BASE-.04,0));
+ pts.push(new THREE.Vector2(R_BASE,.035));
+ pts.push(new THREE.Vector2(R_TOP,H-.02));
+ pts.push(new THREE.Vector2(R_TOP,H));
+ pts.push(new THREE.Vector2(R_TOP-WALL,H));
+ pts.push(new THREE.Vector2(R_BASE-WALL+.01,BASE));
+ pts.push(new THREE.Vector2(0,BASE));
+ const m=new THREE.Mesh(new THREE.LatheGeometry(pts,96),glassMat);
+ m.castShadow=true;m.receiveShadow=false;return m}
+/* Water body: tapered volume with a level free surface and meniscus rim */
+const waterMat=new THREE.MeshPhysicalMaterial({
+ color:0x8fd0f2,metalness:0,roughness:.02,ior:1.333,
+ transparent:true,opacity:.58,depthWrite:false,envMapIntensity:1.25,
+ attenuationColor:new THREE.Color(0x9fd4ef),attenuationDistance:1.6});
+const surfaceMat=new THREE.MeshPhysicalMaterial({
+ color:0xd8f1fc,metalness:0,roughness:.01,ior:1.333,
+ transparent:true,opacity:.8,depthWrite:false,envMapIntensity:1.8,clearcoat:1});
+function radiusAt(y){const t=THREE.MathUtils.clamp((y-BASE)/(H-BASE),0,1);
+ return (R_BASE-WALL+.01)+t*((R_TOP-WALL)-(R_BASE-WALL+.01))}
+function makeWater(){
+ const grp=new THREE.Group();
+ const body=new THREE.Mesh(new THREE.CylinderGeometry(1,1,1,72,1,false),waterMat);
+ body.castShadow=false;body.receiveShadow=false;grp.add(body);
+ const surf=new THREE.Mesh(new THREE.CircleGeometry(1,72),surfaceMat);
+ surf.rotation.x=-Math.PI/2;grp.add(surf);
+ const meniscus=new THREE.Mesh(new THREE.TorusGeometry(1,.012,10,72),surfaceMat);
+ meniscus.rotation.x=Math.PI/2;grp.add(meniscus);
+ return{grp,body,surf,meniscus}}
+function setWater(w,volumeMl,wobble){
+ if(Math.abs((w.lastVol??-999)-volumeMl)<.15&&w.levelCache)return w.levelCache;
+ w.lastVol=volumeMl;
+ const frac=THREE.MathUtils.clamp(volumeMl/CAP,0,1);
+ const level=BASE+frac*(H-BASE-.06);
+ const rTop=radiusAt(level)-.004,rBot=radiusAt(BASE)-.004;
+ const h=Math.max(.001,level-BASE);
+ w.body.scale.set(1,h,1);
+ w.body.geometry.dispose();
+ w.body.geometry=new THREE.CylinderGeometry(rTop,rBot,1,72,1,false);
+ w.body.position.y=BASE+h/2;
+ w.surf.scale.set(rTop,rTop,1);
+ w.surf.position.y=level+Math.sin(wobble)*.004;
+ w.surf.rotation.z=Math.sin(wobble*1.7)*.012;
+ w.meniscus.scale.set(rTop,rTop,1);
+ w.meniscus.position.y=level;
+ w.grp.visible=volumeMl>.4;
+ w.levelCache=level;return level}
+
+function makeGlass(x){
+ const grp=new THREE.Group();grp.position.set(x,0,0);
+ grp.add(tumblerMesh());
+ const water=makeWater();grp.add(water.grp);
+ scene.add(grp);
+ return{grp,water,volume:0,level:BASE,x}}
+const source=makeGlass(-1.05);source.volume=240;
+const target=makeGlass(1.05);target.volume=0;
+let spilled=0,flow=0,tiltDeg=0,slow=false,wobble=0;
+let pourPhase='idle',phaseT=0;
+const home={x:-1.05,y:0};
+
+/* Stream: smooth tube along the ballistic arc, plus droplet particles */
+const streamMat=new THREE.MeshPhysicalMaterial({color:0xcdeefb,roughness:.01,
+ ior:1.333,transparent:true,opacity:.78,depthWrite:false,envMapIntensity:1.7});
+let streamMesh=null;
+const MAXP=900;
+const pGeo=new THREE.BufferGeometry();
+const pPos=new Float32Array(MAXP*3);pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));
+const points=new THREE.Points(pGeo,new THREE.PointsMaterial({color:0xbfe6fa,size:.028,
+ transparent:true,opacity:.85,depthWrite:false}));
+points.frustumCulled=false;scene.add(points);
+const particles=[];
+function spawnParticle(origin,vel,spread){
+ if(particles.length>=MAXP)return;
+ particles.push({p:origin.clone(),v:new THREE.Vector3(
+  vel.x+(Math.random()-.5)*spread,vel.y+(Math.random()-.5)*spread*.4,vel.z+(Math.random()-.5)*spread),
+  life:0})}
+const ripples=[];
+function ripple(x,y,z){
+ const m=new THREE.Mesh(new THREE.RingGeometry(.03,.045,48),
+  new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.65,side:THREE.DoubleSide,depthWrite:false}));
+ m.rotation.x=-Math.PI/2;m.position.set(x,y+.006,z);scene.add(m);
+ ripples.push({m,t:0})}
+const spillPuddle=new THREE.Mesh(new THREE.CircleGeometry(1,56),
+ new THREE.MeshPhysicalMaterial({color:0xbfe4f7,roughness:.02,transparent:true,opacity:.6,depthWrite:false,ior:1.333}));
+spillPuddle.rotation.x=-Math.PI/2;spillPuddle.position.y=.004;spillPuddle.visible=false;
+scene.add(spillPuddle);
+
+function lipWorld(){
+ const local=new THREE.Vector3(R_TOP-.01,H,0);
+ return source.grp.localToWorld(local.clone())}
+function spillThresholdDeg(){
+ /* Water reaches the lip when tilt passes atan of headroom over diameter. */
+ const frac=source.volume/CAP;
+ const headroom=(1-frac)*(H-BASE);
+ return THREE.MathUtils.radToDeg(Math.atan2(headroom,2*(R_TOP-WALL)))+4}
+
+function updatePhysics(dt){
+ wobble+=dt*(flow>1?9:2.2);
+ const threshold=spillThresholdDeg();
+ const over=Math.max(0,tiltDeg-threshold);
+ /* Flow grows with tilt past threshold and with remaining head of water. */
+ flow=source.volume>0?Math.min(95,over*2.6*Math.sqrt(Math.max(source.volume,0)/240+0.08)):0;
+ if(flow>0&&dt>0){
+  const moved=Math.min(source.volume,flow*dt);
+  source.volume-=moved;
+  const lip=lipWorld();
+  const aimX=target.grp.position.x,aimZ=target.grp.position.z;
+  const dx=aimX-lip.x,dz=aimZ-lip.z;
+  const dist=Math.hypot(dx,dz);
+  const inTarget=dist<R_TOP-.05&&lip.y>target.level;
+  if(inTarget){target.volume=Math.min(CAP,target.volume+moved);
+   if(Math.random()<dt*7)ripple(aimX+(Math.random()-.5)*.2,target.level,aimZ+(Math.random()-.5)*.2)}
+  else{spilled+=moved;
+   spillPuddle.visible=spilled>.5;
+   const r=Math.min(1.1,.12+Math.sqrt(spilled)*.055);
+   spillPuddle.scale.set(r,r,1);
+   spillPuddle.position.x=lip.x+dx*.35;spillPuddle.position.z=lip.z+dz*.35}
+  /* Stream arc from lip to landing point */
+  const land=inTarget?new THREE.Vector3(aimX,target.level+.02,aimZ)
+                     :new THREE.Vector3(lip.x+dx*.35,.02,lip.z+dz*.35);
+  const dir=new THREE.Vector3(Math.cos(THREE.MathUtils.degToRad(tiltDeg-90))*.55,-.25,0);
+  const curve=new THREE.CubicBezierCurve3(
+   lip.clone(),
+   lip.clone().add(new THREE.Vector3(.34,-.06,0)),
+   land.clone().add(new THREE.Vector3(-.08,.55,0)),
+   land.clone());
+  const radius=.012+Math.min(.03,flow*.00042);
+  if(streamMesh){scene.remove(streamMesh);streamMesh.geometry.dispose()}
+  streamMesh=new THREE.Mesh(new THREE.TubeGeometry(curve,36,radius,10,false),streamMat);
+  scene.add(streamMesh);
+  const spawnN=Math.round(flow*dt*2.2);
+  for(let i=0;i<spawnN;i++){
+   const t=Math.random()*.25;
+   spawnParticle(curve.getPoint(t),curve.getTangent(t).multiplyScalar(2.6),.12)}
+  for(let i=0;i<Math.round(dt*26);i++)
+   spawnParticle(land.clone(),new THREE.Vector3((Math.random()-.5)*.8,.7+Math.random()*.8,(Math.random()-.5)*.8),.25);
+ }else if(streamMesh){scene.remove(streamMesh);streamMesh.geometry.dispose();streamMesh=null}
+ /* Droplets under gravity */
+ for(let i=particles.length-1;i>=0;i--){const q=particles[i];q.life+=dt;
+  q.v.y-=9.81*.55*dt;q.p.addScaledVector(q.v,dt);
+  const floorY=(Math.hypot(q.p.x-target.grp.position.x,q.p.z-target.grp.position.z)<R_TOP)
+   ?target.level:.01;
+  if(q.p.y<floorY||q.life>2.2)particles.splice(i,1)}
+ for(let i=0;i<MAXP;i++){const q=particles[i];
+  pPos[i*3]=q?q.p.x:0;pPos[i*3+1]=q?q.p.y:-10;pPos[i*3+2]=q?q.p.z:0}
+ pGeo.attributes.position.needsUpdate=true;
+ for(let i=ripples.length-1;i>=0;i--){const r=ripples[i];r.t+=dt;
+  const s=1+r.t*5.2;r.m.scale.set(s,s,1);
+  r.m.material.opacity=Math.max(0,.65-r.t*1.5);
+  if(r.t>.5){scene.remove(r.m);ripples.splice(i,1)}}
+ source.level=setWater(source.water,source.volume,wobble);
+ /* Free surface stays level: counter-rotate the surface against glass tilt. */
+ source.water.surf.rotation.x=-Math.PI/2;
+ target.level=setWater(target.water,target.volume,wobble*1.3);
+ $('v1').textContent=source.volume.toFixed(0)+' ml';
+ $('v2').textContent=target.volume.toFixed(0)+' ml';
+ $('spill').textContent=spilled.toFixed(0)+' ml';
+ $('flow').textContent=flow.toFixed(0)+' ml/s';
+ $('total').textContent=(source.volume+target.volume+spilled).toFixed(0)+' ml';
+ $('bar1').style.width=(source.volume/CAP*100)+'%';
+ $('bar2').style.width=(target.volume/CAP*100)+'%';
+ $('tiltVal').textContent=tiltDeg.toFixed(0)+'°';
+}
+
+/* Pour choreography: lift, move over target, tilt, hold, return. */
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+function updatePour(dt){
+ if(pourPhase==='idle')return;
+ phaseT+=dt;
+ const g=source.grp;
+ if(pourPhase==='lift'){const t=Math.min(1,phaseT/1.15),e=ease(t);
+  g.position.x=home.x+(target.grp.position.x-.62-home.x)*e;
+  g.position.y=Math.sin(e*Math.PI)*.55+e*1.28;
+  if(t>=1){pourPhase='tilt';phaseT=0}}
+ else if(pourPhase==='tilt'){const t=Math.min(1,phaseT/1.25),e=ease(t);
+  tiltDeg=112*e;g.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);
+  $('tilt').value=tiltDeg;
+  if(t>=1){pourPhase='hold';phaseT=0}}
+ else if(pourPhase==='hold'){
+  if(source.volume<=1.5||phaseT>7){pourPhase='untilt';phaseT=0}}
+ else if(pourPhase==='untilt'){const t=Math.min(1,phaseT/1.1),e=ease(t);
+  tiltDeg=112*(1-e);g.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);
+  $('tilt').value=tiltDeg;
+  if(t>=1){pourPhase='return';phaseT=0}}
+ else if(pourPhase==='return'){const t=Math.min(1,phaseT/1.15),e=ease(t);
+  g.position.x=(target.grp.position.x-.62)+(home.x-(target.grp.position.x-.62))*e;
+  g.position.y=1.28*(1-e)+Math.sin(e*Math.PI)*.3;
+  if(t>=1){g.position.set(home.x,0,0);pourPhase='idle';phaseT=0;
+   $('pourBtn').disabled=false}}
+}
+$('pourBtn').onclick=()=>{
+ if(pourPhase!=='idle')return;
+ if(source.volume<2){alert('The source glass is empty. Press Reset water.');return}
+ pourPhase='lift';phaseT=0;$('pourBtn').disabled=true};
+$('resetBtn').onclick=()=>{
+ source.volume=240;target.volume=0;spilled=0;tiltDeg=0;flow=0;
+ source.grp.position.set(home.x,0,0);source.grp.rotation.z=0;
+ $('tilt').value=0;pourPhase='idle';$('pourBtn').disabled=false;
+ spillPuddle.visible=false;particles.length=0};
+$('slowBtn').onclick=e=>{slow=!slow;
+ e.target.textContent='Slow motion: '+(slow?'on':'off')};
+$('tilt').addEventListener('input',e=>{
+ if(pourPhase!=='idle')return;
+ tiltDeg=+e.target.value;
+ source.grp.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);
+ if(tiltDeg>0&&source.grp.position.y<.9)source.grp.position.y=.9;
+ if(tiltDeg===0)source.grp.position.y=0});
+
+/* Drag the source glass on the table plane */
+const ray=new THREE.Raycaster(),pointer=new THREE.Vector2();
+const dragPlane=new THREE.Plane(new THREE.Vector3(0,1,0),-1.0);
+let dragging=false;
+renderer.domElement.addEventListener('pointerdown',ev=>{
+ const r=renderer.domElement.getBoundingClientRect();
+ pointer.x=((ev.clientX-r.left)/r.width)*2-1;
+ pointer.y=-((ev.clientY-r.top)/r.height)*2+1;
+ ray.setFromCamera(pointer,camera);
+ if(ray.intersectObject(source.grp,true).length&&pourPhase==='idle'){
+  dragging=true;controls.enabled=false;
+  renderer.domElement.setPointerCapture(ev.pointerId)}});
+renderer.domElement.addEventListener('pointermove',ev=>{
+ if(!dragging)return;
+ const r=renderer.domElement.getBoundingClientRect();
+ pointer.x=((ev.clientX-r.left)/r.width)*2-1;
+ pointer.y=-((ev.clientY-r.top)/r.height)*2+1;
+ ray.setFromCamera(pointer,camera);
+ const hit=new THREE.Vector3();
+ if(ray.ray.intersectPlane(dragPlane,hit)){
+  source.grp.position.x=THREE.MathUtils.clamp(hit.x,-2.4,2.4);
+  source.grp.position.z=THREE.MathUtils.clamp(hit.z,-1.4,1.4);
+  if(tiltDeg===0)source.grp.position.y=.55}});
+addEventListener('pointerup',()=>{
+ if(dragging){dragging=false;controls.enabled=true;
+  if(tiltDeg===0){source.grp.position.y=0;home.x=source.grp.position.x}}});
+
+function resize(){const r=stage.getBoundingClientRect();
+ renderer.setSize(r.width,r.height);
+ renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));
+ camera.aspect=r.width/r.height;camera.updateProjectionMatrix()}
+addEventListener('resize',resize);resize();
+let last=performance.now();
+function loop(now){
+ const raw=Math.min(.033,(now-last)/1000);last=now;
+ const dt=raw*(slow?.22:1);
+ updatePour(dt);updatePhysics(dt);
+ controls.update();renderer.render(scene,camera);
+ requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+if(new URLSearchParams(location.search).get('demo')==='1'){
+ setTimeout(()=>$('pourBtn').click(),450)}
+</script>
+</body></html>
