@@ -257,7 +257,7 @@ function updatePhysics(dt){
   const dir=new THREE.Vector3(Math.cos(THREE.MathUtils.degToRad(tiltDeg-90))*.55,-.25,0);
   const curve=new THREE.CubicBezierCurve3(
    lip.clone(),
-   lip.clone().add(new THREE.Vector3(.34,-.06,0)),
+   lip.clone().add(new THREE.Vector3(.1,-.08,0)),
    land.clone().add(new THREE.Vector3(-.08,.55,0)),
    land.clone());
   const radius=.012+Math.min(.03,flow*.00042);
@@ -300,27 +300,46 @@ function updatePhysics(dt){
 
 /* Pour choreography: lift, move over target, tilt, hold, return. */
 function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+function anchorLip(e){
+ /* Rotate around the lip: the lip travels from staging to just over the
+    target center and stays there, so the stream falls into the glass. */
+ const g=source.grp,th=THREE.MathUtils.degToRad(tiltDeg);
+ const stageLip={x:target.grp.position.x-1.55+(R_TOP-.01),y:1.85+H};
+ const pourLip={x:target.grp.position.x-.04,y:H+.3};
+ const lipX=stageLip.x+(pourLip.x-stageLip.x)*e;
+ const lipY=stageLip.y+(pourLip.y-stageLip.y)*e;
+ const lx=R_TOP-.01,ly=H;
+ g.position.x=lipX-(lx*Math.cos(th)+ly*Math.sin(th));
+ g.position.y=lipY-(-lx*Math.sin(th)+ly*Math.cos(th))}
 function updatePour(dt){
  if(pourPhase==='idle')return;
  phaseT+=dt;
  const g=source.grp;
  if(pourPhase==='lift'){const t=Math.min(1,phaseT/1.15),e=ease(t);
-  g.position.x=home.x+(target.grp.position.x-.62-home.x)*e;
-  g.position.y=Math.sin(e*Math.PI)*.55+e*1.28;
+  g.position.x=home.x+(target.grp.position.x-1.55-home.x)*e;
+  g.position.y=Math.sin(e*Math.PI)*.4+e*1.85;
   if(t>=1){pourPhase='tilt';phaseT=0}}
- else if(pourPhase==='tilt'){const t=Math.min(1,phaseT/1.25),e=ease(t);
-  tiltDeg=112*e;g.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);
+ else if(pourPhase==='tilt'){const t=Math.min(1,phaseT/1.9);
+  /* First carry the lip over the target at a safe 15 degrees, below the
+     spill threshold. Only then tilt to pour, lip anchored over center. */
+  if(t<.45){const e=ease(t/.45);tiltDeg=15*e;
+   g.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);anchorLip(e)}
+  else{const e=ease((t-.45)/.55);tiltDeg=15+97*e;
+   g.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);anchorLip(1)}
   $('tilt').value=tiltDeg;
   if(t>=1){pourPhase='hold';phaseT=0}}
  else if(pourPhase==='hold'){
   if(source.volume<=1.5||phaseT>7){pourPhase='untilt';phaseT=0}}
- else if(pourPhase==='untilt'){const t=Math.min(1,phaseT/1.1),e=ease(t);
-  tiltDeg=112*(1-e);g.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);
+ else if(pourPhase==='untilt'){const t=Math.min(1,phaseT/1.5);
+  if(t<.55){const e=ease(t/.55);tiltDeg=112-97*e;
+   g.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);anchorLip(1)}
+  else{const e=ease((t-.55)/.45);tiltDeg=15*(1-e);
+   g.rotation.z=-THREE.MathUtils.degToRad(tiltDeg);anchorLip(1-e)}
   $('tilt').value=tiltDeg;
   if(t>=1){pourPhase='return';phaseT=0}}
  else if(pourPhase==='return'){const t=Math.min(1,phaseT/1.15),e=ease(t);
-  g.position.x=(target.grp.position.x-.62)+(home.x-(target.grp.position.x-.62))*e;
-  g.position.y=1.28*(1-e)+Math.sin(e*Math.PI)*.3;
+  g.position.x=(target.grp.position.x-1.55)+(home.x-(target.grp.position.x-1.55))*e;
+  g.position.y=1.85*(1-e)+Math.sin(e*Math.PI)*.3;
   if(t>=1){g.position.set(home.x,0,0);pourPhase='idle';phaseT=0;
    $('pourBtn').disabled=false}}
 }
